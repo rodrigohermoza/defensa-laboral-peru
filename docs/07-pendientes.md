@@ -1,8 +1,6 @@
 # Pendientes
 
 ## Decide el autor
-- Nombre del repositorio y con qué seudónimo se hacen los commits.
-- Licencia del código y de las fichas.
 - Si un abogado laboralista revisa los plazos antes de difundir la página.
 
 ## Contenido

@@ -12,3 +12,5 @@
 | D-08 | 2026-12-19 | Enlaces "Sigue buscando en la fuente oficial" hacia SUNAFIL y gob.pe | Cubren lo que no está en las fichas sin guardarlo; solo envían la palabra del tema |
 | D-09 | 2026-12-19 | Cada resolución dice qué decidió, leído en los fundamentos que son precedente | Las sumillas oficiales solo nombran el tema |
 | D-10 | 2026-12-19 | Se descarta lo que puntúa menos del 25% del mejor de su clase | Palabras como "trabajo" traían decenas de fichas sin relación |
+| D-11 | 2026-12-19 | Repositorio público `defensa-laboral-peru`, commits con el seudónimo Defensa-laboral | Aprobado por el autor; sin datos personales en lo público |
+| D-12 | 2026-12-19 | Código MIT y fichas CC BY 4.0 | Aprobado por el autor; permite reutilizar citando la fuente |

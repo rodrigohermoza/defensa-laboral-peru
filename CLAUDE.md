@@ -12,6 +12,8 @@ Página pública y gratuita para que un trabajador del Perú, o el agente de IA 
 ## Estructura
 | Ruta | Qué es |
 |---|---|
+| GitHub | https://github.com/rodrigohermoza/defensa-laboral-peru (**público**), rama `main`. Commits con el seudónimo **Defensa-laboral** y el correo privado de GitHub (ya en la configuración local de git); nunca nombre ni correo reales. |
+| Página | https://rodrigohermoza.github.io/defensa-laboral-peru/ . `.github/workflows/pages.yml` prueba, construye y publica en cada push a `main`. |
 | `docs/` | Cuaderno del proyecto. Índice en `docs/README.md`. |
 | `BITACORA.md` | Log por sesión. |
 | `data/manual/*.json` | Las fichas: `normas`, `resoluciones`, `plazos`, `canales`. Única fuente de verdad; esquema en `docs/03-esquema-datos.md`. |
