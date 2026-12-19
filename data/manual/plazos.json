@@ -1,0 +1,474 @@
+[
+  {
+    "id": "impugnar-despido",
+    "titulo": "Demandar por despido nulo o despido arbitrario",
+    "plazo": "30 días naturales",
+    "desde_cuando": "Desde que se produjo el despido",
+    "temas": [
+      "despido"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO D. Leg. 728 (D.S. 003-97-TR), art. 36",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 con reglamento (El Peruano, compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Es un plazo de caducidad: no se interrumpe ni se puede cambiar por pacto; vencido, pierdes el derecho a demandar el despido, aunque aún puedes reclamar otras sumas líquidas dentro de la prescripción. Las únicas excepciones son estar fuera del país e impedido de volver, o que no funcione el Poder Judicial. No esperes al último día. Si se trata de hostilidad (no pago de sueldo, rebaja, traslado, etc.), mira la ficha de hostilidad, que cuenta distinto. En CAS y sector público confirma el plazo antes de usarlo.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "hostilidad-emplazar-6-dias",
+    "titulo": "Hostilidad: emplazar por escrito al empleador antes de demandar",
+    "plazo": "Mínimo 6 días naturales para que el empleador responda o corrija; luego, 30 días naturales para demandar",
+    "desde_cuando": "El emplazamiento se hace después del acto de hostilidad. Los 30 días naturales se cuentan desde el día siguiente a que vence el plazo que diste al empleador para responder o corregir (reglamento, art. 57); el art. 36 del TUO habla de 'producido el hecho'",
+    "temas": [
+      "hostilidad-laboral",
+      "renuncia-forzada",
+      "despido"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO D. Leg. 728, arts. 30 (último párrafo), 35 y 36; reglamento D.S. 001-96-TR, art. 57",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 con reglamento (El Peruano, compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Antes de demandar por hostilidad (no pago de sueldo, rebaja de categoría, traslado para perjudicarte, hostigamiento, etc.) debes enviar una carta notarial o con cargo al empleador dándole al menos 6 días naturales. El art. 36 del TUO dice que los 30 días corren desde el hecho, pero el art. 57 del reglamento los cuenta desde el día siguiente a que vence ese plazo; por prudencia, actúa cuanto antes y no esperes al último día. Puedes elegir entre pedir el cese de la hostilidad o darte por despedido y pedir indemnización (art. 35). El hostigamiento sexual tiene reglas propias.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "carta-previa-despido",
+    "titulo": "Carta de imputación y plazo para defenderte antes de un despido por falta",
+    "plazo": "No menos de 6 días naturales (falta de conducta) o 30 días naturales (falta de capacidad)",
+    "desde_cuando": "Desde que te entregan la carta de imputación de cargos",
+    "temas": [
+      "despido"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO D. Leg. 728, arts. 31 y 32",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 con reglamento (El Peruano, compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El empleador puede saltarse el plazo de descargo solo en falta grave flagrante donde no sea razonable dárselo. El despido debe comunicarse por carta que indique la causa y la fecha, y no se puede cambiar la causa después. Si no se cumplen las formalidades, el juez puede igual evaluar el fondo (art. 39).",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "liquidacion-48-horas",
+    "titulo": "Pago de la liquidación de beneficios al terminar el trabajo",
+    "plazo": "48 horas",
+    "desde_cuando": "Desde que se produce el cese",
+    "temas": [
+      "liquidacion-y-beneficios",
+      "cts",
+      "gratificaciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "D.S. 001-97-TR (CTS), art. 3; D.S. 005-2002-TR (gratificaciones), art. 5.4",
+    "enlaces": [
+      {
+        "titulo": "TUO de la Ley de CTS (El Peruano, compilación al 17/12/2025)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37",
+        "oficial": true
+      },
+      {
+        "titulo": "Ley 27735 y reglamento (El Peruano)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60003",
+        "oficial": true
+      }
+    ],
+    "advertencia": "La ley fija las 48 horas para la CTS y para la gratificación trunca, que se paga junto con los demás beneficios. Confirma si ese plazo alcanza también a tus vacaciones truncas y otros beneficios. Si no te pagan a tiempo, guarda tu carta de cese y reclama por escrito. Después puedes reclamar hasta 4 años desde el cese (Ley 27321).",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "depositos-cts",
+    "titulo": "Depósito de la CTS por el empleador",
+    "plazo": "Primeros 15 días naturales de mayo y de noviembre",
+    "desde_cuando": "Cada semestre: mayo (por noviembre-abril) y noviembre (por mayo-octubre)",
+    "temas": [
+      "cts"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "D.S. 001-97-TR, arts. 21 y 22",
+    "enlaces": [
+      {
+        "titulo": "TUO de la Ley de CTS (El Peruano, compilación al 17/12/2025)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Debes comunicar por escrito el banco o caja elegido hasta el 30 de abril o el 31 de octubre (art. 23). La Ley 32322 (mayo de 2025) permite retirar libremente el 100% de la CTS depositada en entidades financieras hasta el 31-12-2026; confirma si se prorrogó. También hay retiro total por enfermedad terminal o cáncer (D.S. 007-2025-TR). En MYPE y agrario las reglas de CTS son distintas.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "pago-gratificaciones",
+    "titulo": "Pago de gratificaciones por Fiestas Patrias y Navidad",
+    "plazo": "Primera quincena de julio y primera quincena de diciembre",
+    "desde_cuando": "Cada año; la gratificación trunca se paga dentro de las 48 horas del cese",
+    "temas": [
+      "gratificaciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "Ley 27735, arts. 5, 6 y 7; D.S. 005-2002-TR",
+    "enlaces": [
+      {
+        "titulo": "Ley 27735 y reglamento (El Peruano)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60003",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Si trabajaste al menos un mes en el semestre y ya no trabajas, te corresponde la parte proporcional por meses completos. En trabajo del hogar y CAS cada gratificación equivale a una remuneración mensual; en MYPE y agrario los montos son distintos. Confirma aparte el bono extraordinario adicional (EsSalud), que este texto no detalla.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "prescripcion-beneficios",
+    "titulo": "Prescripción de reclamos de beneficios laborales (CTS, vacaciones, gratificaciones, horas extras, etc.)",
+    "plazo": "4 años",
+    "desde_cuando": "Desde el día siguiente a que se extingue el vínculo laboral",
+    "temas": [
+      "liquidacion-y-beneficios",
+      "cts",
+      "vacaciones",
+      "gratificaciones",
+      "horas-extras-y-jornada"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "Ley 27321, artículo único",
+    "enlaces": [
+      {
+        "titulo": "Ley 27321 en el Archivo Digital de la Legislación del Perú (Congreso)",
+        "url": "https://leyes.congreso.gob.pe/Documentos/Leyes/27321.pdf",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El plazo se cuenta desde el cese, no desde que nació cada beneficio. En 2026 hay dictámenes en el Congreso para ampliarlo a 10 años, pero no hay ley publicada; la Ley 27321 dice que la prescripción iniciada antes de su vigencia se rige por la ley anterior. La jurisprudencia discute su aplicación en casos como el sector público, la reposición y el cómputo de días: consulta con un abogado o con el Ministerio de Trabajo en esos casos.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "preaviso-renuncia",
+    "titulo": "Aviso de renuncia",
+    "plazo": "30 días naturales de anticipación, por escrito",
+    "desde_cuando": "Desde que entregas tu carta de renuncia",
+    "temas": [
+      "renuncia-forzada",
+      "despido"
+    ],
+    "regimenes": [
+      "general",
+      "hogar",
+      "cas"
+    ],
+    "base_legal": "TUO D. Leg. 728, art. 18; Ley 31047, art. 13; D. Leg. 1057, art. 10",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 (El Peruano)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      },
+      {
+        "titulo": "Ley 31047 (El Peruano)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=43",
+        "oficial": true
+      },
+      {
+        "titulo": "D. Leg. 1057 (El Peruano)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=64",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El empleador puede exonerarte del plazo; si lo pides y no te rechazan por escrito dentro del tercer día, se entiende aceptado. Si te obligaron a renunciar con amenazas o falta de pago, puede ser hostilidad o despido (revisa esas fichas); no firmes renuncias en blanco.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "periodo-de-prueba",
+    "titulo": "Período de prueba",
+    "plazo": "3 meses; ampliable por escrito hasta 6 meses (calificados o de confianza) o 1 año (dirección)",
+    "desde_cuando": "Desde el inicio del contrato de trabajo",
+    "temas": [
+      "despido",
+      "contratos-temporales"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO D. Leg. 728, art. 10",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 con reglamento (El Peruano, compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Solo después del período de prueba tienes protección contra el despido arbitrario. Aun dentro de él, un despido por discriminación, represalia o embarazo (si avisaste por documento) está prohibido. Si te piden firmar una ampliación, debe constar por escrito.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "vacaciones-goce",
+    "titulo": "Gozar las vacaciones antes de que se genere el pago triple",
+    "plazo": "Dentro del año siguiente a aquel en que adquiriste el derecho",
+    "desde_cuando": "Desde que cumples un año de servicios y el récord",
+    "temas": [
+      "vacaciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "D. Leg. 713, arts. 10 y 23",
+    "enlaces": [
+      {
+        "titulo": "D. Leg. 713 y reglamento (El Peruano, compilación al 08/07/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=110007",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Si no gozas el descanso en ese plazo, cobras la remuneración por el trabajo, la remuneración por el descanso no gozado y una indemnización de otra remuneración. En MYPE el descanso es de 15 días por año; en agrario, 30 días proporcionales.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "pago-utilidades",
+    "titulo": "Pago de utilidades",
+    "plazo": "30 días naturales después del vencimiento del plazo de la declaración jurada anual del impuesto a la renta",
+    "desde_cuando": "Desde el vencimiento de ese plazo de SUNAT",
+    "temas": [
+      "remuneraciones",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general",
+      "agrario"
+    ],
+    "base_legal": "D. Leg. 892, art. 6; Ley 31110, art. 3 (k)",
+    "enlaces": [
+      {
+        "titulo": "D. Leg. 892 (El Peruano, compilación al 19/08/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=39",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Vencido el plazo y con requerimiento por escrito, se generan intereses. Confirma la fecha exacta del calendario de SUNAT de cada año. En agrario el porcentaje es 7.5% de 2024 a 2026 y 10% desde 2027 (Ley 31110).",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "apelar-sentencia-laboral",
+    "titulo": "Apelar una sentencia en un juicio laboral ordinario o abreviado",
+    "plazo": "5 días hábiles",
+    "desde_cuando": "Desde el día hábil siguiente a la audiencia o a la notificación de la sentencia",
+    "temas": [
+      "despido",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "Ley 29497 (NLPT), art. 32",
+    "enlaces": [
+      {
+        "titulo": "Nueva Ley Procesal del Trabajo (El Peruano, compilación al 24/01/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=48",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Los plazos procesales se cuentan en días hábiles. Confirma con el juzgado o con un abogado de oficio los plazos de otros recursos (casación, ejecución).",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "hostigamiento-medidas-proteccion",
+    "titulo": "Hostigamiento sexual: medidas de protección y atención",
+    "plazo": "Atención médica y psicológica: 1 día hábil. Medidas de protección: 3 días hábiles. Demandar: 30 días calendario",
+    "desde_cuando": "Medidas: desde que presentas la queja. Demanda: desde el último acto de hostigamiento o desde la resolución del procedimiento interno",
+    "temas": [
+      "hostigamiento-sexual"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "D.S. 014-2019-MIMP, arts. 17, 18 y 26",
+    "enlaces": [
+      {
+        "titulo": "Reglamento del hostigamiento sexual (El Peruano, compilación al 26/07/2021)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=79",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Si el empleador no investiga ni protege, puedes acudir a SUNAFIL o demandar. El plazo de 30 días es de caducidad. Texto actualizado a 2021: confirma si el reglamento cambió después.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "huelga-aviso",
+    "titulo": "Huelga: aviso previo",
+    "plazo": "5 días útiles (10 si es servicio público esencial)",
+    "desde_cuando": "Antes de iniciar la huelga",
+    "temas": [
+      "sindicatos-y-huelga"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO de la Ley de Relaciones Colectivas (D.S. 010-2003-TR), art. 73",
+    "enlaces": [
+      {
+        "titulo": "TUO de la Ley de Relaciones Colectivas (El Peruano, compilación al 19/04/2024)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=46",
+        "oficial": true
+      }
+    ],
+    "advertencia": "La decisión debe cumplir los requisitos de ley (acta con notario o juez de paz, mayoría, negociación directa previa, entre otros). Una huelga que no los cumpla puede declararse improcedente o ilegal; confirma los requisitos antes de convocarla.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "maternidad-comunicacion",
+    "titulo": "Descanso por maternidad: avisar si difieres el prenatal o pides vacaciones tras el postnatal",
+    "plazo": "Diferir el prenatal: avisar al menos 2 meses antes de la fecha probable de parto. Vacaciones después del postnatal: avisar 15 días antes",
+    "desde_cuando": "Antes de la fecha probable de parto y antes de terminar el postnatal",
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "Ley 26644, arts. 1 y 4",
+    "enlaces": [
+      {
+        "titulo": "Ley 26644 (El Peruano, compilación al 15/06/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=92",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El descanso es de 49 días antes y 49 después del parto (30 días más en parto múltiple o niño con discapacidad). Texto actualizado a 2018: confirma si hubo cambios posteriores.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "paternidad-dias",
+    "titulo": "Licencia por paternidad",
+    "plazo": "10 días calendario (20 o 30 en casos especiales)",
+    "desde_cuando": "Desde la fecha que elija el trabajador entre las alternativas de la ley (nacimiento, alta médica o 3 días antes del parto probable)",
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "Ley 29409, art. 2",
+    "enlaces": [
+      {
+        "titulo": "Ley 29409 (El Peruano, compilación al 05/07/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=41",
+        "oficial": true
+      }
+    ],
+    "advertencia": "En 2026 hay dictámenes para ampliar los días, pero no hay ley publicada. Confirma en El Peruano antes de usar este plazo.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "tercerizacion-responsabilidad",
+    "titulo": "Responsabilidad de la empresa principal por deudas laborales de la tercerizadora",
+    "plazo": "Mientras duró el desplazamiento y 1 año después",
+    "desde_cuando": "Desde que termina el desplazamiento del trabajador",
+    "temas": [
+      "tercerizacion",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "Ley 29245, art. 9",
+    "enlaces": [
+      {
+        "titulo": "Ley 29245 y D. Leg. 1038 (El Peruano, compilación al 24/05/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+        "oficial": true
+      }
+    ],
+    "advertencia": "La empresa tercerizadora responde durante todo el plazo de prescripción laboral (Ley 27321). Si la tercerización es solo cesión de personal, puedes reclamar la relación directa con la empresa principal (art. 5).",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "agrario-readmision-temporada",
+    "titulo": "Trabajo agrario por temporada: reclamar ser llamado de nuevo",
+    "plazo": "Si el empleador te convoca, debes presentarte dentro de los 15 días anteriores al inicio de la temporada; si no, caduca tu derecho a pedir readmisión",
+    "desde_cuando": "Desde la convocatoria, antes de la nueva temporada",
+    "temas": [
+      "contratos-temporales"
+    ],
+    "regimenes": [
+      "agrario"
+    ],
+    "base_legal": "Ley 31110, art. 4 (c)",
+    "enlaces": [
+      {
+        "titulo": "Ley 31110 en El Peruano",
+        "url": "https://busquedas.elperuano.pe/normaslegales/ley-del-regimen-laboral-agrario-y-de-incentivos-para-el-sect-ley-n-31110-1916568-7/",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El derecho preferente depende de haber trabajado por pequeños plazos más de dos meses en el año o dos temporadas, según el caso (art. 4). Si la empresa lo evade con fraude, es infracción muy grave sancionada por SUNAFIL.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "contratos-modalidad-5-anios",
+    "titulo": "Contratos temporales sucesivos: duración máxima total",
+    "plazo": "5 años en conjunto",
+    "desde_cuando": "Desde el primer contrato a modalidad con el mismo trabajador",
+    "temas": [
+      "contratos-temporales"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "base_legal": "TUO D. Leg. 728, arts. 74 y 77",
+    "enlaces": [
+      {
+        "titulo": "TUO D. Leg. 728 con reglamento (El Peruano, compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Cada modalidad tiene su propio plazo máximo (art. 54 y siguientes): confirma el que corresponde a tu contrato. El contrato se vuelve indefinido si sigues trabajando después del plazo o si hubo simulación o fraude (art. 77). Guarda todos tus contratos.",
+    "verificado": "2026-12-19"
+  },
+  {
+    "id": "accidente-notificacion-24-horas",
+    "titulo": "Accidente de trabajo mortal o incidente peligroso: aviso del empleador",
+    "plazo": "24 horas",
+    "desde_cuando": "Desde que ocurre el accidente o incidente",
+    "temas": [
+      "accidente-de-trabajo",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "base_legal": "D.S. 005-2012-TR (reglamento de la Ley 29783), art. 110",
+    "enlaces": [
+      {
+        "titulo": "Ley 29783 y reglamento (El Peruano, compilación al 28/04/2022)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
+        "oficial": true
+      }
+    ],
+    "advertencia": "El plazo es del empleador hacia el Ministerio de Trabajo; los centros médicos notifican en plazos distintos. Si tu empleador no lo hace, puedes denunciarlo ante SUNAFIL. Texto actualizado a 2022.",
+    "verificado": "2026-12-19"
+  }
+]

@@ -1,0 +1,4 @@
+[
+ {"id":"ej-plazo-despido","titulo":"[EJEMPLO FICTICIO] Plazo para reclamar un despido","plazo":"99 días de ejemplo","desde_cuando":"Desde el día inventado del despido","temas":["despido"],"regimenes":["general"],"base_legal":"Ley EJEMPLO N.° 001, Art. 1","enlaces":[{"titulo":"Fuente de ejemplo","url":"https://ejemplo.invalid/plazo","oficial":true}],"advertencia":"Plazo inventado: no sirve para nada real.","verificado":"2026-01-10"},
+ {"id":"ej-plazo-cts","titulo":"[EJEMPLO FICTICIO] Plazo para cobrar la CTS","plazo":"10 años de ejemplo","desde_cuando":"Desde el cese inventado","temas":["cts","liquidacion-y-beneficios"],"regimenes":["todos"],"base_legal":["Norma inventada A","Norma inventada B"],"enlaces":[{"titulo":"Fuente de ejemplo","url":"https://ejemplo.invalid/plazo-cts","oficial":true}],"advertencia":null,"verificado":null}
+]

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Defensa laboral Perú: busca tus derechos laborales</title>
+<meta name="description" content="Buscador independiente de leyes laborales, resoluciones de SUNAFIL, plazos y dónde pedir ayuda en el Perú. No es un sitio oficial.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+
+<header class="cabecera">
+  <p class="marca">Defensa laboral Perú</p>
+  <p class="independiente">Herramienta independiente. No es un sitio del Estado ni de SUNAFIL.</p>
+</header>
+
+<div class="aviso" role="note">
+  <strong>Información orientativa, no es asesoría legal.</strong>
+  Confirma todo en la fuente oficial antes de actuar. Los plazos pueden vencer.
+</div>
+
+<main id="principal">
+  <h1>Busca tus derechos laborales</h1>
+  <p class="intro">Escribe lo que te pasó con tus propias palabras y te mostramos plazos, leyes, resoluciones y dónde pedir ayuda, con enlace a la fuente oficial.</p>
+
+  <form id="form" role="search" autocomplete="off">
+    <label for="q" class="etiqueta-grande">¿Qué te pasó?</label>
+    <input id="q" name="q" type="search" class="caja" placeholder="Ej.: me botaron sin avisar" aria-describedby="ayuda-q" enterkeyhint="search" maxlength="200">
+    <p id="ayuda-q" class="ayuda">
+      Sirven palabras sueltas o frases como las dirías tú. <strong>No escribas tu nombre, DNI, empresa ni otros datos personales.</strong>
+      No se envía nada: la búsqueda corre en tu navegador.
+    </p>
+
+    <details id="afinar" class="afinar">
+      <summary>Afina tu búsqueda (opcional)</summary>
+      <div class="campos">
+        <div>
+          <label for="tema">¿Sobre qué es?</label>
+          <select id="tema" name="tema"><option value="">Cualquier tema</option></select>
+        </div>
+        <div>
+          <label for="regimen">Tipo de contrato o régimen</label>
+          <select id="regimen" name="regimen"><option value="">No sé / cualquiera</option></select>
+        </div>
+        <div>
+          <label for="sigue">¿Sigues trabajando ahí?</label>
+          <select id="sigue" name="sigue">
+            <option value="">Prefiero no decir</option>
+            <option value="si">Sí, sigo trabajando</option>
+            <option value="no">No, ya no trabajo ahí</option>
+          </select>
+        </div>
+      </div>
+    </details>
+
+    <div class="botones">
+      <button type="submit" class="principal">Buscar</button>
+      <button type="button" id="limpiar" class="secundario">Limpiar</button>
+    </div>
+  </form>
+
+  <p id="estado" class="estado" role="status" aria-live="polite" tabindex="-1"></p>
+
+  <div id="acciones" class="acciones" hidden>
+    <button type="button" id="copiar-agente" class="secundario">Copiar para mi agente</button>
+    <button type="button" id="copiar-enlace" class="secundario">Copiar enlace de esta búsqueda</button>
+    <span id="copiado" class="copiado" role="status" aria-live="polite"></span>
+  </div>
+
+  <div id="resultados"></div>
+
+  <section id="inicio" class="inicio" aria-labelledby="h-temas">
+    <h2 id="h-temas">O elige un tema</h2>
+    <ul id="lista-temas" class="temas"></ul>
+    <noscript><p class="advertencia">Esta página necesita JavaScript para buscar. Sin JavaScript puedes leer los temas en <a href="temas/index.md">temas/index.md</a>.</p></noscript>
+  </section>
+</main>
+
+<footer class="pie">
+  <p><strong>Qué es esto.</strong> Un índice hecho por una persona, no por el Estado. Cada ficha tiene un resumen propio y el enlace a la fuente oficial; no reemplaza la norma ni a un abogado. Esta página no usa cookies, no mide visitas y no envía lo que escribes.</p>
+  <p><strong>Para agentes de IA y programas:</strong>
+    <a href="llms.txt">llms.txt</a> ·
+    <a href="datos/indice.json">datos/indice.json</a> ·
+    <a href="temas/index.md">temas/index.md</a>
+  </p>
+  <p id="generado" class="chico"></p>
+</footer>
+
+<script src="buscador.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+[
+ {"id":"ej-canal-denuncia","nombre":"[EJEMPLO FICTICIO] Oficina de denuncias","entidad":"Entidad inventada","para_que":"Presentar una denuncia laboral de ejemplo.","cuando_usarlo":"Cuando te botaron o no te pagan.","costo":"Gratis (ejemplo)","requisitos":["Documento de ejemplo"],"telefono":null,"enlaces":[{"titulo":"Fuente de ejemplo","url":"https://ejemplo.invalid/canal","oficial":true}],"temas":["inspeccion-y-denuncia","despido"],"verificado":"2026-01-10","notas":null}
+]

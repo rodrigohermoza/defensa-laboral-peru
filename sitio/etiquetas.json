@@ -1,0 +1,103 @@
+{
+  "temas": {
+    "despido": "Despido",
+    "renuncia-forzada": "Renuncia forzada",
+    "liquidacion-y-beneficios": "Liquidación y beneficios sociales",
+    "cts": "CTS",
+    "gratificaciones": "Gratificaciones",
+    "vacaciones": "Vacaciones",
+    "horas-extras-y-jornada": "Horas extras y jornada",
+    "remuneraciones": "Remuneraciones y descuentos",
+    "sin-contrato-o-planilla": "Sin contrato o sin planilla",
+    "recibos-por-honorarios": "Recibos por honorarios",
+    "contratos-temporales": "Contratos temporales",
+    "tercerizacion": "Tercerización (service)",
+    "hostigamiento-sexual": "Hostigamiento sexual",
+    "hostilidad-laboral": "Hostilidad laboral",
+    "discriminacion-e-igualdad-salarial": "Discriminación e igualdad salarial",
+    "maternidad-y-licencias": "Maternidad y licencias",
+    "seguridad-y-salud": "Seguridad y salud en el trabajo",
+    "accidente-de-trabajo": "Accidente de trabajo",
+    "sindicatos-y-huelga": "Sindicatos y huelga",
+    "seguro-y-pensiones": "Seguro y pensiones",
+    "modalidades-formativas": "Prácticas y modalidades formativas",
+    "trabajo-del-hogar": "Trabajo del hogar",
+    "teletrabajo": "Teletrabajo",
+    "inspeccion-y-denuncia": "Inspección y denuncia"
+  },
+  "regimenes": {
+    "general": "General (D. Leg. 728)",
+    "mype": "Micro y pequeña empresa",
+    "agrario": "Agrario",
+    "hogar": "Trabajo del hogar",
+    "construccion-civil": "Construcción civil",
+    "cas": "CAS",
+    "publico": "Sector público",
+    "formativo": "Modalidades formativas",
+    "todos": "Todos los regímenes"
+  },
+  "clases": {
+    "plazo": "Plazos",
+    "norma": "Leyes y normas",
+    "resolucion": "Resoluciones",
+    "canal": "Dónde pedir ayuda"
+  },
+  "clases_singular": {
+    "plazo": "Plazo",
+    "norma": "Norma",
+    "resolucion": "Resolución",
+    "canal": "Canal de ayuda"
+  },
+  "tipos_norma": {
+    "ley": "Ley",
+    "decreto-legislativo": "Decreto Legislativo",
+    "decreto-supremo": "Decreto Supremo",
+    "constitucion": "Constitución",
+    "otro": "Otra norma"
+  },
+  "organos": {
+    "tfl-sala-plena": "Tribunal de Fiscalización Laboral, Sala Plena",
+    "tfl-primera-sala": "Tribunal de Fiscalización Laboral, Primera Sala",
+    "corte-suprema": "Corte Suprema",
+    "tribunal-constitucional": "Tribunal Constitucional",
+    "sunafil-otro": "SUNAFIL (otro órgano)"
+  },
+  "estados": {
+    "vigente": "Vigente",
+    "modificada": "Modificada",
+    "derogada": "Derogada",
+    "sin-confirmar": "Sin confirmar"
+  },
+  "a_favor_de": {
+    "trabajador": "A favor del trabajador",
+    "empleador": "A favor del empleador",
+    "mixto": "Mixto",
+    "no-aplica": "No aplica"
+  },
+  "busqueda_externa": {
+    "despido": "despido",
+    "renuncia-forzada": "hostilidad",
+    "liquidacion-y-beneficios": "beneficios sociales",
+    "cts": "compensación por tiempo de servicios",
+    "gratificaciones": "gratificaciones",
+    "vacaciones": "vacaciones",
+    "horas-extras-y-jornada": "jornada",
+    "remuneraciones": "remuneraciones",
+    "sin-contrato-o-planilla": "primacía de la realidad",
+    "recibos-por-honorarios": "subordinación",
+    "contratos-temporales": "desnaturalización",
+    "tercerizacion": "tercerización",
+    "hostigamiento-sexual": "hostigamiento",
+    "hostilidad-laboral": "hostilidad",
+    "discriminacion-e-igualdad-salarial": "discriminación",
+    "maternidad-y-licencias": "gestante",
+    "seguridad-y-salud": "seguridad y salud",
+    "accidente-de-trabajo": "accidente",
+    "sindicatos-y-huelga": "sindical",
+    "seguro-y-pensiones": "pensiones",
+    "modalidades-formativas": "formativas",
+    "trabajo-del-hogar": "trabajo del hogar",
+    "teletrabajo": "teletrabajo",
+    "inspeccion-y-denuncia": "inspección"
+  }
+}

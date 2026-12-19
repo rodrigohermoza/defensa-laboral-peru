@@ -1,0 +1,518 @@
+{
+  "_nota": "Frase como la diría una persona -> palabras de las fichas que conviene sumar a la búsqueda. Compartido por sitio/buscador.js y scripts/nucleo.py.",
+  "frases": {
+    "me botaron": [
+      "despido"
+    ],
+    "botaron": [
+      "despido"
+    ],
+    "me echaron": [
+      "despido"
+    ],
+    "me sacaron del trabajo": [
+      "despido"
+    ],
+    "me despidieron": [
+      "despido",
+      "despido arbitrario"
+    ],
+    "despidieron": [
+      "despido",
+      "despido arbitrario"
+    ],
+    "despedido": [
+      "despido"
+    ],
+    "despiden": [
+      "despido"
+    ],
+    "me despiden": [
+      "despido"
+    ],
+    "despido arbitrario": [
+      "despido",
+      "indemnizacion",
+      "reposicion"
+    ],
+    "despido nulo": [
+      "despido",
+      "reposicion"
+    ],
+    "reposicion": [
+      "despido",
+      "reposicion"
+    ],
+    "no me renovaron": [
+      "contratos temporales",
+      "plazo fijo"
+    ],
+    "no me renuevan": [
+      "contratos temporales",
+      "plazo fijo"
+    ],
+    "contrato temporal": [
+      "contratos temporales",
+      "plazo fijo"
+    ],
+    "contrato por obra": [
+      "contratos temporales",
+      "obra o servicio"
+    ],
+    "contrato a plazo fijo": [
+      "contratos temporales",
+      "plazo fijo"
+    ],
+    "me hicieron renunciar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "me obligaron a renunciar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "me hacen renunciar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "service": [
+      "tercerizacion",
+      "intermediacion laboral"
+    ],
+    "services": [
+      "tercerizacion",
+      "intermediacion laboral"
+    ],
+    "tercero": [
+      "tercerizacion"
+    ],
+    "recibo por honorarios": [
+      "desnaturalizacion",
+      "recibos por honorarios",
+      "locacion de servicios"
+    ],
+    "recibos por honorarios": [
+      "desnaturalizacion",
+      "recibos por honorarios",
+      "locacion de servicios"
+    ],
+    "cuarta categoria": [
+      "desnaturalizacion",
+      "recibos por honorarios",
+      "locacion de servicios"
+    ],
+    "4ta categoria": [
+      "desnaturalizacion",
+      "recibos por honorarios",
+      "locacion de servicios"
+    ],
+    "locacion de servicios": [
+      "desnaturalizacion",
+      "recibos por honorarios"
+    ],
+    "sin planilla": [
+      "planilla",
+      "sin contrato o planilla"
+    ],
+    "en negro": [
+      "planilla",
+      "sin contrato o planilla"
+    ],
+    "sin contrato": [
+      "contrato",
+      "sin contrato o planilla"
+    ],
+    "no tengo contrato": [
+      "contrato",
+      "sin contrato o planilla"
+    ],
+    "no me dieron contrato": [
+      "contrato",
+      "sin contrato o planilla"
+    ],
+    "trabajo informal": [
+      "planilla",
+      "sin contrato o planilla"
+    ],
+    "no me pagan": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "no me han pagado": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "me deben": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "sueldo atrasado": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "me descontaron": [
+      "remuneraciones",
+      "descuentos"
+    ],
+    "descuento": [
+      "remuneraciones",
+      "descuentos"
+    ],
+    "finiquito": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "liquidacion": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "beneficios sociales": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "vacaciones truncas": [
+      "vacaciones",
+      "liquidacion"
+    ],
+    "compensacion por tiempo de servicios": [
+      "cts"
+    ],
+    "aguinaldo": [
+      "gratificaciones"
+    ],
+    "grati": [
+      "gratificaciones"
+    ],
+    "horas extra": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "sobretiempo": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "trabajo los domingos": [
+      "jornada",
+      "descanso semanal"
+    ],
+    "feriado": [
+      "jornada",
+      "descanso semanal"
+    ],
+    "embarazada": [
+      "maternidad",
+      "licencias",
+      "gestante"
+    ],
+    "embarazo": [
+      "maternidad",
+      "licencias",
+      "gestante"
+    ],
+    "gestante": [
+      "maternidad",
+      "licencias",
+      "embarazo"
+    ],
+    "lactancia": [
+      "maternidad",
+      "licencias"
+    ],
+    "acoso": [
+      "hostigamiento sexual",
+      "hostilidad laboral"
+    ],
+    "acoso sexual": [
+      "hostigamiento sexual"
+    ],
+    "me acosan": [
+      "hostigamiento sexual",
+      "hostilidad laboral"
+    ],
+    "acoso laboral": [
+      "hostilidad laboral"
+    ],
+    "maltrato": [
+      "hostilidad laboral"
+    ],
+    "me gritan": [
+      "hostilidad laboral"
+    ],
+    "me humillan": [
+      "hostilidad laboral"
+    ],
+    "discriminan": [
+      "discriminacion",
+      "igualdad salarial"
+    ],
+    "me pagan menos": [
+      "discriminacion",
+      "igualdad salarial"
+    ],
+    "brecha salarial": [
+      "discriminacion",
+      "igualdad salarial"
+    ],
+    "accidente": [
+      "accidente de trabajo",
+      "seguridad y salud"
+    ],
+    "me lesione": [
+      "accidente de trabajo"
+    ],
+    "enfermedad ocupacional": [
+      "accidente de trabajo",
+      "seguridad y salud"
+    ],
+    "denunciar": [
+      "inspeccion",
+      "denuncia",
+      "sunafil"
+    ],
+    "quiero denunciar": [
+      "inspeccion",
+      "denuncia",
+      "sunafil"
+    ],
+    "denuncia": [
+      "inspeccion",
+      "denuncia",
+      "sunafil"
+    ],
+    "reclamo": [
+      "inspeccion",
+      "denuncia"
+    ],
+    "inspeccion": [
+      "inspeccion",
+      "denuncia",
+      "sunafil"
+    ],
+    "sindicato": [
+      "sindicatos y huelga"
+    ],
+    "huelga": [
+      "sindicatos y huelga"
+    ],
+    "negociacion colectiva": [
+      "sindicatos y huelga"
+    ],
+    "essalud": [
+      "seguro",
+      "pensiones"
+    ],
+    "afp": [
+      "seguro",
+      "pensiones"
+    ],
+    "onp": [
+      "seguro",
+      "pensiones"
+    ],
+    "no me aportan": [
+      "seguro",
+      "pensiones"
+    ],
+    "practicas": [
+      "modalidades formativas"
+    ],
+    "practicante": [
+      "modalidades formativas"
+    ],
+    "pasante": [
+      "modalidades formativas"
+    ],
+    "empleada del hogar": [
+      "trabajo del hogar"
+    ],
+    "trabajadora del hogar": [
+      "trabajo del hogar"
+    ],
+    "nana": [
+      "trabajo del hogar"
+    ],
+    "home office": [
+      "teletrabajo"
+    ],
+    "trabajo remoto": [
+      "teletrabajo"
+    ],
+    "trabajo desde casa": [
+      "teletrabajo"
+    ],
+    "contrato administrativo de servicios": [
+      "cas"
+    ],
+    "caducidad": [
+      "plazo",
+      "caducidad",
+      "prescripcion"
+    ],
+    "prescripcion": [
+      "plazo",
+      "caducidad",
+      "prescripcion"
+    ],
+    "cuanto tiempo tengo": [
+      "plazo",
+      "caducidad",
+      "prescripcion"
+    ],
+    "me vence": [
+      "plazo",
+      "caducidad",
+      "prescripcion"
+    ],
+    "microempresa": [
+      "mype"
+    ],
+    "construccion civil": [
+      "construccion civil"
+    ],
+    "me humilla": [
+      "hostilidad laboral"
+    ],
+    "humilla": [
+      "hostilidad laboral"
+    ],
+    "humillan": [
+      "hostilidad laboral"
+    ],
+    "me grita": [
+      "hostilidad laboral"
+    ],
+    "me grito": [
+      "hostilidad laboral"
+    ],
+    "me insulta": [
+      "hostilidad laboral"
+    ],
+    "me insultan": [
+      "hostilidad laboral"
+    ],
+    "me maltrata": [
+      "hostilidad laboral"
+    ],
+    "me maltratan": [
+      "hostilidad laboral"
+    ],
+    "mobbing": [
+      "hostilidad laboral"
+    ],
+    "no me dan trabajo": [
+      "hostilidad laboral"
+    ],
+    "me cambiaron de puesto": [
+      "hostilidad laboral"
+    ],
+    "me trasladaron": [
+      "hostilidad laboral"
+    ],
+    "me bajaron el sueldo": [
+      "remuneraciones",
+      "hostilidad laboral"
+    ],
+    "me redujeron el sueldo": [
+      "remuneraciones",
+      "hostilidad laboral"
+    ],
+    "me boto": [
+      "despido"
+    ],
+    "me echo": [
+      "despido"
+    ],
+    "me despidio": [
+      "despido",
+      "despido arbitrario"
+    ],
+    "me quieren botar": [
+      "despido"
+    ],
+    "me quieren despedir": [
+      "despido"
+    ],
+    "carta de despido": [
+      "despido"
+    ],
+    "carta de preaviso": [
+      "despido"
+    ],
+    "no me paga": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "no me pagaron": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "no me quieren pagar": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "me debe": [
+      "remuneraciones",
+      "pago de sueldo"
+    ],
+    "me acosa": [
+      "hostigamiento sexual",
+      "hostilidad laboral"
+    ],
+    "me toca": [
+      "hostigamiento sexual"
+    ],
+    "me tocan": [
+      "hostigamiento sexual"
+    ],
+    "propuestas sexuales": [
+      "hostigamiento sexual"
+    ],
+    "no estoy en planilla": [
+      "planilla",
+      "sin contrato o planilla"
+    ],
+    "me quieren hacer renunciar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "me obligan a renunciar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "no me pagan mi liquidacion": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "no me dan vacaciones": [
+      "vacaciones"
+    ],
+    "no me dejan salir": [
+      "jornada",
+      "horas extras"
+    ],
+    "trabajo mas de 8 horas": [
+      "jornada",
+      "horas extras"
+    ],
+    "estoy gestando": [
+      "maternidad",
+      "licencias",
+      "gestante"
+    ],
+    "trabajo en casa": [
+      "teletrabajo"
+    ],
+    "papa": [
+      "licencias",
+      "paternidad"
+    ],
+    "paternidad": [
+      "licencias"
+    ],
+    "me accidente": [
+      "accidente de trabajo"
+    ]
+  }
+}

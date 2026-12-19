@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "constitucion-1993-trabajo",
+    "tipo": "constitucion",
+    "numero": "Constitución Política del Perú de 1993 (arts. 22 a 29)",
+    "titulo": "Constitución Política del Perú",
+    "nombre_comun": "Constitución",
+    "fecha": "1993-12-30",
+    "temas": [
+      "despido",
+      "remuneraciones",
+      "horas-extras-y-jornada",
+      "vacaciones",
+      "sindicatos-y-huelga",
+      "discriminacion-e-igualdad-salarial",
+      "maternidad-y-licencias",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Base de todos los derechos laborales: el trabajo es un derecho, la remuneración debe ser justa y se paga antes que otras deudas, la jornada máxima es de 8 horas diarias o 48 semanales, y la ley protege contra el despido arbitrario. Los derechos laborales no se pueden renunciar y, si una norma deja dudas, se interpreta a favor del trabajador.",
+    "articulos": [
+      {
+        "numero": "Art. 22",
+        "que_dice": "El trabajo es un deber y un derecho, base del bienestar social."
+      },
+      {
+        "numero": "Art. 23",
+        "que_dice": "El Estado protege de manera especial a la madre, al menor de edad y a la persona con discapacidad que trabajan; ninguna relación laboral puede limitar derechos constitucionales."
+      },
+      {
+        "numero": "Art. 24",
+        "que_dice": "Derecho a una remuneración equitativa y suficiente; el pago de la remuneración y de los beneficios sociales tiene prioridad sobre cualquier otra deuda del empleador."
+      },
+      {
+        "numero": "Art. 25",
+        "que_dice": "Jornada ordinaria máxima de 8 horas diarias o 48 semanales; descanso semanal y anual remunerados."
+      },
+      {
+        "numero": "Art. 26",
+        "que_dice": "Principios: igualdad sin discriminación, irrenunciabilidad de derechos y duda a favor del trabajador."
+      },
+      {
+        "numero": "Art. 27",
+        "que_dice": "La ley da protección adecuada contra el despido arbitrario."
+      },
+      {
+        "numero": "Art. 28",
+        "que_dice": "Se reconocen la sindicación, la negociación colectiva y la huelga."
+      },
+      {
+        "numero": "Art. 29",
+        "que_dice": "Derecho a participar en las utilidades de la empresa."
+      }
+    ],
+    "palabras_clave": [
+      "derechos laborales",
+      "me botaron",
+      "irrenunciable",
+      "jornada 8 horas",
+      "sueldo justo",
+      "derecho a huelga",
+      "despido arbitrario",
+      "utilidades"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Constitución; compilación al 11/12/2024)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=1",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 11-12-2024. El art. 23 fue modificado por la Ley 32188 (11-12-2024) en lo referido a personas con discapacidad. Hay propuestas en el Congreso para reducir la jornada, pero el texto vigente mantiene 8 horas diarias y 48 semanales; confirma en El Peruano si hubo una reforma posterior a dic-2024."
+  },
+  {
+    "id": "ds-003-97-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 003-97-TR",
+    "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Productividad y Competitividad Laboral",
+    "nombre_comun": "TUO de la Ley de Productividad y Competitividad Laboral (LPCL, régimen laboral general)",
+    "fecha": "1997-03-27",
+    "temas": [
+      "despido",
+      "renuncia-forzada",
+      "hostilidad-laboral",
+      "contratos-temporales",
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios",
+      "discriminacion-e-igualdad-salarial",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Es la ley principal del trabajo en empresas privadas del régimen general. Dice cuándo un despido es válido, qué es despido nulo o arbitrario, cuánto se indemniza, qué actos de hostilidad permiten reclamar y cuántos años pueden durar los contratos temporales.",
+    "articulos": [
+      {
+        "numero": "Art. 4",
+        "que_dice": "Si prestas servicios pagados y bajo órdenes, se presume que tienes contrato de trabajo a plazo indeterminado."
+      },
+      {
+        "numero": "Art. 10",
+        "que_dice": "El período de prueba es de tres meses; recién después tienes protección contra el despido arbitrario. Puede ampliarse solo por escrito, con tope total de 6 meses para trabajadores calificados o de confianza y de 1 año para personal de dirección."
+      },
+      {
+        "numero": "Art. 18",
+        "que_dice": "Para renunciar debes avisar por escrito con 30 días de anticipación; el empleador puede exonerarte, y si no responde por escrito en tres días se acepta tu pedido de exoneración."
+      },
+      {
+        "numero": "Art. 22",
+        "que_dice": "Para despedir a quien trabaja 4 o más horas diarias se necesita una causa justa, demostrada por el empleador."
+      },
+      {
+        "numero": "Art. 29",
+        "que_dice": "Es nulo el despido por afiliarte a un sindicato, ser candidato o representante de trabajadores, quejarte contra el empleador o discriminación, entre otros. Si es por embarazo o lactancia (inc. e), se protege hasta 90 días después del nacimiento, incluso en período de prueba, siempre que hayas avisado el embarazo al empleador por documento antes del despido."
+      },
+      {
+        "numero": "Art. 30",
+        "que_dice": "Son actos de hostilidad, entre otros: no pagarte la remuneración a tiempo, rebajarte categoría o sueldo, trasladarte para perjudicarte, poner en riesgo tu salud, violencia o faltamiento de palabra y discriminación. Antes de demandar debes emplazar por escrito al empleador dándole mínimo 6 días naturales."
+      },
+      {
+        "numero": "Art. 31",
+        "que_dice": "Antes de despedirte por conducta o capacidad deben darte por escrito un plazo no menor de 6 días naturales para defenderte (30 días naturales si es por capacidad)."
+      },
+      {
+        "numero": "Art. 32",
+        "que_dice": "El despido debe comunicarse por carta que indique la causa y la fecha del cese; el empleador no puede cambiar la causa después."
+      },
+      {
+        "numero": "Art. 34",
+        "que_dice": "Si el despido es arbitrario, la indemnización es la única reparación por el daño, pero puedes reclamar a la vez otros beneficios pendientes; si es nulo, puedes pedir reposición."
+      },
+      {
+        "numero": "Art. 35",
+        "que_dice": "Si hay hostilidad, puedes elegir entre pedir que cese la hostilidad o dar por terminado el contrato y reclamar la indemnización."
+      },
+      {
+        "numero": "Art. 36",
+        "que_dice": "El plazo para demandar nulidad de despido, despido arbitrario u hostilidad es de 30 días naturales desde el hecho; no se interrumpe ni se puede pactar en contra."
+      },
+      {
+        "numero": "Art. 38",
+        "que_dice": "La indemnización por despido arbitrario es 1.5 remuneraciones mensuales por cada año completo de servicios, con tope de 12 remuneraciones."
+      },
+      {
+        "numero": "Art. 77",
+        "que_dice": "El contrato temporal se convierte en indefinido si sigues trabajando después del plazo, o si hubo simulación o fraude, entre otros supuestos."
+      }
+    ],
+    "palabras_clave": [
+      "me botaron",
+      "despido arbitrario",
+      "despido sin causa",
+      "me despidieron",
+      "reposición",
+      "indemnización por despido",
+      "carta de despido",
+      "hostilidad",
+      "me bajaron el sueldo",
+      "no me pagan el sueldo",
+      "periodo de prueba",
+      "renuncia",
+      "contrato de trabajo",
+      "contrato temporal",
+      "recibo por honorarios",
+      "trabajo sin planilla"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, TUO D. Leg. 728 con su reglamento; compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 05-06-2026; incluye el D.S. 002-97-TR y el reglamento D.S. 001-96-TR. En 2025 se incorporó al reglamento el despido nulo por diagnóstico de cáncer (art. 48-A); confirma el detalle de la ley que lo originó (Ley 32413) antes de citarla. El art. 29 e) sobre embarazo (modificado por la Ley 31152, 1-04-2021) protege hasta 90 días después del nacimiento, incluso en período de prueba, pero exige haber avisado el embarazo al empleador por documento antes del despido."
+  },
+  {
+    "id": "ds-001-96-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 001-96-TR",
+    "titulo": "Reglamento del Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Fomento del Empleo",
+    "nombre_comun": "Reglamento de la LPCL",
+    "fecha": null,
+    "temas": [
+      "despido"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Detalla cómo se aplica la ley de despido y contratos del régimen general. Incluye la regla que declara nulo el despido motivado por el diagnóstico de cáncer y obliga a adaptar el puesto si hace falta.",
+    "articulos": [
+      {
+        "numero": "Art. 48-A",
+        "que_dice": "Despido nulo por diagnóstico de cáncer, su tratamiento o sus efectos: se presume que el despido es por ese motivo si el empleador no prueba una causa justa; debe adaptarse el puesto sin afectar la salud del trabajador."
+      }
+    ],
+    "palabras_clave": [
+      "cáncer",
+      "me despidieron por enfermedad",
+      "despido nulo",
+      "adaptación del puesto"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, incluye este reglamento; compilación al 05/06/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=35",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Se cita solo el art. 48-A y, para plazos de hostilidad, el art. 57 (ver ficha de plazos). La fecha de publicación del reglamento no aparece en el texto consultado; confirma el resto de sus artículos antes de usarlos."
+  },
+  {
+    "id": "ds-007-2002-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 007-2002-TR",
+    "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 854, Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+    "nombre_comun": "Ley de jornada, horario y horas extras",
+    "fecha": "2002-07-04",
+    "temas": [
+      "horas-extras-y-jornada",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general",
+      "mype",
+      "agrario",
+      "hogar",
+      "cas"
+    ],
+    "resumen": "Fija la jornada máxima (8 horas diarias o 48 semanales), el horario, el refrigerio y el pago de horas extras. Las horas extras son voluntarias y se pagan con recargo.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Jornada ordinaria máxima: 8 horas diarias o 48 semanales; puede ser menor por ley, convenio o decisión del empleador."
+      },
+      {
+        "numero": "Art. 5",
+        "que_dice": "No entran en la jornada máxima los trabajadores de dirección, los no sujetos a fiscalización inmediata y quienes hacen servicios intermitentes de espera, vigilancia o custodia."
+      },
+      {
+        "numero": "Art. 7",
+        "que_dice": "Si trabajas en horario corrido tienes al menos 45 minutos de refrigerio, que no cuenta como jornada salvo convenio."
+      },
+      {
+        "numero": "Art. 8",
+        "que_dice": "Trabajo nocturno: no puede pagarse menos que la remuneración mínima mensual más 35%."
+      },
+      {
+        "numero": "Art. 9",
+        "que_dice": "Las horas extras son voluntarias; si el empleador te las impone debe pagarte además una indemnización del 100% del valor de la hora extra. Si trabajaste horas extras con conocimiento del empleador, se entienden autorizadas."
+      },
+      {
+        "numero": "Art. 10",
+        "que_dice": "Las horas extras se pagan con recargo mínimo de 25% las dos primeras y 35% las siguientes, o pueden compensarse con descanso si lo acuerdan por escrito."
+      },
+      {
+        "numero": "Art. 26 del reglamento (D.S. 008-2002-TR)",
+        "que_dice": "La compensación de horas extras con descanso debe constar por escrito y hacerse dentro del mes calendario siguiente, salvo pacto distinto."
+      }
+    ],
+    "palabras_clave": [
+      "horas extras",
+      "me hacen trabajar más de 8 horas",
+      "no me pagan horas extras",
+      "sobretiempo",
+      "refrigerio",
+      "turno de noche",
+      "trabajo nocturno",
+      "jornada de trabajo",
+      "salgo tarde"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, TUO D. Leg. 854 y reglamento; compilación al 09/08/2002)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120048",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado a 2002 (el reglamento D.S. 008-2002-TR se publicó el 4-07-2002). Circulan afirmaciones sobre una jornada de 40 horas, pero no existe ley ni reforma aprobada; la jornada vigente es de 8 horas diarias o 48 semanales. Confirma si hubo cambios recientes en El Peruano."
+  },
+  {
+    "id": "ds-001-97-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 001-97-TR",
+    "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 650, Ley de Compensación por Tiempo de Servicios",
+    "nombre_comun": "Ley de la CTS",
+    "fecha": null,
+    "temas": [
+      "cts",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Regula la CTS, el dinero que el empleador debe depositar en un banco o caja a tu nombre cada mayo y noviembre. Tras la Ley 32322 puedes retirar libremente el 100% de la CTS depositada, pero solo hasta el 31 de diciembre de 2026.",
+    "articulos": [
+      {
+        "numero": "Art. 3",
+        "que_dice": "Si dejas de trabajar y te corresponde una CTS menor a un semestre, el empleador debe pagarla directamente dentro de las 48 horas del cese."
+      },
+      {
+        "numero": "Art. 4",
+        "que_dice": "La CTS corresponde a trabajadores del régimen común que cumplen en promedio 4 horas diarias."
+      },
+      {
+        "numero": "Art. 21",
+        "que_dice": "Depósitos en mayo y noviembre: tantos dozavos de la remuneración de abril y octubre como meses completos trabajados en el semestre."
+      },
+      {
+        "numero": "Art. 22",
+        "que_dice": "El depósito debe hacerse dentro de los primeros 15 días naturales de mayo y noviembre."
+      },
+      {
+        "numero": "Art. 41",
+        "que_dice": "Retiro parcial de libre disposición hasta el 50% del depósito; por la Ley 32322, por única vez y hasta el 31-12-2026 se permite retirar el 100% de lo depositado en entidades financieras."
+      }
+    ],
+    "palabras_clave": [
+      "CTS",
+      "depósito de CTS",
+      "retirar CTS",
+      "mi empleador no depositó mi CTS",
+      "compensación por tiempo de servicios",
+      "liquidación",
+      "retiro 100% CTS"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, TUO D. Leg. 650 y reglamento; compilación al 17/12/2025)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 17-12-2025. Cambios recientes: Ley 32322 (9-05-2025), que permite retirar el 100% de la CTS depositada hasta el 31-12-2026, y D.S. 007-2025-TR (17-12-2025), que amplía el retiro total por enfermedad terminal o cáncer. Confirma si se prorrogó el plazo del 31-12-2026. La fecha de publicación original no se confirmó."
+  },
+  {
+    "id": "ley-27735",
+    "tipo": "ley",
+    "numero": "Ley N.° 27735",
+    "titulo": "Ley que regula el otorgamiento de las gratificaciones para los trabajadores del régimen de la actividad privada por Fiestas Patrias y Navidad",
+    "nombre_comun": "Ley de gratificaciones",
+    "fecha": "2002-05-28",
+    "temas": [
+      "gratificaciones",
+      "liquidacion-y-beneficios",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Todo trabajador privado tiene derecho a dos gratificaciones al año, por Fiestas Patrias y Navidad, cada una igual a una remuneración mensual. Si trabajaste menos de seis meses o ya no trabajas en la fecha, te corresponde la parte proporcional por meses completos.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Dos gratificaciones al año (Fiestas Patrias y Navidad), sea cual sea el tipo de contrato y el tiempo de servicios."
+      },
+      {
+        "numero": "Art. 2",
+        "que_dice": "Cada gratificación equivale a la remuneración que recibes cuando corresponde pagarla, incluyendo lo que recibes de forma regular."
+      },
+      {
+        "numero": "Art. 5",
+        "que_dice": "Se pagan en la primera quincena de julio y de diciembre."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Para cobrarla debes estar trabajando en esa fecha (o de vacaciones, licencia con goce o con subsidio); si llevas menos de seis meses es proporcional a los meses laborados."
+      },
+      {
+        "numero": "Art. 7",
+        "que_dice": "Si ya no trabajas en la fecha pero laboraste al menos un mes en el semestre, cobras la parte proporcional."
+      },
+      {
+        "numero": "Art. 8-A",
+        "que_dice": "Las gratificaciones no tienen descuentos de aportes salvo los de ley o los que autorices (según la Ley 29351, aplicación permanente desde la Ley 30334)."
+      }
+    ],
+    "palabras_clave": [
+      "gratificación",
+      "gratificación julio",
+      "gratificación diciembre",
+      "no me pagaron la gratificación",
+      "gratificación trunca",
+      "aguinaldo",
+      "cuánto me toca de gratificación"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 27735 y su reglamento; compilación al 05/12/2002)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60003",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "El texto consultado recoge modificaciones hasta la Ley 30334 (2015). El reglamento (D.S. 005-2002-TR, 4-07-2002) fija que la gratificación trunca se paga con los demás beneficios dentro de las 48 horas del cese (punto 5.4). Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "dleg-713",
+    "tipo": "decreto-legislativo",
+    "numero": "Decreto Legislativo N.° 713",
+    "titulo": "Decreto Legislativo que consolida la legislación sobre descansos remunerados de los trabajadores sujetos al régimen de la actividad privada",
+    "nombre_comun": "Ley de vacaciones, feriados y descanso semanal",
+    "fecha": "1991-11-08",
+    "temas": [
+      "vacaciones",
+      "remuneraciones",
+      "horas-extras-y-jornada"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Regula el descanso semanal, los feriados y las vacaciones de 30 días por año de servicio. Si no gozas tus vacaciones dentro del año siguiente, te corresponde pago triple.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Mínimo 24 horas consecutivas de descanso por semana, preferentemente domingo."
+      },
+      {
+        "numero": "Art. 3",
+        "que_dice": "Si trabajas tu día de descanso sin otro día de descanso en la semana, te pagan lo trabajado más una sobretasa del 100%."
+      },
+      {
+        "numero": "Art. 9",
+        "que_dice": "Trabajar un feriado no laborable sin descanso sustituto se paga con sobretasa de 100%."
+      },
+      {
+        "numero": "Art. 10",
+        "que_dice": "30 días calendario de vacaciones por año completo de servicios, sujeto al récord de días trabajados."
+      },
+      {
+        "numero": "Art. 22",
+        "que_dice": "Si cesas tras cumplir el año y el récord sin haber gozado las vacaciones, te pagan la remuneración vacacional íntegra; el récord incompleto se paga en dozavos y treintavos."
+      },
+      {
+        "numero": "Art. 23",
+        "que_dice": "Si no gozas el descanso dentro del año siguiente a aquel en que lo adquiriste, cobras: remuneración por trabajo, remuneración por descanso no gozado e indemnización de una remuneración."
+      }
+    ],
+    "palabras_clave": [
+      "vacaciones",
+      "no me dan vacaciones",
+      "vacaciones truncas",
+      "pago triple",
+      "feriado trabajado",
+      "domingo trabajado",
+      "descanso semanal",
+      "días feriados"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, D. Leg. 713 y reglamento; compilación al 08/07/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=110007",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 08-07-2023; la lista de feriados fue modificada por la Ley 31822 (8-07-2023). Para fraccionar las vacaciones revisa también el D. Leg. 1405 (2018)."
+  },
+  {
+    "id": "ley-28806",
+    "tipo": "ley",
+    "numero": "Ley N.° 28806",
+    "titulo": "Ley General de Inspección del Trabajo",
+    "nombre_comun": "Ley de inspección de SUNAFIL",
+    "fecha": "2006-07-22",
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Crea el sistema de inspección del trabajo (hoy a cargo de SUNAFIL y los gobiernos regionales) y dice cómo se inicia una inspección. Cualquiera puede denunciar infracciones laborales y la identidad del denunciante se mantiene en reserva.",
+    "articulos": [
+      {
+        "numero": "Art. 10",
+        "que_dice": "La inspección actúa de oficio por orden superior, que puede venir de una denuncia; denunciar infracciones sociolaborales es una acción pública."
+      },
+      {
+        "numero": "Art. 12",
+        "que_dice": "Las actuaciones inspectivas pueden iniciarse por orden superior, petición de otros órganos, denuncia o decisión interna."
+      },
+      {
+        "numero": "Art. 14",
+        "que_dice": "Si el inspector comprueba una infracción, puede recomendar, advertir o requerir al responsable que la corrija en un plazo determinado; estas medidas se notifican por escrito."
+      },
+      {
+        "numero": "Art. 37",
+        "que_dice": "Las infracciones se clasifican por gravedad en el reglamento; no hay multa si la infracción no está tipificada antes."
+      },
+      {
+        "numero": "Art. 40",
+        "que_dice": "La multa se reduce, por ejemplo al 30%, si se subsana la infracción en las condiciones que fija la ley."
+      }
+    ],
+    "palabras_clave": [
+      "denunciar a mi empleador",
+      "SUNAFIL",
+      "inspección de trabajo",
+      "denuncia laboral",
+      "multa a la empresa",
+      "inspector de trabajo"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 28806 y su reglamento; compilación al 26/02/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=47",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 26-02-2023; incluye modificaciones de los D. Leg. 1451 y 1499 (2020) y de la Ley 30814 (2018). La Ley 32353 (2025) cambia el art. 39 (multas máximas de 200, 100 y 50 UIT según gravedad, con tope de 300 UIT), pero solo cuando esa ley entre en vigencia."
+  },
+  {
+    "id": "ds-019-2006-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 019-2006-TR",
+    "titulo": "Reglamento de la Ley General de Inspección del Trabajo",
+    "nombre_comun": "Reglamento de la inspección laboral",
+    "fecha": "2006-10-29",
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Detalla cómo se presenta una denuncia, qué datos debe tener y cuáles son las infracciones leves, graves y muy graves en materias como relaciones laborales y seguridad y salud.",
+    "articulos": [
+      {
+        "numero": "Art. 8.4",
+        "que_dice": "La denuncia es una acción pública; por escrito debe incluir nombre, DNI y domicilio del denunciante (que se mantienen en reserva), los hechos, fecha, lugar y datos de quien se denuncia."
+      },
+      {
+        "numero": "Art. 23 y siguientes",
+        "que_dice": "Listan infracciones leves, graves y muy graves en materia de relaciones laborales y de seguridad y salud en el trabajo."
+      },
+      {
+        "numero": "Art. 23.2",
+        "que_dice": "Es infracción leve no entregar al trabajador, en plazo, las boletas de pago o las hojas de liquidación de CTS, utilidades u otros beneficios."
+      }
+    ],
+    "palabras_clave": [
+      "cómo denunciar",
+      "qué datos pide la denuncia",
+      "infracciones laborales",
+      "denuncia anónima",
+      "SUNAFIL"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, incluye este reglamento; compilación al 26/02/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=47",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 26-02-2023. Entre las infracciones leves figura no entregar boletas de pago ni hojas de liquidación de CTS, utilidades u otros beneficios (art. 23.2). Confirma el detalle de cada infracción grave o muy grave antes de citarla en una denuncia."
+  },
+  {
+    "id": "ley-29783",
+    "tipo": "ley",
+    "numero": "Ley N.° 29783",
+    "titulo": "Ley de Seguridad y Salud en el Trabajo",
+    "nombre_comun": "Ley de seguridad y salud en el trabajo",
+    "fecha": "2011-08-20",
+    "temas": [
+      "seguridad-y-salud",
+      "accidente-de-trabajo",
+      "hostilidad-laboral"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Obliga a todos los empleadores a prevenir riesgos y cuidar tu salud en el trabajo, incluso a empresas de servicios o contratistas que te destaquen. Puedes interrumpir tus labores ante peligro inminente y participar en la identificación de riesgos.",
+    "articulos": [
+      {
+        "numero": "Art. 2",
+        "que_dice": "Se aplica a todos los sectores y a trabajadores privados y públicos, incluidos los que trabajan por cuenta propia."
+      },
+      {
+        "numero": "Art. 49",
+        "que_dice": "Lista las obligaciones del empleador, empezando por garantizar la seguridad y salud en el centro de trabajo."
+      },
+      {
+        "numero": "Art. 63",
+        "que_dice": "Ante peligro inminente puedes interrumpir tus actividades y abandonar el lugar; no se retoma el trabajo mientras el riesgo no se controle."
+      },
+      {
+        "numero": "Art. 77",
+        "que_dice": "Los trabajadores de contratistas y subcontratistas tienen el mismo nivel de protección en seguridad y salud."
+      },
+      {
+        "numero": "Art. 78",
+        "que_dice": "Los trabajadores y sus representantes pueden examinar los factores que afectan su seguridad y proponer medidas."
+      },
+      {
+        "numero": "Art. 82",
+        "que_dice": "El empleador debe informar al Ministerio de Trabajo los accidentes mortales e incidentes peligrosos."
+      }
+    ],
+    "palabras_clave": [
+      "accidente de trabajo",
+      "me accidenté trabajando",
+      "peligro en el trabajo",
+      "no me dan casco",
+      "seguridad en el trabajo",
+      "riesgo laboral",
+      "EPP",
+      "comité de seguridad"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 29783 y su reglamento; compilación al 28/04/2022)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 28-04-2022; incluye la Ley 30222 (2014) y modificaciones del reglamento hasta 2021. Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ds-005-2012-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 005-2012-TR",
+    "titulo": "Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo",
+    "nombre_comun": "Reglamento de la ley de seguridad y salud",
+    "fecha": "2012-04-25",
+    "temas": [
+      "seguridad-y-salud",
+      "accidente-de-trabajo",
+      "hostilidad-laboral"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Precisa la ley de seguridad y salud: cómo se notifica un accidente, qué respuesta debe dar el empleador a tus sugerencias y qué se considera hostilidad contra los representantes de seguridad.",
+    "articulos": [
+      {
+        "numero": "Art. 105",
+        "que_dice": "Es acto de hostilidad toda acción sin causa objetiva que impida el trabajo de los miembros del comité o supervisores de seguridad y salud."
+      },
+      {
+        "numero": "Art. 106",
+        "que_dice": "El empleador debe responder por escrito las sugerencias de los trabajadores, indicando las medidas o por qué las rechaza."
+      },
+      {
+        "numero": "Art. 107",
+        "que_dice": "Solo los exámenes médicos catalogados como obligatorios pueden exigirse; negarte a otros no es falta sancionable (salvo excepciones)."
+      },
+      {
+        "numero": "Art. 110",
+        "que_dice": "El empleador debe notificar los accidentes mortales e incidentes peligrosos dentro de 24 horas; los centros médicos notifican accidentes y enfermedades ocupacionales en los plazos que fija la norma."
+      }
+    ],
+    "palabras_clave": [
+      "accidente de trabajo mortal",
+      "examen médico ocupacional",
+      "comité de seguridad",
+      "notificar accidente"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, incluye este reglamento; compilación al 28/04/2022)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 28-04-2022. Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ley-27942",
+    "tipo": "ley",
+    "numero": "Ley N.° 27942",
+    "titulo": "Ley de Prevención y Sanción del Hostigamiento Sexual",
+    "nombre_comun": "Ley de hostigamiento sexual",
+    "fecha": "2003-02-27",
+    "temas": [
+      "hostigamiento-sexual",
+      "hostilidad-laboral",
+      "despido"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Obliga a empleadores y entidades a prevenir e investigar el hostigamiento sexual en el trabajo. La víctima puede pedir el cese de la hostilidad o la indemnización, y debe hacerlo dentro de un plazo corto.",
+    "articulos": [
+      {
+        "numero": "Art. 10",
+        "que_dice": "Para el plazo de caducidad se aplica el art. 36 del TUO del D. Leg. 728 (30 días naturales)."
+      }
+    ],
+    "palabras_clave": [
+      "hostigamiento sexual",
+      "acoso sexual en el trabajo",
+      "mi jefe me acosa",
+      "denuncia por acoso",
+      "me tocan",
+      "chantaje sexual"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 27942 y su reglamento; compilación al 26/07/2021)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=79",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 26-07-2021; incluye el D. Leg. 1410 (2018). El art. 10 remite al plazo de 30 días naturales del TUO del D. Leg. 728. Confirma si hubo cambios posteriores a 2021."
+  },
+  {
+    "id": "ds-014-2019-mimp",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 014-2019-MIMP",
+    "titulo": "Reglamento de la Ley N.° 27942, Ley de Prevención y Sanción del Hostigamiento Sexual",
+    "nombre_comun": "Reglamento del hostigamiento sexual",
+    "fecha": "2019-07-22",
+    "temas": [
+      "hostigamiento-sexual",
+      "hostilidad-laboral"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Fija el procedimiento interno ante una queja de hostigamiento sexual: medidas de protección, atención médica y psicológica, plazos de investigación y el plazo para demandar.",
+    "articulos": [
+      {
+        "numero": "Art. 17",
+        "que_dice": "Quien recibe la queja debe poner a disposición de la víctima atención médica y psicológica en un plazo no mayor a un día hábil."
+      },
+      {
+        "numero": "Art. 18",
+        "que_dice": "Las medidas de protección se dictan en un máximo de 3 días hábiles desde la queja."
+      },
+      {
+        "numero": "Art. 26",
+        "que_dice": "Si demandas el cese de hostilidad o indemnización, el plazo de caducidad es de 30 días calendario desde el último acto de hostigamiento; si hubo procedimiento interno, cuenta desde la resolución final (o desde la fecha en que debió emitirse). Si el empleador no investiga ni protege, puedes acudir a SUNAFIL."
+      }
+    ],
+    "palabras_clave": [
+      "acoso sexual",
+      "medidas de protección",
+      "comité de intervención",
+      "denuncia hostigamiento",
+      "plazo para demandar hostigamiento"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, incluye este reglamento; compilación al 26/07/2021)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=79",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Modificado por el D.S. 021-2021-MIMP (26-07-2021). Texto actualizado a esa fecha; confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ley-29245",
+    "tipo": "ley",
+    "numero": "Ley N.° 29245",
+    "titulo": "Ley que regula los servicios de tercerización",
+    "nombre_comun": "Ley de tercerización",
+    "fecha": "2008-06-24",
+    "temas": [
+      "tercerizacion"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "La tercerización es legal solo si la empresa contratada hace una actividad especializada por su cuenta y riesgo y tiene autonomía; no puede ser solo prestar personal. Si es solo cesión de personal, los trabajadores pasan a ser de la empresa principal.",
+    "articulos": [
+      {
+        "numero": "Art. 2",
+        "que_dice": "Tercerizar requiere actividad especializada u obra, con recursos propios, responsabilidad por resultados y trabajadores bajo exclusiva subordinación de la tercerizadora; nunca la sola provisión de personal."
+      },
+      {
+        "numero": "Art. 5",
+        "que_dice": "Si el contrato no cumple los requisitos y es mera provisión de personal, los trabajadores tienen relación directa con la empresa principal."
+      },
+      {
+        "numero": "Art. 7",
+        "que_dice": "Los trabajadores de la tercerizadora tienen los mismos derechos que los trabajadores a plazo indeterminado en sus condiciones."
+      },
+      {
+        "numero": "Art. 9",
+        "que_dice": "La empresa principal responde solidariamente por derechos laborales y de seguridad social durante el desplazamiento y un año después."
+      }
+    ],
+    "palabras_clave": [
+      "services",
+      "trabajo por services",
+      "tercerización",
+      "mypes proveedoras",
+      "me contrató una contratista",
+      "soy de services",
+      "responsabilidad solidaria"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 29245, D. Leg. 1038 y reglamento; compilación al 24/05/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 24-05-2026; incluye el D. Leg. 1038 (25-06-2008). La validez del D.S. 001-2022-TR (actividades nucleares) estaba en revisión judicial según prensa; confirma su estado antes de usarlo."
+  },
+  {
+    "id": "ley-27626",
+    "tipo": "ley",
+    "numero": "Ley N.° 27626",
+    "titulo": "Ley que regula la actividad de las empresas especiales de servicios y de las cooperativas de trabajadores",
+    "nombre_comun": "Ley de intermediación laboral",
+    "fecha": "2002-01-09",
+    "temas": [
+      "tercerizacion",
+      "sin-contrato-o-planilla"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Regula la intermediación laboral (empresas de servicios que destacan personal). Solo se permite en casos de temporalidad, complementariedad o especialización, y no para la actividad principal permanente de la empresa usuaria.",
+    "articulos": [
+      {
+        "numero": "Art. 3",
+        "que_dice": "La intermediación solo procede por temporalidad, complementariedad o especialización; los destacados no pueden cubrir de forma permanente la actividad principal de la usuaria."
+      },
+      {
+        "numero": "Art. 5",
+        "que_dice": "Si se incumplen los supuestos y la inspección lo comprueba, se entiende que desde el inicio hubo contrato de trabajo con la empresa usuaria."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Los trabajadores destacados de manera temporal no pueden superar el 20% del total de trabajadores de la empresa usuaria."
+      }
+    ],
+    "palabras_clave": [
+      "services",
+      "empresa de servicios",
+      "intermediación laboral",
+      "me destacaron",
+      "cooperativa de trabajadores",
+      "20% de trabajadores"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 27626; compilación al 10/02/2020)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120035",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 10-02-2020. Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ley-30709",
+    "tipo": "ley",
+    "numero": "Ley N.° 30709",
+    "titulo": "Ley que prohíbe la discriminación remunerativa entre varones y mujeres",
+    "nombre_comun": "Ley de igualdad salarial",
+    "fecha": "2017-12-27",
+    "temas": [
+      "discriminacion-e-igualdad-salarial",
+      "maternidad-y-licencias",
+      "despido"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Prohíbe pagar distinto a varones y mujeres por trabajo de igual valor y obliga a las empresas a tener cuadros de categorías y funciones. También prohíbe despedir o no renovar el contrato por embarazo o lactancia.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Se prohíbe la discriminación remunerativa entre varones y mujeres: igual remuneración por igual trabajo."
+      },
+      {
+        "numero": "Art. 2",
+        "que_dice": "Las empresas deben tener cuadros de categorías y funciones; quienes no los tenían debían elaborarlos en 180 días."
+      },
+      {
+        "numero": "Art. 3",
+        "que_dice": "Las remuneraciones de cada categoría las fija el empleador sin discriminar."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Se prohíbe despedir o no renovar el contrato por embarazo o período de lactancia."
+      }
+    ],
+    "palabras_clave": [
+      "me pagan menos por ser mujer",
+      "igualdad salarial",
+      "discriminación",
+      "me despidieron embarazada",
+      "brecha salarial",
+      "embarazo despido"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 30709 y su reglamento D.S. 002-2018-TR; compilación al 19/11/2022)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120025",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 19-11-2022. La Resolución de Sala Plena N.° 012-2022-SUNAFIL/TFL (19-11-2022) fija un precedente de observancia obligatoria sobre este tema. Esta ley también modificó el art. 30 inc. b) del TUO del D. Leg. 728 (2017)."
+  },
+  {
+    "id": "ley-26644",
+    "tipo": "ley",
+    "numero": "Ley N.° 26644",
+    "titulo": "Ley que precisa el derecho al descanso pre y post natal de la trabajadora gestante",
+    "nombre_comun": "Descanso por maternidad (prenatal y postnatal)",
+    "fecha": "1996-06-27",
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "La trabajadora gestante tiene 49 días de descanso antes y 49 después del parto, y puede acumular parte del prenatal al postnatal si lo comunica con anticipación. Hay 30 días más en nacimientos múltiples o con discapacidad.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "49 días de descanso prenatal y 49 postnatal; el prenatal puede diferirse total o parcialmente y sumarse al postnatal si avisas al empleador al menos dos meses antes de la fecha probable de parto. Se agregan 30 días postnatal por parto múltiple o niño con discapacidad."
+      },
+      {
+        "numero": "Art. 3",
+        "que_dice": "Si el parto se adelanta, los días de adelanto se suman al postnatal; si se retrasa, esos días se pagan como descanso médico."
+      },
+      {
+        "numero": "Art. 4",
+        "que_dice": "Puedes pedir tus vacaciones pendientes a continuación del postnatal, avisando con 15 días de anticipación."
+      }
+    ],
+    "palabras_clave": [
+      "licencia por maternidad",
+      "descanso pre natal",
+      "post natal",
+      "embarazada",
+      "subsidio por maternidad",
+      "me quieren despedir embarazada"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 26644, Ley 27240 (lactancia) y Ley 29896 (lactarios); compilación al 15/06/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=92",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 15-06-2018; incluye modificaciones de las leyes 27402, 29992 y 30792. Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ley-27240",
+    "tipo": "ley",
+    "numero": "Ley N.° 27240",
+    "titulo": "Ley que otorga permiso por lactancia materna",
+    "nombre_comun": "Permiso de lactancia (1 hora diaria)",
+    "fecha": "1999-12-23",
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "La madre trabajadora tiene una hora diaria de permiso por lactancia hasta que su hijo cumpla un año; la hora se cuenta como trabajada y no se descuenta.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Una hora diaria de permiso por lactancia hasta que el hijo cumpla un año (una hora más en parto múltiple); se puede fraccionar en dos tiempos iguales y no se descuenta; el horario se acuerda con el empleador."
+      },
+      {
+        "numero": "Art. 1 (nota de la Ley 27403)",
+        "que_dice": "La hora de lactancia se considera efectivamente laborada y se paga."
+      }
+    ],
+    "palabras_clave": [
+      "lactancia",
+      "hora de lactancia",
+      "permiso por lactancia",
+      "amamantar",
+      "lactario"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 27240 dentro de la compilación de Ley 26644; compilación al 15/06/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=92",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Incluye la modificación de la Ley 28731 (13-05-2006). Texto actualizado al 15-06-2018."
+  },
+  {
+    "id": "ley-29409",
+    "tipo": "ley",
+    "numero": "Ley N.° 29409",
+    "titulo": "Ley que concede el derecho de licencia por paternidad a los trabajadores de la actividad pública y privada",
+    "nombre_comun": "Licencia por paternidad",
+    "fecha": "2009-09-20",
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "El padre trabajador tiene licencia remunerada de 10 días calendario por nacimiento natural o cesárea, y de 20 o 30 días en casos especiales (prematuro, parto múltiple, complicaciones graves, enfermedad congénita o discapacidad severa).",
+    "articulos": [
+      {
+        "numero": "Art. 2",
+        "que_dice": "10 días calendario consecutivos (parto natural o cesárea); 20 días por prematuros o partos múltiples; 30 días por enfermedad congénita terminal, discapacidad severa del hijo o complicaciones graves de salud de la madre. Se cuenta desde la fecha que elijas entre las alternativas de la ley."
+      }
+    ],
+    "palabras_clave": [
+      "licencia por paternidad",
+      "permiso por nacimiento de mi hijo",
+      "días por paternidad",
+      "papá trabajador"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 29409; compilación al 05/07/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=41",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 05-07-2018 (modificado por la Ley 30807). En 2026 hay dictámenes del Congreso para ampliar los días, pero no hay ley publicada; confirma en El Peruano antes de usar este plazo."
+  },
+  {
+    "id": "ds-010-2003-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 010-2003-TR",
+    "titulo": "Texto Único Ordenado de la Ley de Relaciones Colectivas de Trabajo",
+    "nombre_comun": "Ley de sindicatos, negociación colectiva y huelga",
+    "fecha": "2003-10-05",
+    "temas": [
+      "sindicatos-y-huelga",
+      "despido"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Regula los sindicatos, la negociación colectiva y la huelga. Nadie puede condicionar tu empleo a afiliarte o no a un sindicato, y los dirigentes tienen fuero sindical contra despidos y traslados sin causa justa.",
+    "articulos": [
+      {
+        "numero": "Art. 2",
+        "que_dice": "El Estado reconoce el derecho a sindicarse sin autorización previa."
+      },
+      {
+        "numero": "Art. 3",
+        "que_dice": "La afiliación es libre y voluntaria; no se puede condicionar el empleo a afiliarse, no afiliarse o desafiliarse."
+      },
+      {
+        "numero": "Art. 4",
+        "que_dice": "Estado y empleadores deben abstenerse de coactar o menoscabar el derecho de sindicación."
+      },
+      {
+        "numero": "Art. 31",
+        "que_dice": "El fuero sindical protege, por ejemplo, a quienes forman un sindicato desde la solicitud de registro y hasta tres meses después, y a los dirigentes."
+      },
+      {
+        "numero": "Art. 73",
+        "que_dice": "Para declarar una huelga se requiere, entre otros, decisión mayoritaria según el estatuto y comunicarla al empleador y a la Autoridad de Trabajo con al menos 5 días útiles de antelación (10 si es servicio público esencial)."
+      }
+    ],
+    "palabras_clave": [
+      "sindicato",
+      "me despidieron por sindicalizarme",
+      "huelga",
+      "fuero sindical",
+      "negociación colectiva",
+      "dirigente sindical",
+      "pliego de reclamos"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, TUO de la Ley de Relaciones Colectivas y reglamento; compilación al 19/04/2024)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=46",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 19-04-2024; incluye cambios de la Ley 31110 (2020) y otras."
+  },
+  {
+    "id": "ds-013-2013-produce",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 013-2013-PRODUCE",
+    "titulo": "Texto Único Ordenado de la Ley de Impulso al Desarrollo Productivo y al Crecimiento Empresarial",
+    "nombre_comun": "Ley MYPE (régimen laboral especial de micro y pequeña empresa)",
+    "fecha": "2013-12-28",
+    "temas": [
+      "despido",
+      "vacaciones",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "mype"
+    ],
+    "resumen": "Contiene el régimen laboral especial de micro y pequeña empresa: 15 días de vacaciones por año y una indemnización por despido menor que en el régimen general. Tiene una nota oficial que dice que la Ley 32353 lo deja sin efecto cuando se publique su reglamento.",
+    "articulos": [
+      {
+        "numero": "Art. 52",
+        "que_dice": "El trabajador de microempresa tiene derecho como mínimo a la remuneración mínima vital."
+      },
+      {
+        "numero": "Art. 53",
+        "que_dice": "Jornada, horario y sobretiempo se rigen por el TUO de jornada (D.S. 007-2002-TR)."
+      },
+      {
+        "numero": "Art. 55",
+        "que_dice": "Vacaciones: como mínimo 15 días calendario por año completo de servicios, aplicando el D. Leg. 713 en lo demás."
+      },
+      {
+        "numero": "Art. 56",
+        "que_dice": "Despido injustificado: en microempresa, 10 remuneraciones diarias por año con tope de 90; en pequeña empresa, 20 remuneraciones diarias por año con tope de 120."
+      }
+    ],
+    "palabras_clave": [
+      "mype",
+      "trabajo en una mype",
+      "microempresa",
+      "pequeña empresa",
+      "15 días de vacaciones",
+      "indemnización mype",
+      "régimen especial"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, TUO D.S. 013-2013-PRODUCE y Ley 32353; compilación al 27/05/2025)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=76",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 27-05-2025. IMPORTANTE: la Ley 32353 (27-05-2025) lo deja sin efecto, pero solo cuando se publique su reglamento, y no se encontró publicado. Mientras tanto se aplica este TUO. Confirma en El Peruano si el reglamento ya salió."
+  },
+  {
+    "id": "ley-32353",
+    "tipo": "ley",
+    "numero": "Ley N.° 32353",
+    "titulo": "Ley para la Formalización, Desarrollo y Competitividad de la Micro y Pequeña Empresa - MYPE",
+    "nombre_comun": "Nueva Ley MYPE",
+    "fecha": "2025-05-27",
+    "temas": [
+      "despido",
+      "vacaciones",
+      "gratificaciones",
+      "cts",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "mype"
+    ],
+    "resumen": "Nueva ley de micro y pequeña empresa que reemplaza al TUO anterior cuando entre en vigencia. Su régimen laboral especial da 15 días de vacaciones, CTS de 15 remuneraciones diarias por año (tope 90) y gratificaciones de media remuneración, para contratos nuevos.",
+    "articulos": [
+      {
+        "numero": "Art. 42",
+        "que_dice": "Rige para contratos celebrados desde su vigencia; los contratos anteriores siguen con sus condiciones."
+      },
+      {
+        "numero": "Art. 44",
+        "que_dice": "Régimen especial: CTS de 15 remuneraciones diarias por año (tope 90), dos gratificaciones de media remuneración cada una, utilidades y seguro de vida; la pequeña empresa suma SCTR."
+      },
+      {
+        "numero": "Art. 49",
+        "que_dice": "Vacaciones: mínimo 15 días calendario por año completo."
+      },
+      {
+        "numero": "Art. 50",
+        "que_dice": "Despido injustificado: microempresa 10 remuneraciones diarias por año (tope 90); pequeña empresa 20 por año (tope 120)."
+      }
+    ],
+    "palabras_clave": [
+      "nueva ley mype",
+      "mype 2025",
+      "cts mype",
+      "gratificación mype",
+      "régimen laboral especial mype"
+    ],
+    "estado": "sin-confirmar",
+    "enlaces": [
+      {
+        "titulo": "Texto consolidado, Archivo Digital de la Legislación del Perú (Congreso)",
+        "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32353-TXM.pdf",
+        "oficial": true
+      },
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, el TUO anterior y esta ley; compilación al 27/05/2025)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=76",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Entra en vigencia al día siguiente de publicarse su reglamento (se daban 70 días para aprobarlo). No se encontró ese reglamento publicado; confirma en El Peruano si ya entró en vigencia antes de aplicar su régimen laboral."
+  },
+  {
+    "id": "ley-31047",
+    "tipo": "ley",
+    "numero": "Ley N.° 31047",
+    "titulo": "Ley de las trabajadoras y trabajadores del hogar",
+    "nombre_comun": "Ley del trabajo del hogar",
+    "fecha": "2020-10-01",
+    "temas": [
+      "trabajo-del-hogar",
+      "remuneraciones",
+      "gratificaciones",
+      "vacaciones",
+      "cts",
+      "horas-extras-y-jornada",
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "hogar"
+    ],
+    "resumen": "Reconoce a las personas trabajadoras del hogar derechos casi iguales a los del régimen general: remuneración mínima, gratificaciones, CTS, 30 días de vacaciones, jornada de 8 horas y horas extras pagadas. Habilita la inspección en el domicilio y da valor a la versión de la trabajadora si el empleador impide pruebas.",
+    "articulos": [
+      {
+        "numero": "Art. 6",
+        "que_dice": "La remuneración se pacta libremente pero no puede ser menor a la remuneración mínima vital por jornada completa; las horas extras son voluntarias y se pagan."
+      },
+      {
+        "numero": "Art. 9",
+        "que_dice": "Dos gratificaciones, cada una igual a una remuneración mensual (primera quincena de julio y diciembre), y derecho a CTS."
+      },
+      {
+        "numero": "Art. 10",
+        "que_dice": "Jornada máxima de 8 horas diarias o 48 semanales; el tiempo que debes permanecer a disposición en el hogar cuenta como trabajo extraordinario."
+      },
+      {
+        "numero": "Art. 11",
+        "que_dice": "30 días de vacaciones tras un año continuo; feriado el 30 de marzo (Día de las Trabajadoras del Hogar)."
+      },
+      {
+        "numero": "Art. 13",
+        "que_dice": "Para renunciar avisas con 30 días de anticipación; el despido se rige por el art. 22 y siguientes del TUO del D. Leg. 728."
+      },
+      {
+        "numero": "Art. 23",
+        "que_dice": "El inspector puede entrar al domicilio con consentimiento o autorización judicial; si el empleador se resiste, se levanta acta con la versión de la denunciante como presunción de hechos ciertos."
+      },
+      {
+        "numero": "Art. 25",
+        "que_dice": "En juicio, el juez toma tu versión como presunción de hechos ciertos si hubo imposibilidad de obtener pruebas por culpa del empleador."
+      }
+    ],
+    "palabras_clave": [
+      "trabajadora del hogar",
+      "empleada doméstica",
+      "cama adentro",
+      "me pagan menos del mínimo",
+      "no me dan vacaciones empleada",
+      "cuidadora",
+      "niñera",
+      "domestica sin contrato"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 31047 y su reglamento D.S. 009-2021-TR; compilación al 01/10/2020)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=43",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 01-10-2020; incluye el reglamento D.S. 009-2021-TR (17-04-2021). Confirma si hubo cambios posteriores."
+  },
+  {
+    "id": "ley-31110",
+    "tipo": "ley",
+    "numero": "Ley N.° 31110",
+    "titulo": "Ley del régimen laboral agrario y de incentivos para el sector agrario y riego, agroexportador y agroindustrial",
+    "nombre_comun": "Ley del régimen laboral agrario",
+    "fecha": "2020-12-31",
+    "temas": [
+      "despido",
+      "remuneraciones",
+      "gratificaciones",
+      "cts",
+      "vacaciones",
+      "horas-extras-y-jornada",
+      "tercerizacion"
+    ],
+    "regimenes": [
+      "agrario"
+    ],
+    "resumen": "Es el régimen laboral de trabajadores del agro y agroindustria. Fija jornada de 8 horas, remuneración no menor a la mínima, gratificaciones y CTS como porcentajes, vacaciones de 30 días, indemnización de 45 remuneraciones diarias por año y prohíbe tercerizar solo para ceder personal en actividades principales.",
+    "articulos": [
+      {
+        "numero": "Art. 3 (a)",
+        "que_dice": "Los contratos pueden ser determinados o indeterminados y se pagan todos los derechos del TUO del D. Leg. 728 o su parte proporcional."
+      },
+      {
+        "numero": "Art. 3 (b)",
+        "que_dice": "Jornada ordinaria máxima de 8 horas diarias o 48 semanales."
+      },
+      {
+        "numero": "Art. 3 (c) y (d)",
+        "que_dice": "La remuneración básica no puede ser menor a la mínima; gratificaciones equivalen a 16.66% y CTS a 9.72% de la remuneración básica, y puedes elegir cobrarlas en sus plazos."
+      },
+      {
+        "numero": "Art. 3 (e)",
+        "que_dice": "Además recibes una Bonificación Especial por Trabajo Agrario (BETA) del 30% de la mínima, no remunerativa."
+      },
+      {
+        "numero": "Art. 3 (h)",
+        "que_dice": "Despido arbitrario: 45 remuneraciones diarias por año completo, con tope de 360."
+      },
+      {
+        "numero": "Art. 3 (j)",
+        "que_dice": "Horas extras con recargo de 25% las dos primeras y 35% las siguientes."
+      },
+      {
+        "numero": "Art. 3 (k)",
+        "que_dice": "Utilidades: 5% (2021 a 2023), 7.5% (2024 a 2026) y 10% desde 2027."
+      },
+      {
+        "numero": "Art. 3 (l)",
+        "que_dice": "Se prohíbe la intermediación o tercerización que sea simple cesión de personal en las actividades principales."
+      },
+      {
+        "numero": "Art. 4 (c)",
+        "que_dice": "Si trabajas por temporadas, el empleador debe convocarte dentro de los 15 días anteriores al inicio de la temporada; pasado ese plazo caduca tu derecho a pedir ser readmitido."
+      }
+    ],
+    "palabras_clave": [
+      "trabajo agrario",
+      "agroexportación",
+      "trabajo en el campo",
+      "temporada",
+      "BETA",
+      "cosecha",
+      "mi contrato de temporada",
+      "agroindustria"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ley 31110 en El Peruano (página con el texto)",
+        "url": "https://busquedas.elperuano.pe/normaslegales/ley-del-regimen-laboral-agrario-y-de-incentivos-para-el-sect-ley-n-31110-1916568-7/",
+        "oficial": true
+      },
+      {
+        "titulo": "Texto consolidado, Archivo Digital de la Legislación del Perú (Congreso)",
+        "url": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/31110-TXM.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "La Ley 32434 (septiembre de 2025, transformación productiva del sector agrario) no la modifica según la información disponible; hay proyectos en el Congreso para cambiar sus arts. 4, 9 y 10, sin aprobar. Su reglamento es el D.S. 005-2021-MIDAGRI (30-03-2021)."
+  },
+  {
+    "id": "dleg-1057",
+    "tipo": "decreto-legislativo",
+    "numero": "Decreto Legislativo N.° 1057",
+    "titulo": "Decreto Legislativo que regula el régimen especial de contratación administrativa de servicios",
+    "nombre_comun": "CAS (Contrato Administrativo de Servicios)",
+    "fecha": "2008-06-28",
+    "temas": [
+      "contratos-temporales",
+      "despido",
+      "gratificaciones",
+      "vacaciones",
+      "seguro-y-pensiones"
+    ],
+    "regimenes": [
+      "cas",
+      "publico"
+    ],
+    "resumen": "Regula el CAS, la contratación laboral en el Estado. Da derechos como jornada de 8 horas, 30 días de vacaciones, gratificaciones y afiliación a salud y pensiones. Si el despido no tiene causa o no se prueba, el juez declara su nulidad y repone al trabajador.",
+    "articulos": [
+      {
+        "numero": "Art. 3",
+        "que_dice": "El CAS es una modalidad especial de contratación laboral exclusiva del Estado; se aplica supletoriamente la Ley del Servicio Civil en lo que favorezca al trabajador (redacción de la Ley 32563 de 2026)."
+      },
+      {
+        "numero": "Art. 5",
+        "que_dice": "El CAS puede ser a plazo indeterminado (previo concurso), a plazo determinado o supeditado a confianza."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Derechos: remuneración no menor a la mínima, jornada máxima de 8 h/48 h, descanso semanal, refrigerio, gratificaciones por Fiestas Patrias y Navidad, 30 días de vacaciones, licencias, libertad sindical, pensiones, EsSalud y certificado de trabajo."
+      },
+      {
+        "numero": "Art. 10",
+        "que_dice": "Extinción del contrato; la renuncia exige aviso de 30 días naturales; si el despido no tiene causa o no se prueba, el juez declara la nulidad y la reposición."
+      }
+    ],
+    "palabras_clave": [
+      "CAS",
+      "contrato administrativo de servicios",
+      "trabajo en el Estado",
+      "trabajo en la municipalidad",
+      "me despidieron del CAS",
+      "gratificación CAS",
+      "vacaciones CAS",
+      "reposición CAS"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, D. Leg. 1057 y reglamento; compilación al 19/07/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=64",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 19-07-2026. Cambios recientes: Ley 32563 (23-03-2026, define el CAS y fija las gratificaciones en una remuneración mensual) y Ley 32732 (19-07-2026, vacaciones). Confirma el plazo para demandar en CAS antes de usarlo."
+  },
+  {
+    "id": "ley-31572",
+    "tipo": "ley",
+    "numero": "Ley N.° 31572",
+    "titulo": "Ley del Teletrabajo",
+    "nombre_comun": "Ley del teletrabajo",
+    "fecha": "2022-09-11",
+    "temas": [
+      "teletrabajo",
+      "horas-extras-y-jornada",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Regula el trabajo remoto: es voluntario y reversible, el empleador debe dar o compensar equipos, internet y energía, y debes poder desconectarte fuera de tu jornada.",
+    "articulos": [
+      {
+        "numero": "Art. 3",
+        "que_dice": "El teletrabajo es voluntario y reversible, total o parcial, temporal o permanente."
+      },
+      {
+        "numero": "Art. 8",
+        "que_dice": "El empleador tiene las mismas obligaciones que con el trabajo presencial, debe entregar o compensar equipos, internet y energía eléctrica, respetar la desconexión digital y capacitar."
+      },
+      {
+        "numero": "Art. 20",
+        "que_dice": "En empresas privadas, el empleador asume la compensación de gastos por el uso de equipos, salvo pacto distinto."
+      },
+      {
+        "numero": "Art. 22",
+        "que_dice": "Derecho a la desconexión digital fuera de la jornada: no estás obligado a responder comunicaciones, salvo fuerza mayor o circunstancias excepcionales."
+      }
+    ],
+    "palabras_clave": [
+      "teletrabajo",
+      "trabajo remoto",
+      "home office",
+      "desconexión digital",
+      "internet pagado por la empresa",
+      "trabajar desde casa"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 31572 y su reglamento D.S. 002-2023-TR; compilación al 22/07/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90007",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 22-07-2026. Modificada por la Ley 32102 (22-07-2024); su reglamento (26-02-2023) fue modificado por el D.S. 009-2026-TR (22-07-2026)."
+  },
+  {
+    "id": "ley-28518",
+    "tipo": "ley",
+    "numero": "Ley N.° 28518",
+    "titulo": "Ley sobre modalidades formativas laborales",
+    "nombre_comun": "Ley de practicantes y modalidades formativas",
+    "fecha": "2005-05-24",
+    "temas": [
+      "modalidades-formativas",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "formativo"
+    ],
+    "resumen": "Regula las prácticas y otras modalidades formativas: no son un contrato de trabajo, pero deben tener convenio escrito, jornada máxima y una subvención. Si no hay convenio, haces tareas ajenas a tu formación o continúas fuera del plazo, se considera relación laboral común.",
+    "articulos": [
+      {
+        "numero": "Art. 3",
+        "que_dice": "Las modalidades formativas no se rigen por la normativa laboral común, sino por esta ley."
+      },
+      {
+        "numero": "Art. 44",
+        "que_dice": "Jornada formativa máxima de 8 horas diarias o 48 semanales (6 horas o 30 semanales en prácticas preprofesionales con predominio del centro de formación)."
+      },
+      {
+        "numero": "Art. 45",
+        "que_dice": "La subvención mensual no puede ser menor a una remuneración mínima con jornada completa; en jornadas menores es proporcional."
+      },
+      {
+        "numero": "Art. 51",
+        "que_dice": "Se desnaturaliza y hay relación laboral común si no hay convenio firmado, si no hay capacitación o haces labores ajenas a tus estudios, si continúas tras el vencimiento o si hay simulación o fraude."
+      },
+      {
+        "numero": "Art. 42, incisos 5 y 6",
+        "que_dice": "Obligaciones de la empresa: descanso de 15 días subvencionado si la modalidad dura más de 12 meses y media subvención adicional cada seis meses de duración continua."
+      }
+    ],
+    "palabras_clave": [
+      "practicante",
+      "prácticas preprofesionales",
+      "prácticas profesionales",
+      "convenio de prácticas",
+      "me pagan menos del sueldo mínimo practicante",
+      "practicante hace trabajo de planilla",
+      "modalidad formativa"
+    ],
+    "estado": "sin-confirmar",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 28518 y su reglamento; compilación al 10/11/2016)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=36",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "El texto actualizado disponible es de noviembre de 2016. Existen normas posteriores (Ley 31396, D. Leg. 1401) y en 2026 hay dictámenes que modificarían el art. 12. Confirma los artículos contra el texto vigente."
+  },
+  {
+    "id": "ley-29497",
+    "tipo": "ley",
+    "numero": "Ley N.° 29497",
+    "titulo": "Nueva Ley Procesal del Trabajo",
+    "nombre_comun": "NLPT (el juicio laboral)",
+    "fecha": "2010-01-15",
+    "temas": [
+      "despido",
+      "liquidacion-y-beneficios",
+      "inspeccion-y-denuncia",
+      "recibos-por-honorarios",
+      "sin-contrato-o-planilla"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Es la ley que ordena los juicios laborales. Ayuda al trabajador: se presume el vínculo laboral si probaste que trabajaste, el empleador debe probar que pagó, y en demandas pequeñas puedes quedar exonerado de costas.",
+    "articulos": [
+      {
+        "numero": "Art. 5",
+        "que_dice": "La cuantía del juicio es la suma de todo lo pedido en la demanda, liquidado por el demandante."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Puedes demandar donde está el domicilio del demandado o el último lugar donde trabajaste."
+      },
+      {
+        "numero": "Art. 14",
+        "que_dice": "El juez exonera al trabajador de costas y costos si lo reclamado no supera 70 URP, salvo mala fe."
+      },
+      {
+        "numero": "Art. 23",
+        "que_dice": "Si se acredita que prestaste servicios, se presume contrato indefinido; el empleador debe probar el pago, el cumplimiento de normas y la causa del despido."
+      },
+      {
+        "numero": "Art. 32",
+        "que_dice": "La apelación de la sentencia en procesos ordinario y abreviado debe presentarse en 5 días hábiles."
+      }
+    ],
+    "palabras_clave": [
+      "demandar a mi empleador",
+      "juicio laboral",
+      "demanda laboral",
+      "carga de la prueba",
+      "costas del proceso",
+      "apelar sentencia",
+      "cuánto cuesta demandar",
+      "trabajo con recibos por honorarios",
+      "falso independiente"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 29497; compilación al 24/01/2026)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=48",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 24-01-2026; incluye la Ley 32155 (7-11-2024) sobre competencias."
+  },
+  {
+    "id": "ley-27321",
+    "tipo": "ley",
+    "numero": "Ley N.° 27321",
+    "titulo": "Ley que establece nuevo plazo de prescripción de las acciones derivadas de la relación laboral",
+    "nombre_comun": "Ley de prescripción laboral (4 años)",
+    "fecha": "2000-07-22",
+    "temas": [
+      "liquidacion-y-beneficios",
+      "despido",
+      "cts",
+      "vacaciones",
+      "gratificaciones"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Las acciones derivadas de la relación laboral prescriben a los 4 años contados desde el día siguiente en que se extingue el vínculo laboral. Es el plazo para reclamar CTS, vacaciones, gratificaciones y otros beneficios no pagados.",
+    "articulos": [
+      {
+        "numero": "Artículo único",
+        "que_dice": "Las acciones por derechos derivados de la relación laboral prescriben a los 4 años, contados desde el día siguiente de la extinción del vínculo laboral."
+      },
+      {
+        "numero": "Disposición transitoria",
+        "que_dice": "La prescripción que empezó antes de su vigencia se rige por la ley anterior."
+      }
+    ],
+    "palabras_clave": [
+      "prescripción",
+      "cuánto tiempo tengo para reclamar",
+      "reclamar beneficios sociales",
+      "4 años",
+      "me deben desde hace años",
+      "plazo para demandar CTS"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ley 27321 en el Archivo Digital de la Legislación del Perú (Congreso, página de El Peruano del 22-07-2000)",
+        "url": "https://leyes.congreso.gob.pe/Documentos/Leyes/27321.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Hay dictámenes de la Comisión de Trabajo del Congreso (2026) que proponen ampliar el plazo a 10 años, pero no hay ley publicada. Confirma en El Peruano antes de usar este plazo."
+  },
+  {
+    "id": "dleg-892",
+    "tipo": "decreto-legislativo",
+    "numero": "Decreto Legislativo N.° 892",
+    "titulo": "Decreto Legislativo que regula el derecho de los trabajadores a participar en las utilidades de las empresas que desarrollan actividades generadoras de rentas de tercera categoría",
+    "nombre_comun": "Utilidades",
+    "fecha": "1996-11-11",
+    "temas": [
+      "remuneraciones",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Fija el reparto de utilidades de las empresas: un porcentaje de la renta anual según la actividad (5%, 8% o 10%), repartido 50% por días trabajados y 50% por remuneraciones, con tope de 18 remuneraciones mensuales.",
+    "articulos": [
+      {
+        "numero": "Art. 2",
+        "que_dice": "Porcentajes por actividad: pesca, telecomunicaciones e industria 10%; minería y comercio al por mayor y menor, 8%; otras actividades 5%; reparto 50% por días laborados y 50% por remuneraciones, con tope de 18 remuneraciones."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Las utilidades se reparten dentro de los 30 días naturales siguientes al vencimiento del plazo de la declaración jurada anual del impuesto a la renta; pasado ese plazo y con requerimiento escrito corren intereses."
+      },
+      {
+        "numero": "Art. 7",
+        "que_dice": "El empleador debe entregar una liquidación que explique cómo calculó tu participación."
+      },
+      {
+        "numero": "Art. 9",
+        "que_dice": "Si dejaste de trabajar antes del reparto, puedes cobrar tu participación dentro del plazo de prescripción."
+      }
+    ],
+    "palabras_clave": [
+      "utilidades",
+      "reparto de utilidades",
+      "no me pagaron utilidades",
+      "participación en utilidades",
+      "cuánto me toca de utilidades"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, D. Leg. 892 y reglamento; compilación al 19/08/2018)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=39",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 19-08-2018; incluye cambios de las leyes 30792 y 29783. Confirma si hubo cambios posteriores en los porcentajes o el tope."
+  },
+  {
+    "id": "ley-25129",
+    "tipo": "ley",
+    "numero": "Ley N.° 25129",
+    "titulo": "Ley de asignación familiar",
+    "nombre_comun": "Asignación familiar",
+    "fecha": "1989-12-06",
+    "temas": [
+      "remuneraciones",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Los trabajadores privados con hijos menores de 18 años reciben una asignación mensual equivalente al 10% del ingreso mínimo legal; se extiende mientras el hijo estudie estudios superiores (hasta 6 años después de los 18) o tenga discapacidad severa.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Los trabajadores privados cuyas remuneraciones no se fijan por negociación colectiva reciben el 10% del ingreso mínimo legal por asignación familiar."
+      },
+      {
+        "numero": "Art. 2",
+        "que_dice": "Tienen derecho quienes tengan uno o más hijos menores de 18 años; se extiende hasta 6 años más si el hijo estudia estudios superiores, y para hijos con discapacidad severa certificada."
+      }
+    ],
+    "palabras_clave": [
+      "asignación familiar",
+      "bono por hijos",
+      "10% del sueldo mínimo",
+      "me corresponde asignación familiar"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, Ley 25129; compilación al 01/03/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120018",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 01-03-2023; el art. 2 fue modificado por la Ley 31600 (3-11-2022)."
+  },
+  {
+    "id": "ds-003-98-sa",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 003-98-SA",
+    "titulo": "Normas técnicas del Seguro Complementario de Trabajo de Riesgo",
+    "nombre_comun": "SCTR",
+    "fecha": "1998-04-14",
+    "temas": [
+      "seguro-y-pensiones",
+      "accidente-de-trabajo",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Obliga a las empresas que realizan actividades de riesgo (como minería o construcción, según el anexo) a contratar el SCTR para todos sus trabajadores, que cubre salud y pensiones por accidente o enfermedad ocupacional. Si una empresa contrata servicios de intermediarias o contratistas, debe verificar que sus trabajadores estén asegurados.",
+    "articulos": [
+      {
+        "numero": "Art. 5",
+        "que_dice": "Las entidades empleadoras con actividades de riesgo deben contratar el SCTR a su costo; quien contrata obras o servicios debe verificar el seguro de los destacados o responde solidariamente."
+      },
+      {
+        "numero": "Art. 6",
+        "que_dice": "Todos los trabajadores del centro de trabajo con actividades de riesgo están asegurados obligatoriamente, sean eventuales, temporales o permanentes."
+      },
+      {
+        "numero": "Art. 13",
+        "que_dice": "La cobertura de salud incluye atención médica hasta la recuperación, rehabilitación y prótesis."
+      }
+    ],
+    "palabras_clave": [
+      "SCTR",
+      "seguro complementario de trabajo de riesgo",
+      "seguro por accidente de trabajo",
+      "minería seguro",
+      "trabajo de riesgo"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (Normas Legales Actualizadas, D.S. 003-98-SA; compilación al 11/08/2023)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120049",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Texto actualizado al 11-08-2023. Las actividades de riesgo se listan en el anexo 5 del D.S. 009-97-SA; confirma allí si tu actividad está incluida."
+  }
+]

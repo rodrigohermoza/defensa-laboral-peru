@@ -1,0 +1,312 @@
+[
+  {
+    "id": "sunafil-denuncia-virtual",
+    "nombre": "Denuncia virtual ante SUNAFIL",
+    "entidad": "SUNAFIL (MTPE)",
+    "para_que": "Denunciar que una empresa privada no cumple la ley laboral, por ejemplo no pagar gratificaciones o pagar solo la mitad del sueldo.",
+    "cuando_usarlo": "Si trabajas o trabajaste en una empresa privada que no cumple las normas laborales generales.",
+    "costo": "No indicado en la página oficial.",
+    "requisitos": [
+      "Número de RUC de la empresa",
+      "Dirección del centro de trabajo a denunciar",
+      "Documentos que sustenten la denuncia (boletas de pago, contrato) escaneados en PDF",
+      "Correo electrónico",
+      "Número de celular personal"
+    ],
+    "telefono": "0800-16872",
+    "enlaces": [
+      {
+        "titulo": "Denunciar incumplimientos laborales de una empresa privada (gob.pe)",
+        "url": "https://www.gob.pe/9972-denunciar-incumplimientos-laborales-de-una-empresa-privada",
+        "oficial": true
+      },
+      {
+        "titulo": "Cómo realizar una denuncia laboral ante la Sunafil (nota oficial)",
+        "url": "https://www.gob.pe/institucion/sunafil/noticias/892716-como-realizar-una-denuncia-laboral-ante-la-sunafil",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "despido",
+      "renuncia-forzada",
+      "liquidacion-y-beneficios",
+      "cts",
+      "gratificaciones",
+      "vacaciones",
+      "horas-extras-y-jornada",
+      "remuneraciones",
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios",
+      "contratos-temporales",
+      "tercerizacion",
+      "hostigamiento-sexual",
+      "hostilidad-laboral",
+      "discriminacion-e-igualdad-salarial",
+      "maternidad-y-licencias",
+      "seguridad-y-salud",
+      "accidente-de-trabajo",
+      "sindicatos-y-huelga",
+      "modalidades-formativas",
+      "trabajo-del-hogar",
+      "teletrabajo",
+      "inspeccion-y-denuncia"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "No es anónima, porque pide tus datos, pero la Ley 28806 obliga a la inspección a mantener en reserva la existencia de la denuncia y tu identidad. El 0800-16872 es para consultas, no para presentar la denuncia."
+  },
+  {
+    "id": "sunafil-verifica-planilla",
+    "nombre": "Verifica tu Chamba (consulta si estás en planilla)",
+    "entidad": "SUNAFIL (MTPE)",
+    "para_que": "Saber si tu empleador te registró en la planilla electrónica.",
+    "cuando_usarlo": "Si sospechas que tu empleador no te declara en planilla.",
+    "costo": "No indicado en la página oficial.",
+    "requisitos": [
+      "Documento de identidad",
+      "RUC de la empresa donde laboras"
+    ],
+    "telefono": null,
+    "enlaces": [
+      {
+        "titulo": "Verificar si estás en planilla (gob.pe)",
+        "url": "https://www.gob.pe/institucion/sunafil/pages/11525-verificar-si-estas-en-planilla",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Ojo: si no apareces en planilla, el aplicativo envía una alerta a la casilla electrónica de la empresa."
+  },
+  {
+    "id": "mtpe-asesorias-laborales",
+    "nombre": "Asesoría laboral del MTPE (cita en línea)",
+    "entidad": "Ministerio de Trabajo y Promoción del Empleo (MTPE)",
+    "para_que": "Recibir orientación sobre temas laborales, como consultas al trabajador y empleador o liquidación de beneficios sociales.",
+    "cuando_usarlo": "Si tienes dudas sobre tus derechos laborales o sobre cómo calcular tus beneficios tras un cese.",
+    "costo": "No indicado en la página oficial.",
+    "requisitos": [
+      "DNI, pasaporte, carné de extranjería o permiso temporal de permanencia",
+      "Número de teléfono",
+      "Correo electrónico",
+      "Reservar la cita en línea"
+    ],
+    "telefono": null,
+    "enlaces": [
+      {
+        "titulo": "Acceder a asesorías sobre temas laborales en el MTPE (gob.pe)",
+        "url": "https://www.gob.pe/23752-acceder-a-asesorias-sobre-temas-laborales-en-el-ministerio-de-trabajo-y-promocion-del-empleo",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "despido",
+      "renuncia-forzada",
+      "liquidacion-y-beneficios",
+      "cts",
+      "gratificaciones",
+      "vacaciones",
+      "horas-extras-y-jornada",
+      "remuneraciones",
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios",
+      "contratos-temporales",
+      "tercerizacion",
+      "hostigamiento-sexual",
+      "hostilidad-laboral",
+      "discriminacion-e-igualdad-salarial",
+      "maternidad-y-licencias",
+      "seguridad-y-salud",
+      "accidente-de-trabajo",
+      "sindicatos-y-huelga",
+      "modalidades-formativas",
+      "trabajo-del-hogar",
+      "teletrabajo",
+      "inspeccion-y-denuncia"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Es orientación, no defensa en un juicio; para demandar, mira el patrocinio judicial. Los servicios varían según la sede virtual que elijas."
+  },
+  {
+    "id": "mtpe-patrocinio-judicial",
+    "nombre": "Patrocinio judicial gratuito (MTPE)",
+    "entidad": "MTPE - Dirección Regional de Trabajo y Promoción del Empleo de Lima Metropolitana",
+    "para_que": "Un abogado del MTPE te defiende en un juicio laboral, desde la demanda hasta la ejecución de la sentencia.",
+    "cuando_usarlo": "Si vas a demandar por beneficios o despido y no tienes abogado propio.",
+    "costo": "Gratuito, según la carta de servicios.",
+    "requisitos": [
+      "Ser trabajador o ex trabajador",
+      "Remuneración no mayor a 2 remuneraciones mínimas, según la carta",
+      "Total de la prestación no mayor a 70 URP (o lo que disponga el Poder Judicial)",
+      "Presentar documentos o pruebas que sustenten el reclamo",
+      "Declarar fecha de ingreso, fecha y motivo del cese y última remuneración (declaración jurada)"
+    ],
+    "telefono": "630 60 00 anexo 1038",
+    "enlaces": [
+      {
+        "titulo": "Carta de servicios del patrocinio judicial gratuito (MTPE, PDF)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7454362/6348124-carta_de_servicios_patrocinio_judicial_gratuito.pdf",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "despido",
+      "liquidacion-y-beneficios",
+      "cts",
+      "gratificaciones",
+      "vacaciones",
+      "remuneraciones"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Es de Lima Metropolitana. La carta de servicios tenía vigencia de dos años desde el 27 de marzo de 2024: confirma requisitos y teléfono antes de ir."
+  },
+  {
+    "id": "trabaja-sin-acoso",
+    "nombre": "Trabaja Sin Acoso (hostigamiento sexual laboral)",
+    "entidad": "Ministerio de Trabajo y Promoción del Empleo (MTPE)",
+    "para_que": "Orientación legal y psicológica gratuita si sufres hostigamiento sexual en el trabajo.",
+    "cuando_usarlo": "Si sufres acoso sexual en un centro de trabajo del sector privado.",
+    "costo": "Gratuito, según la campaña oficial.",
+    "requisitos": [
+      "Llamar a la Línea 1819",
+      "O reservar una cita en extranet.trabajo.gob.pe"
+    ],
+    "telefono": "1819",
+    "enlaces": [
+      {
+        "titulo": "¿Acoso? ¡Denuncia! El hostigamiento sexual laboral es delito (gob.pe)",
+        "url": "https://www.gob.pe/institucion/mtpe/campa%C3%B1as/139721-acoso-denuncia-el-hostigamiento-sexual-laboral-es-delito",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "hostigamiento-sexual"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "La campaña no dice si la denuncia puede ser anónima ni con reserva de identidad. Trabaja Sin Acoso orienta; no investiga. Según la campaña, las denuncias de hostigamiento sexual en el sector privado se presentan ante SUNAFIL por su plataforma digital. En el sector público usar Estado Sin Acoso (SERVIR)."
+  },
+  {
+    "id": "defensa-publica-alegra",
+    "nombre": "Defensa Pública (Centros ALEGRA)",
+    "entidad": "Ministerio de Justicia y Derechos Humanos (MINJUSDH)",
+    "para_que": "Asistencia legal gratuita para personas sin recursos. El directorio de centros ALEGRA ubica la sede más cercana.",
+    "cuando_usarlo": "Si no tienes recursos para pagar un abogado. Confirma en la sede si atienden tu caso laboral.",
+    "costo": "Gratuito para personas de escasos recursos, según la página oficial.",
+    "requisitos": [
+      "No contar con recursos económicos, estar desempleado o tener ingresos menores a una remuneración mínima vital (Ley 29360)"
+    ],
+    "telefono": null,
+    "enlaces": [
+      {
+        "titulo": "Dirección General de Defensa Pública y Acceso a la Justicia (gob.pe)",
+        "url": "https://www.gob.pe/11894",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "La página no menciona los casos laborales: pregunta en la sede si atienden el tuyo."
+  },
+  {
+    "id": "defensoria-del-pueblo-queja",
+    "nombre": "Queja ante la Defensoría del Pueblo",
+    "entidad": "Defensoría del Pueblo",
+    "para_que": "Presentar una queja o consulta si una entidad pública o una empresa de servicios públicos no respeta tus derechos.",
+    "cuando_usarlo": "Cuando el problema es con una institución del Estado o un servicio público. Si es con un empleador privado, ver SUNAFIL.",
+    "costo": "La línea 0800-15-170 es gratuita, según nota oficial de la Defensoría. La página del trámite no menciona costo.",
+    "requisitos": [
+      "Número de DNI o nombres y apellidos",
+      "Datos de contacto",
+      "Descripción breve de los hechos y de lo que buscas",
+      "Copias de documentos relacionados, si los tienes"
+    ],
+    "telefono": "0800-15170",
+    "enlaces": [
+      {
+        "titulo": "Presentar queja ante la Defensoría del Pueblo (gob.pe)",
+        "url": "https://www.gob.pe/10179-presentar-queja-ante-la-defensoria-del-pueblo",
+        "oficial": true
+      },
+      {
+        "titulo": "Nota oficial sobre explotación laboral (defensoria.gob.pe)",
+        "url": "https://www.defensoria.gob.pe/al-confirmarse-condena-de-mas-de-30-anos-por-caso-galeria-nicolini-la-defensoria-del-pueblo-hace-un-llamado-a-la-accion-contra-la-explotacion-laboral-en-el-pais/",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Pide identificarte con DNI o nombres; no dice que la queja pueda ser anónima."
+  },
+  {
+    "id": "servir-central-sector-publico",
+    "nombre": "Central telefónica SERVIR (sector público)",
+    "entidad": "Autoridad Nacional del Servicio Civil (SERVIR)",
+    "para_que": "Consultas sobre temas laborales en la administración pública y sobre denuncias laborales de servidores públicos.",
+    "cuando_usarlo": "Si trabajas para el Estado (por ejemplo CAS o plazo fijo) y tienes una consulta o denuncia laboral.",
+    "costo": "Línea gratuita 0-800-10024, según la página.",
+    "requisitos": [],
+    "telefono": "0-800-10024 (también (01) 2063370)",
+    "enlaces": [
+      {
+        "titulo": "Central Telefónica de SERVIR (gob.pe)",
+        "url": "https://www.gob.pe/34912-central-telefonica-de-la-autoridad-nacional-de-servicio-civil-servir",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Atención de lunes a viernes de 9:00 a 17:00 según la página. Opción 1: temas laborales del sector público; opción 2: denuncias laborales. La página no dice si la denuncia puede ser anónima."
+  },
+  {
+    "id": "servir-estado-sin-acoso",
+    "nombre": "Estado Sin Acoso (sector público)",
+    "entidad": "Autoridad Nacional del Servicio Civil (SERVIR)",
+    "para_que": "Orientación en casos de hostigamiento sexual en entidades del Estado.",
+    "cuando_usarlo": "Si sufres hostigamiento sexual en una entidad pública.",
+    "costo": "Gratuito, según la página.",
+    "requisitos": [],
+    "telefono": "080000176",
+    "enlaces": [
+      {
+        "titulo": "Central Telefónica de SERVIR (gob.pe)",
+        "url": "https://www.gob.pe/34912-central-telefonica-de-la-autoridad-nacional-de-servicio-civil-servir",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "hostigamiento-sexual"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Atiende de lunes a viernes; confirma el horario en la página. No dice si la denuncia puede ser anónima."
+  },
+  {
+    "id": "essalud-en-linea",
+    "nombre": "EsSalud en Línea (Lima y Callao)",
+    "entidad": "EsSalud",
+    "para_que": "Sacar citas, consultar referencias y registrar reclamos en EsSalud, sin ir al establecimiento.",
+    "cuando_usarlo": "Para citas, reclamos o información sobre seguros y prestaciones en EsSalud.",
+    "costo": "No indicado en la página oficial.",
+    "requisitos": [],
+    "telefono": "(01) 411-8000",
+    "enlaces": [
+      {
+        "titulo": "EsSalud en Línea (Lima y Callao) (gob.pe)",
+        "url": "https://www.gob.pe/institucion/essalud/campa%C3%B1as/139714-essalud-en-linea-lima-y-callao",
+        "oficial": true
+      }
+    ],
+    "temas": [
+      "seguro-y-pensiones"
+    ],
+    "verificado": "2026-12-19",
+    "notas": "Para citas, referencias y reclamos en EsSalud."
+  }
+]

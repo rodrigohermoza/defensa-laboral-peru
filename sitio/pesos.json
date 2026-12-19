@@ -1,0 +1,30 @@
+{
+  "_nota": "Pesos enteros compartidos por sitio/buscador.js y scripts/nucleo.py. Si cambias algo aquí, cambian los dos.",
+  "palabras_vacias": ["al", "con", "de", "del", "el", "en", "la", "las", "lo", "los", "me", "mi", "mis", "un", "una", "unos", "unas", "que", "por", "para", "se", "su", "sus", "es", "no", "ya", "le", "les", "te", "tu", "mas", "como", "pero", "han", "hay", "fue", "estoy", "ser", "tengo", "quiero", "puedo", "si", "ni", "este", "esta", "esto", "trabajo", "trabajos", "trabajar", "trabajador", "trabajadora", "trabajadores", "empresa", "empleador", "jefe", "jefa", "soy", "sin", "muy", "cuando", "donde", "porque", "todos", "todo", "dias", "dia", "ahora", "hace", "hacer", "ley", "laboral"],
+  "campos": {
+    "palabras_clave": 12,
+    "titulo": 10,
+    "nombre": 10,
+    "nombre_comun": 10,
+    "numero": 8,
+    "temas": 6,
+    "asunto": 6,
+    "para_que": 5,
+    "entidad": 4,
+    "criterio": 4,
+    "resumen": 4,
+    "cuando_usarlo": 3,
+    "plazo": 3,
+    "desde_cuando": 3,
+    "base_legal": 3,
+    "articulos": 3,
+    "requisitos": 1,
+    "advertencia": 1,
+    "notas": 1
+  },
+  "frase_clave": 2000,
+  "corte_pct": 25,
+  "precedente_pct": 125,
+  "derogada_pct": 50,
+  "limite_por_clase": 8
+}
