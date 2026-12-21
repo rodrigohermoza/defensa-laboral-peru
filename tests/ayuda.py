@@ -13,7 +13,7 @@ SITIO = RAIZ / "sitio"
 
 
 def cargar_datos():
-    return {a: nucleo.leer_json(DATOS / f"{a}.json") for a in nucleo.ARCHIVOS}
+    return {a: nucleo.leer_json(DATOS / f"{a}.json") for a in (*nucleo.ARCHIVOS, *nucleo.EXTRAS)}
 
 
 def copia_datos():

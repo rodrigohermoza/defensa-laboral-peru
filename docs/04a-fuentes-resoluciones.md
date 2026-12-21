@@ -46,3 +46,7 @@ Todo se probó con `curl` y un User-Agent de navegador normal. No se evadió nin
 - Rangos exactos copiados de la sumilla de gob.pe. La 002-2024 no incluye el 6.38; la 024-2024 no incluye el 6.19.
 - El inciso c) del art. 30 de la LPCL (traslado a otro lugar con el propósito de perjudicar) se confirmó en la 005-2024.
 - `a_favor_de` cambió en: 004-2022, 007-2022, 008-2022, 009-2022, 004-2023, 005-2024, 007-2024, 022-2024, 024-2024, 025-2024, 001-2025, 002-2025, 008-2025 y 010-2025.
+
+## Precedentes en El Peruano (probado el 2026-12-21)
+- Ediciones por mes: `POST https://diariooficial.elperuano.pe/Jurisprudencia/Filtro` con `ddwANO` y `ddwMES`.
+- PDF oficial de cada edición: `https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=...` Así se hallaron las Salas Plenas 004, 008 y 010-2025, que no están en gob.pe.

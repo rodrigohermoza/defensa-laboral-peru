@@ -62,6 +62,35 @@ class Validacion(unittest.TestCase):
             self.assertNotEqual(sin, 0)
             self.assertEqual(con, 0)
 
+    def test_referencias_rotas(self):
+        for campo, mala in (("plazos", "no-existe"), ("canales", "ej-plazo-cts"), ("normas", "ej-res-a"),
+                            ("resoluciones", "ej-ley-despido"), ("relacionadas", "ej-ley-despido")):
+            d = ayuda.copia_datos()
+            d["guias"][0][campo] = [mala]
+            self.assertTrue(any(f"'{campo}' cita '{mala}'" in m for m in errores_de(d)), campo)
+        for donde in ("guias", "preguntas", "comparacion"):
+            d = ayuda.copia_datos()
+            x = {"guias": lambda: d["guias"][0]["derechos"][0], "preguntas": lambda: d["preguntas"][0],
+                 "comparacion": lambda: d["comparacion"]["filas"][0]}[donde]()
+            x["fuentes"] = [{"id": "despido", "articulo": None}]
+            self.assertTrue(any("la fuente 'despido' no existe" in m for m in errores_de(d)), donde)
+
+    def test_campos_nuevos(self):
+        for campo, mala in (("enlace_directo", "javascript:alert(1)"), ("publico", ["marciano"]),
+                            ("necesidad", "denunciar"), ("pasos", [""])):
+            d = ayuda.copia_datos()
+            d["canales"][0][campo] = mala
+            self.assertTrue(any(f"'{campo}'" in m for m in errores_de(d)), campo)
+
+    def test_comparacion_y_guia_mal_formadas(self):
+        d = ayuda.copia_datos()
+        d["comparacion"]["filas"][0]["celdas"]["otro"] = "x"
+        self.assertTrue(any("ningún régimen" in m for m in errores_de(d)))
+        d = ayuda.copia_datos()
+        d["guias"][0]["orden"] = "1"
+        d["guias"][0]["derechos"][0]["fuentes"] = []
+        self.assertEqual(len(errores_de(d)), 2)
+
     def test_etiquetas_coinciden_con_el_documento(self):
         doc = ayuda.RAIZ / "docs" / "03-esquema-datos.md"
         if not doc.exists():

@@ -146,6 +146,14 @@
         "que_dice": "La indemnización por despido arbitrario es 1.5 remuneraciones mensuales por cada año completo de servicios, con tope de 12 remuneraciones."
       },
       {
+        "numero": "Art. 72",
+        "que_dice": "El contrato temporal debe constar por escrito e indicar su duración y las causas objetivas que lo justifican."
+      },
+      {
+        "numero": "Art. 76",
+        "que_dice": "Si te despiden sin causa antes de que termine tu contrato temporal, la indemnización es de 1.5 remuneraciones por cada mes que faltaba, con tope de 12 remuneraciones."
+      },
+      {
         "numero": "Art. 77",
         "que_dice": "El contrato temporal se convierte en indefinido si sigues trabajando después del plazo, o si hubo simulación o fraude, entre otros supuestos."
       }
@@ -176,7 +184,7 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
+    "verificado": "2026-12-21",
     "notas": "Texto actualizado al 05-06-2026; incluye el D.S. 002-97-TR y el reglamento D.S. 001-96-TR. En 2025 se incorporó al reglamento el despido nulo por diagnóstico de cáncer (art. 48-A); confirma el detalle de la ley que lo originó (Ley 32413) antes de citarla. El art. 29 e) sobre embarazo (modificado por la Ley 31152, 1-04-2021) protege hasta 90 días después del nacimiento, incluso en período de prueba, pero exige haber avisado el embarazo al empleador por documento antes del despido."
   },
   {
@@ -250,7 +258,7 @@
       },
       {
         "numero": "Art. 8",
-        "que_dice": "Trabajo nocturno: no puede pagarse menos que la remuneración mínima mensual más 35%."
+        "que_dice": "Trabajo nocturno, entre las 10 p. m. y las 6 a. m.: no puede pagarse menos que la remuneración mínima mensual más 35%."
       },
       {
         "numero": "Art. 9",
@@ -341,8 +349,8 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Texto actualizado al 17-12-2025. Cambios recientes: Ley 32322 (9-05-2025), que permite retirar el 100% de la CTS depositada hasta el 31-12-2026, y D.S. 007-2025-TR (17-12-2025), que amplía el retiro total por enfermedad terminal o cáncer. Confirma si se prorrogó el plazo del 31-12-2026. La fecha de publicación original no se confirmó."
+    "verificado": "2026-12-21",
+    "notas": "Texto actualizado al 17-12-2025. Ley 32322 (9-05-2025): permite retirar el 100% de la CTS depositada solo hasta el 31-12-2026. Al 21-12-2026 no se halló prórroga publicada; hay un proyecto para ampliarlo hasta 2028, sin aprobar (prensa). D.S. 007-2025-TR (17-12-2025) amplía el retiro total por enfermedad terminal o cáncer. La fecha de publicación original no se confirmó."
   },
   {
     "id": "ley-27735",
@@ -550,6 +558,14 @@
       {
         "numero": "Art. 23.2",
         "que_dice": "Es infracción leve no entregar al trabajador, en plazo, las boletas de pago o las hojas de liquidación de CTS, utilidades u otros beneficios."
+      },
+      {
+        "numero": "Art. 24.4",
+        "que_dice": "Es infracción grave no pagar íntegra y oportunamente las remuneraciones y beneficios laborales."
+      },
+      {
+        "numero": "Art. 44-B",
+        "que_dice": "Son infracciones muy graves no inscribir al trabajador en la seguridad social y no pagar a la AFP los aportes que sí le descontaron."
       }
     ],
     "palabras_clave": [
@@ -567,7 +583,7 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
+    "verificado": "2026-12-21",
     "notas": "Texto actualizado al 26-02-2023. Entre las infracciones leves figura no entregar boletas de pago ni hojas de liquidación de CTS, utilidades u otros beneficios (art. 23.2). Confirma el detalle de cada infracción grave o muy grave antes de citarla en una denuncia."
   },
   {
@@ -1049,7 +1065,7 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Texto actualizado al 05-07-2018 (modificado por la Ley 30807). En 2026 hay dictámenes del Congreso para ampliar los días, pero no hay ley publicada; confirma en El Peruano antes de usar este plazo."
+    "notas": "Compilación al 05-07-2018 (Ley 30807). En diciembre de 2026 una comisión de Diputados aprobó un dictamen con 10 días adicionales sin goce o compensables; no es ley (según Infobae, 4-12-2026)."
   },
   {
     "id": "ds-010-2003-tr",
@@ -1123,8 +1139,12 @@
     "regimenes": [
       "mype"
     ],
-    "resumen": "Contiene el régimen laboral especial de micro y pequeña empresa: 15 días de vacaciones por año y una indemnización por despido menor que en el régimen general. Tiene una nota oficial que dice que la Ley 32353 lo deja sin efecto cuando se publique su reglamento.",
+    "resumen": "Contiene el régimen laboral especial de micro y pequeña empresa: 15 días de vacaciones por año y una indemnización por despido menor que en el régimen general. La pequeña empresa además da CTS y gratificaciones a la mitad; la microempresa no está obligada a darlas.",
     "articulos": [
+      {
+        "numero": "Art. 50",
+        "que_dice": "Solo la pequeña empresa, no la micro: CTS de 15 remuneraciones diarias por año (tope 90), dos gratificaciones de media remuneración y utilidades."
+      },
       {
         "numero": "Art. 52",
         "que_dice": "El trabajador de microempresa tiene derecho como mínimo a la remuneración mínima vital."
@@ -1159,8 +1179,8 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Texto actualizado al 27-05-2025. IMPORTANTE: la Ley 32353 (27-05-2025) lo deja sin efecto, pero solo cuando se publique su reglamento, y no se encontró publicado. Mientras tanto se aplica este TUO. Confirma en El Peruano si el reglamento ya salió."
+    "verificado": "2026-12-21",
+    "notas": "Compilación al 27-05-2025. La Ley 32353 lo deja sin efecto solo cuando se publique su reglamento; al 21-12-2026 no se halló publicado, así que este TUO sigue aplicándose."
   },
   {
     "id": "ley-32353",
@@ -1179,23 +1199,27 @@
     "regimenes": [
       "mype"
     ],
-    "resumen": "Nueva ley de micro y pequeña empresa que reemplaza al TUO anterior cuando entre en vigencia. Su régimen laboral especial da 15 días de vacaciones, CTS de 15 remuneraciones diarias por año (tope 90) y gratificaciones de media remuneración, para contratos nuevos.",
+    "resumen": "Nueva ley MYPE que rige recién al publicarse su reglamento. Micro y pequeña empresa: 15 días de vacaciones e indemnización por despido reducida. Solo la pequeña empresa tiene además CTS (15 remuneraciones diarias por año) y gratificaciones de media remuneración.",
     "articulos": [
       {
         "numero": "Art. 42",
-        "que_dice": "Rige para contratos celebrados desde su vigencia; los contratos anteriores siguen con sus condiciones."
+        "que_dice": "Rige para contratos celebrados desde su vigencia; los anteriores siguen con sus condiciones. No se aplica a quien cesa y es recontratado enseguida por el mismo empleador, salvo que pase un año."
       },
       {
         "numero": "Art. 44",
-        "que_dice": "Régimen especial: CTS de 15 remuneraciones diarias por año (tope 90), dos gratificaciones de media remuneración cada una, utilidades y seguro de vida; la pequeña empresa suma SCTR."
+        "que_dice": "Micro y pequeña empresa: remuneración mínima, jornada de 8 horas, descansos, vacaciones y protección contra el despido. Solo la pequeña empresa tiene además CTS de 15 remuneraciones diarias por año (tope 90), dos gratificaciones de media remuneración, utilidades, seguro de vida, SCTR cuando corresponda y derechos colectivos."
       },
       {
         "numero": "Art. 49",
-        "que_dice": "Vacaciones: mínimo 15 días calendario por año completo."
+        "que_dice": "Vacaciones: mínimo 15 días calendario por año completo, en micro y pequeña empresa."
       },
       {
         "numero": "Art. 50",
-        "que_dice": "Despido injustificado: microempresa 10 remuneraciones diarias por año (tope 90); pequeña empresa 20 por año (tope 120)."
+        "que_dice": "Despido injustificado: microempresa 10 remuneraciones diarias por año (tope 90); pequeña empresa 20 por año (tope 120); fracciones por dozavos."
+      },
+      {
+        "numero": "Art. 56",
+        "que_dice": "Si te despiden del régimen general solo para reemplazarte por alguien del régimen especial: indemnización de 2 remuneraciones mensuales por año; el plazo para demandar caduca a los 30 días y tú debes probar esa finalidad."
       }
     ],
     "palabras_clave": [
@@ -1218,8 +1242,8 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Entra en vigencia al día siguiente de publicarse su reglamento (se daban 70 días para aprobarlo). No se encontró ese reglamento publicado; confirma en El Peruano si ya entró en vigencia antes de aplicar su régimen laboral."
+    "verificado": "2026-12-21",
+    "notas": "Al 21-12-2026 no se halló publicado su reglamento (debía aprobarse en 70 días): según su disposición complementaria final novena, entra en vigencia al día siguiente de publicarse ese reglamento. Mientras tanto se aplica el TUO D.S. 013-2013-PRODUCE."
   },
   {
     "id": "ley-31047",
@@ -1245,6 +1269,14 @@
       {
         "numero": "Art. 6",
         "que_dice": "La remuneración se pacta libremente pero no puede ser menor a la remuneración mínima vital por jornada completa; las horas extras son voluntarias y se pagan."
+      },
+      {
+        "numero": "Art. 7",
+        "que_dice": "La edad mínima para el trabajo del hogar es de 18 años."
+      },
+      {
+        "numero": "Art. 8",
+        "que_dice": "El pago puede ser semanal, quincenal o mensual, según acuerden. El empleador debe darte boleta de pago."
       },
       {
         "numero": "Art. 9",
@@ -1289,7 +1321,7 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
+    "verificado": "2026-12-21",
     "notas": "Texto actualizado al 01-10-2020; incluye el reglamento D.S. 009-2021-TR (17-04-2021). Confirma si hubo cambios posteriores."
   },
   {
@@ -1388,13 +1420,14 @@
       "despido",
       "gratificaciones",
       "vacaciones",
-      "seguro-y-pensiones"
+      "seguro-y-pensiones",
+      "cts"
     ],
     "regimenes": [
       "cas",
       "publico"
     ],
-    "resumen": "Regula el CAS, la contratación laboral en el Estado. Da derechos como jornada de 8 horas, 30 días de vacaciones, gratificaciones y afiliación a salud y pensiones. Si el despido no tiene causa o no se prueba, el juez declara su nulidad y repone al trabajador.",
+    "resumen": "Regula el CAS, la contratación laboral en el Estado. Da derechos como jornada de 8 horas, 30 días de vacaciones, gratificaciones, CTS (desde marzo de 2026) y afiliación a salud y pensiones. Si el despido no tiene causa o no se prueba, el juez declara su nulidad y repone al trabajador.",
     "articulos": [
       {
         "numero": "Art. 3",
@@ -1406,7 +1439,7 @@
       },
       {
         "numero": "Art. 6",
-        "que_dice": "Derechos: remuneración no menor a la mínima, jornada máxima de 8 h/48 h, descanso semanal, refrigerio, gratificaciones por Fiestas Patrias y Navidad, 30 días de vacaciones, licencias, libertad sindical, pensiones, EsSalud y certificado de trabajo."
+        "que_dice": "Derechos: remuneración no menor a la mínima, jornada máxima de 8 h/48 h, descanso semanal, refrigerio, gratificaciones de una remuneración mensual en Fiestas Patrias y Navidad, 30 días de vacaciones, licencias, libertad sindical, pensiones, EsSalud, certificado de trabajo y, desde la Ley 32563 (23-03-2026), CTS de una remuneración por año que se paga al terminar el vínculo."
       },
       {
         "numero": "Art. 10",
@@ -1431,8 +1464,8 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Texto actualizado al 19-07-2026. Cambios recientes: Ley 32563 (23-03-2026, define el CAS y fija las gratificaciones en una remuneración mensual) y Ley 32732 (19-07-2026, vacaciones). Confirma el plazo para demandar en CAS antes de usarlo."
+    "verificado": "2026-12-21",
+    "notas": "Texto actualizado al 19-07-2026. Cambios recientes: Ley 32563 (23-03-2026: gratificaciones de una remuneración mensual y CTS) y Ley 32732 (19-07-2026, vacaciones). Confirma el plazo para demandar en CAS antes de usarlo."
   },
   {
     "id": "ley-31572",
@@ -1542,7 +1575,7 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "El texto actualizado disponible es de noviembre de 2016. Existen normas posteriores (Ley 31396, D. Leg. 1401) y en 2026 hay dictámenes que modificarían el art. 12. Confirma los artículos contra el texto vigente."
+    "notas": "Texto compilado de noviembre de 2016. No se halló ley posterior que modifique los artículos citados (búsqueda no exhaustiva). La Ley 31396 (2022) reconoce las prácticas como experiencia laboral y modifica el D. Leg. 1401 (sector público), no estos artículos. Hay proyectos y dictámenes sobre el art. 12 sin aprobar."
   },
   {
     "id": "ley-29497",
@@ -1576,6 +1609,10 @@
         "que_dice": "El juez exonera al trabajador de costas y costos si lo reclamado no supera 70 URP, salvo mala fe."
       },
       {
+        "numero": "Art. 16",
+        "que_dice": "Puedes ir al juicio sin abogado si reclamas hasta 10 URP, usando el formato del Poder Judicial. Entre 10 y 70 URP, el juez decide si exige abogado."
+      },
+      {
         "numero": "Art. 23",
         "que_dice": "Si se acredita que prestaste servicios, se presume contrato indefinido; el empleador debe probar el pago, el cumplimiento de normas y la causa del despido."
       },
@@ -1603,7 +1640,7 @@
         "oficial": true
       }
     ],
-    "verificado": "2026-12-19",
+    "verificado": "2026-12-21",
     "notas": "Texto actualizado al 24-01-2026; incluye la Ley 32155 (7-11-2024) sobre competencias."
   },
   {
@@ -1793,5 +1830,315 @@
     ],
     "verificado": "2026-12-19",
     "notas": "Texto actualizado al 11-08-2023. Las actividades de riesgo se listan en el anexo 5 del D.S. 009-97-SA; confirma allí si tu actividad está incluida."
+  },
+  {
+    "id": "ds-015-2026-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 015-2026-TR",
+    "titulo": "Decreto Supremo que incrementa la Remuneración Mínima Vital de los trabajadores sujetos al régimen laboral de la actividad privada",
+    "nombre_comun": "Sueldo mínimo",
+    "fecha": "2026-09-28",
+    "temas": [
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general",
+      "mype",
+      "hogar"
+    ],
+    "resumen": "La remuneración mínima vital es de S/ 1,230 desde el 1 de octubre de 2026. Falta un segundo aumento de S/ 70 (hasta S/ 1,300) que se fijará con otro decreto en el primer semestre de 2027.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "La remuneración mínima sube de S/ 1,130 a S/ 1,300 en dos tramos: S/ 1,230 desde el 1-10-2026 y S/ 70 más con un decreto a emitirse en el primer semestre de 2027."
+      }
+    ],
+    "palabras_clave": [
+      "sueldo mínimo",
+      "RMV",
+      "cuánto es el mínimo",
+      "me pagan menos del mínimo",
+      "1230"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "El Peruano, D.S. 015-2026-TR",
+        "url": "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "El segundo tramo aún no tiene decreto; revisar durante 2027."
+  },
+  {
+    "id": "ley-30334",
+    "tipo": "ley",
+    "numero": "Ley N.° 30334",
+    "titulo": "Ley que establece medidas para dinamizar la economía en el año 2015",
+    "nombre_comun": "Gratificaciones sin descuentos y bonificación extraordinaria",
+    "fecha": "2015-06-24",
+    "temas": [
+      "gratificaciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "Las gratificaciones de julio y diciembre no sufren descuentos de aportes, y lo que el empleador pagaría a EsSalud por ellas se entrega al trabajador como bonificación extraordinaria.",
+    "articulos": [
+      {
+        "numero": "Art. 1",
+        "que_dice": "Las gratificaciones de Fiestas Patrias y Navidad no están afectas a aportes ni descuentos, salvo los de ley o los que autorices."
+      },
+      {
+        "numero": "Art. 3",
+        "que_dice": "El aporte a EsSalud que corresponda a las gratificaciones se te paga como bonificación extraordinaria, no remunerativa ni pensionable."
+      }
+    ],
+    "palabras_clave": [
+      "bonificación extraordinaria",
+      "9% de la grati",
+      "6.75% EPS",
+      "gratificación sin descuento"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ley 30334, Archivo Digital del Congreso",
+        "url": "https://leyes.congreso.gob.pe/Documentos/Leyes/30334.pdf",
+        "oficial": true
+      },
+      {
+        "titulo": "El Peruano (noticia): porcentajes 9% y 6.75%",
+        "url": "https://www.elperuano.pe/noticia/299709-gratificacion-empleadores-deben-pagar-tambien-una-bonificacion-extraordinaria-conoce-quienes-la-reciben",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "El texto de la ley no menciona porcentajes: 9% (EsSalud) y 6.75% (con EPS) salen de la nota de El Peruano."
+  },
+  {
+    "id": "rm-393-2026-tr",
+    "tipo": "otro",
+    "numero": "R.M. N.° 393-2026-TR",
+    "titulo": "Publicación de la Convención Colectiva de Trabajo, Acta Final de Negociación Colectiva en Construcción Civil 2027",
+    "nombre_comun": "Construcción civil 2027",
+    "fecha": "2026-12-17",
+    "temas": [
+      "remuneraciones",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "construccion-civil"
+    ],
+    "resumen": "Convenio de construcción civil para 2027: desde el 1 de enero el jornal básico diario sube S/ 4.00 (operario), S/ 3.10 (oficial) y S/ 2.80 (peón), y la bonificación por movilidad es de S/ 9.50 por día trabajado.",
+    "articulos": [
+      {
+        "numero": "Cláusula Primera (remuneraciones)",
+        "que_dice": "Desde el 1-01-2027 sube el jornal básico diario: operario S/ 4.00, oficial S/ 3.10, peón S/ 2.80."
+      },
+      {
+        "numero": "Cláusula Segunda (condiciones)",
+        "que_dice": "Bonificación por movilidad de S/ 9.50 por día efectivamente laborado, de lunes a domingo y feriados; no es remunerativa."
+      },
+      {
+        "numero": "Vigencia",
+        "que_dice": "Rige del 1-01-2027 al 31-12-2027 para obras públicas o privadas, con la excepción del D. Leg. 727."
+      }
+    ],
+    "palabras_clave": [
+      "construcción civil",
+      "jornal 2027",
+      "obrero",
+      "operario",
+      "oficial",
+      "peón",
+      "movilidad"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Resolución Ministerial 393-2026-TR (gob.pe)",
+        "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8949865-393-2026-tr",
+        "oficial": true
+      },
+      {
+        "titulo": "Anexo: acta del convenio 2027 (PDF)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/11148492/8949865-document-2.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "PDF escaneado, leído como imagen (páginas 1 a 4). Aún no rige: empieza el 1-01-2027."
+  },
+  {
+    "id": "rm-197-2025-tr",
+    "tipo": "otro",
+    "numero": "R.M. N.° 197-2025-TR",
+    "titulo": "Publicación de la Convención Colectiva de Trabajo, Acta Final de Negociación Colectiva en Construcción Civil 2026",
+    "nombre_comun": "Construcción civil 2026",
+    "fecha": "2025-12-18",
+    "temas": [
+      "remuneraciones",
+      "cts",
+      "vacaciones",
+      "gratificaciones"
+    ],
+    "regimenes": [
+      "construccion-civil"
+    ],
+    "resumen": "Convenio de construcción civil vigente hasta el 31 de diciembre de 2026. Según SUNAFIL, el jornal básico diario es S/ 89.30 (operario), S/ 69.75 (oficial) y S/ 62.80 (peón); la CTS equivale al 15% de las remuneraciones básicas e incluye utilidades, y las vacaciones son de 30 días por año.",
+    "articulos": [
+      {
+        "numero": "Jornal básico 2026 (según SUNAFIL)",
+        "que_dice": "Operario S/ 89.30, oficial S/ 69.75, peón S/ 62.80 por día."
+      },
+      {
+        "numero": "Beneficios (según SUNAFIL)",
+        "que_dice": "Gratificaciones de Fiestas Patrias y Navidad; CTS del 15% de las remuneraciones básicas, incluida la participación en utilidades; vacaciones de 30 días calendario por año con el mismo empleador."
+      }
+    ],
+    "palabras_clave": [
+      "construcción civil",
+      "jornal",
+      "tabla salarial",
+      "CTS construcción civil",
+      "obrero"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Resolución Ministerial 197-2025-TR (gob.pe)",
+        "url": "https://www.gob.pe/institucion/mtpe/normas-legales/7540598-197-2025-tr",
+        "oficial": true
+      },
+      {
+        "titulo": "SUNAFIL: cuánto te deben pagar en construcción civil (18-10-2026)",
+        "url": "https://www.gob.pe/institucion/sunafil/noticias/1457102-inicias-como-trabajador-en-construccion-civil-y-no-sabes-cuanto-te-deben-pagar-la-sunafil-te-brinda-los-montos-que-te-corresponden",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "Deja de regir el 31-12-2026: desde 2027 ver R.M. 393-2026-TR. Los montos salen de la nota de SUNAFIL, no del acta."
+  },
+  {
+    "id": "ds-054-97-ef",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 054-97-EF",
+    "titulo": "Texto Único Ordenado de la Ley del Sistema Privado de Administración de Fondos de Pensiones",
+    "nombre_comun": "Ley de las AFP",
+    "fecha": null,
+    "temas": [
+      "seguro-y-pensiones"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "El empleador debe declarar, retener y pagar tus aportes a la AFP. Si no paga, la AFP determina la deuda y la cobra.",
+    "articulos": [
+      {
+        "numero": "Art. 34",
+        "que_dice": "El empleador declara, retiene y paga los aportes dentro de los primeros 5 días del mes siguiente a aquel en que se devengó la remuneración (si recauda SUNAT, según su cronograma)."
+      },
+      {
+        "numero": "Art. 35",
+        "que_dice": "Si no paga a tiempo, el empleador debe presentar una Declaración sin Pago en el mismo plazo; incumplirlo se sanciona."
+      },
+      {
+        "numero": "Art. 37",
+        "que_dice": "La AFP determina lo que debe el empleador y procede a cobrarlo, incluso por la vía judicial."
+      }
+    ],
+    "palabras_clave": [
+      "mi empleador no paga mi AFP",
+      "me descuentan AFP y no aportan",
+      "aportes AFP",
+      "deuda previsional"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Copia del TUO en el Congreso (SPIJ, actualizado al 29/05/2018)",
+        "url": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/E3510B404F550911052582BF00753214/$FILE/DS_054-97-EF.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "Texto de 2018: la Ley 32123 (2024) reformó el sistema previsional; confirma que el art. 34 siga igual. No retener o no pagar aportes es infracción según el reglamento de inspección (arts. 44-A y 44-B)."
+  },
+  {
+    "id": "dl-19990",
+    "tipo": "otro",
+    "numero": "Decreto Ley N.° 19990",
+    "titulo": "Decreto Ley que crea el Sistema Nacional de Pensiones de la Seguridad Social",
+    "nombre_comun": "Ley de la ONP",
+    "fecha": "1973-04-24",
+    "temas": [
+      "seguro-y-pensiones"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "resumen": "Regula la ONP. El empleador está obligado a retener los aportes del trabajador al pagarle su remuneración.",
+    "articulos": [
+      {
+        "numero": "Art. 11",
+        "que_dice": "Los empleadores están obligados a retener las aportaciones de los trabajadores asegurados obligatorios cuando pagan las remuneraciones."
+      }
+    ],
+    "palabras_clave": [
+      "ONP",
+      "mi empleador no aporta a la ONP",
+      "aportes ONP",
+      "pensión"
+    ],
+    "estado": "modificada",
+    "enlaces": [
+      {
+        "titulo": "Texto actualizado en El Peruano (compilación al 16/10/2021)",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=45",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "Compilación de 2021; el sistema fue reformado por la Ley 32123 (2024). El tipo real es 'decreto ley' (no está en la lista). Fecha: la de firma que figura en el texto (24-04-1973)."
+  },
+  {
+    "id": "ds-001-98-tr",
+    "tipo": "decreto-supremo",
+    "numero": "D.S. N.° 001-98-TR",
+    "titulo": "Normas reglamentarias relativas a obligación de los empleadores de llevar planillas de pago",
+    "nombre_comun": "Planillas y boletas de pago",
+    "fecha": null,
+    "temas": [
+      "remuneraciones",
+      "sin-contrato-o-planilla"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "resumen": "El empleador debe entregarte boleta de pago a más tardar el tercer día hábil después de pagarte.",
+    "articulos": [
+      {
+        "numero": "Art. 19",
+        "que_dice": "La boleta de pago se entrega al trabajador a más tardar el tercer día hábil siguiente a la fecha de pago."
+      }
+    ],
+    "palabras_clave": [
+      "boleta de pago",
+      "no me dan boleta",
+      "planilla",
+      "cuándo me deben dar la boleta"
+    ],
+    "estado": "sin-confirmar",
+    "enlaces": [
+      {
+        "titulo": "SUNAFIL, Guía sobre boletas de pago",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4971684/22_guia_boletas_de_pago.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "Se abrió la guía oficial de SUNAFIL, no el texto del decreto. No entregar la boleta es infracción leve."
   }
 ]

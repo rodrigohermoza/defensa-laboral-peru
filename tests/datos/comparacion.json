@@ -1,0 +1,31 @@
+{
+ "verificado": "2026-01-10",
+ "nota": "Tabla inventada de ejemplo.",
+ "regimenes": [
+  {
+   "id": "general",
+   "nombre": "General ejemplo",
+   "quien": "Quien sea"
+  },
+  {
+   "id": "mype",
+   "nombre": "Mype ejemplo",
+   "quien": "Quien sea"
+  }
+ ],
+ "filas": [
+  {
+   "derecho": "Derecho de ejemplo",
+   "celdas": {
+    "general": "Sí (ejemplo)",
+    "mype": "No (ejemplo)"
+   },
+   "fuentes": [
+    {
+     "id": "ej-ley-despido",
+     "articulo": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+  "verificado": "2026-12-21",
+  "nota": "Son los mínimos de ley: tu contrato o convenio puede darte más. Si entraste antes de que tu empresa pasara al régimen MYPE, conservas los derechos que ya tenías. En la AFP u ONP deben inscribirte en todos los casos.",
+  "regimenes": [
+    {
+      "id": "general",
+      "nombre": "General",
+      "quien": "Empresas medianas y grandes, y toda empresa privada sin un régimen especial."
+    },
+    {
+      "id": "pequena",
+      "nombre": "Pequeña empresa",
+      "quien": "Régimen especial de la ley MYPE."
+    },
+    {
+      "id": "micro",
+      "nombre": "Microempresa",
+      "quien": "Régimen especial de la ley MYPE."
+    },
+    {
+      "id": "hogar",
+      "nombre": "Trabajo del hogar",
+      "quien": "Limpieza, cocina o cuidado en una casa."
+    },
+    {
+      "id": "agrario",
+      "nombre": "Agrario",
+      "quien": "Cultivos, crianza y agroindustria."
+    },
+    {
+      "id": "cas",
+      "nombre": "CAS",
+      "quien": "Contrato administrativo de servicios con el Estado."
+    }
+  ],
+  "filas": [
+    {
+      "derecho": "Sueldo mínimo (jornada completa)",
+      "celdas": {
+        "general": "S/ 1,230",
+        "pequena": "S/ 1,230",
+        "micro": "S/ 1,230",
+        "hogar": "S/ 1,230",
+        "agrario": "S/ 1,230, más 30% del mínimo como bono agrario (BETA)",
+        "cas": "S/ 1,230"
+      },
+      "fuentes": [
+        {
+          "id": "ds-015-2026-tr",
+          "articulo": "Art. 1"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 52"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 6"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": "Art. 3"
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 6"
+        }
+      ]
+    },
+    {
+      "derecho": "Jornada máxima",
+      "celdas": {
+        "general": "8 horas al día o 48 a la semana",
+        "pequena": "8 horas al día o 48 a la semana",
+        "micro": "8 horas al día o 48 a la semana",
+        "hogar": "8 horas al día o 48 a la semana",
+        "agrario": "8 horas al día o 48 a la semana",
+        "cas": "8 horas al día o 48 a la semana"
+      },
+      "fuentes": [
+        {
+          "id": "ds-007-2002-tr",
+          "articulo": "Art. 1"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 53"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 10"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": "Art. 3"
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 6"
+        }
+      ]
+    },
+    {
+      "derecho": "Vacaciones por año",
+      "celdas": {
+        "general": "30 días",
+        "pequena": "15 días",
+        "micro": "15 días",
+        "hogar": "30 días",
+        "agrario": "30 días",
+        "cas": "30 días"
+      },
+      "fuentes": [
+        {
+          "id": "dleg-713",
+          "articulo": "Art. 10"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 55"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 11"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": null
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 6"
+        }
+      ]
+    },
+    {
+      "derecho": "Gratificaciones",
+      "celdas": {
+        "general": "2 al año, de una remuneración cada una",
+        "pequena": "2 al año, de media remuneración cada una",
+        "micro": "No es obligatoria",
+        "hogar": "2 al año, de una remuneración cada una",
+        "agrario": "16.66% de la remuneración básica. Puedes elegir cobrarla mes a mes o en julio y diciembre",
+        "cas": "2 al año, de una remuneración cada una"
+      },
+      "fuentes": [
+        {
+          "id": "ley-27735",
+          "articulo": "Arts. 1 y 2"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 50"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 9"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": "Art. 3"
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 6"
+        }
+      ]
+    },
+    {
+      "derecho": "CTS",
+      "celdas": {
+        "general": "Depósitos en mayo y noviembre",
+        "pequena": "15 remuneraciones diarias por año, hasta 90",
+        "micro": "No es obligatoria",
+        "hogar": "Sí",
+        "agrario": "9.72% de la remuneración básica",
+        "cas": "Una remuneración por año, se paga al salir"
+      },
+      "fuentes": [
+        {
+          "id": "ds-001-97-tr",
+          "articulo": "Arts. 21 y 22"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 50"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 9"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": "Art. 3"
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 6"
+        }
+      ]
+    },
+    {
+      "derecho": "Despido sin causa",
+      "celdas": {
+        "general": "Una remuneración y media por año, hasta 12",
+        "pequena": "20 remuneraciones diarias por año, hasta 120",
+        "micro": "10 remuneraciones diarias por año, hasta 90",
+        "hogar": "Se rige por la ley general",
+        "agrario": "45 remuneraciones diarias por año, hasta 360",
+        "cas": "El juez puede anularlo y ordenar que te repongan"
+      },
+      "fuentes": [
+        {
+          "id": "ds-003-97-tr",
+          "articulo": "Art. 38"
+        },
+        {
+          "id": "ds-013-2013-produce",
+          "articulo": "Art. 56"
+        },
+        {
+          "id": "ley-31047",
+          "articulo": "Art. 13"
+        },
+        {
+          "id": "ley-31110",
+          "articulo": "Art. 3"
+        },
+        {
+          "id": "dleg-1057",
+          "articulo": "Art. 10"
+        }
+      ]
+    }
+  ]
+}

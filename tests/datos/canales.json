@@ -1,3 +1,43 @@
 [
- {"id":"ej-canal-denuncia","nombre":"[EJEMPLO FICTICIO] Oficina de denuncias","entidad":"Entidad inventada","para_que":"Presentar una denuncia laboral de ejemplo.","cuando_usarlo":"Cuando te botaron o no te pagan.","costo":"Gratis (ejemplo)","requisitos":["Documento de ejemplo"],"telefono":null,"enlaces":[{"titulo":"Fuente de ejemplo","url":"https://ejemplo.invalid/canal","oficial":true}],"temas":["inspeccion-y-denuncia","despido"],"verificado":"2026-01-10","notas":null}
+ {
+  "id": "ej-canal-denuncia",
+  "nombre": "[EJEMPLO FICTICIO] Oficina de denuncias",
+  "entidad": "Entidad inventada",
+  "para_que": "Presentar una denuncia laboral de ejemplo.",
+  "cuando_usarlo": "Cuando te botaron o no te pagan.",
+  "costo": "Gratis (ejemplo)",
+  "requisitos": [
+   "Documento de ejemplo"
+  ],
+  "telefono": "(01) 000-0000 anexo 1",
+  "enlaces": [
+   {
+    "titulo": "Fuente de ejemplo",
+    "url": "https://ejemplo.invalid/canal",
+    "oficial": true
+   }
+  ],
+  "temas": [
+   "inspeccion-y-denuncia",
+   "despido"
+  ],
+  "verificado": "2026-01-10",
+  "notas": null,
+  "pasos": [
+   "Primer paso de ejemplo",
+   "Segundo paso de ejemplo"
+  ],
+  "enlace_directo": "https://ejemplo.invalid/directo",
+  "accion": "Denunciar (ejemplo)",
+  "horario": "Siempre (ejemplo)",
+  "que_pasa_despues": "Nada, es un ejemplo.",
+  "publico": [
+   "privado",
+   "hogar"
+  ],
+  "necesidad": [
+   "denunciar",
+   "orientacion"
+  ]
+ }
 ]

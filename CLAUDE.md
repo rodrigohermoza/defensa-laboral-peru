@@ -16,9 +16,10 @@ Página pública y gratuita para que un trabajador del Perú, o el agente de IA 
 | Página | https://rodrigohermoza.github.io/defensa-laboral-peru/ . `.github/workflows/pages.yml` prueba, construye y publica en cada push a `main`. |
 | `docs/` | Cuaderno del proyecto. Índice en `docs/README.md`. |
 | `BITACORA.md` | Log por sesión. |
-| `data/manual/*.json` | Las fichas: `normas`, `resoluciones`, `plazos`, `canales`. Única fuente de verdad; esquema en `docs/03-esquema-datos.md`. |
+| `data/manual/*.json` | Las fichas: `normas`, `resoluciones`, `plazos`, `canales`, `guias`, y además `preguntas` y `comparacion`. Única fuente de verdad; esquema en `docs/03-esquema-datos.md`. |
 | `sitio/` | Web estática (HTML, CSS y JS sin dependencias) y `sinonimos.json`. |
 | `scripts/construir.py` | Valida las fichas y arma `_site/` (web, `datos/`, `temas/*.md`, `llms.txt`). |
+| `scripts/paginas.py` | Plantillas HTML: inicio, guías, derechos y denunciar. |
 | `scripts/buscar.py` | El mismo buscador en la terminal, para agentes. |
 | `scripts/revisar_enlaces.py` | Comprueba los enlaces → `results/enlaces.md`. |
 | `tests/` | Pruebas con `unittest`; los datos de ejemplo son ficticios. |
@@ -29,6 +30,7 @@ Todo con Python estándar. Sin paquetes.
 
 ## Reglas de contenido
 - **Nada de memoria:** cada número, fecha, artículo, criterio y plazo sale de una página abierta. Si no se abrió, `verificado: null`.
+- Cada derecho de una guía cita el `id` de una ficha verificada. Lenguaje simple, de tú.
 - Solo fichas, resúmenes propios y enlaces. Ni textos completos ni PDF en el repositorio.
 - Ningún nombre de trabajadores, aunque la resolución sea pública.
 - La web no recoge ni envía datos: sin cookies, analítica ni servidor.

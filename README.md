@@ -1,6 +1,6 @@
 # Defensa laboral Perú
 
-Buscador gratuito de **leyes laborales, resoluciones de SUNAFIL, plazos y canales de denuncia** del Perú. Escribes lo que te pasó con tus palabras ("me botaron", "no me pagan las horas extras") y te lleva a la fuente oficial. También sirve para agentes de IA.
+Página gratuita para quien tiene un **problema en el trabajo** en el Perú: guías con sus derechos y qué hacer, dónde denunciar paso a paso, y un buscador de leyes, resoluciones de SUNAFIL y plazos. Escribes lo que te pasó con tus palabras ("me botaron", "no me pagan las horas extras") y te lleva a la fuente oficial. También sirve para agentes de IA.
 
 **Página:** https://rodrigohermoza.github.io/defensa-laboral-peru/
 

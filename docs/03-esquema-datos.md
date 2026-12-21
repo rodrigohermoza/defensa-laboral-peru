@@ -1,6 +1,6 @@
 # Esquema de datos
 
-Todo lo escrito a mano vive en `data/manual/*.json` (UTF-8, una lista de objetos por archivo). `scripts/construir.py` lo valida y arma el sitio en `_site/`.
+Todo lo escrito a mano vive en `data/manual/*.json` (UTF-8, una lista de objetos por archivo, salvo `comparacion.json`, que es un objeto). `scripts/construir.py` lo valida y arma el sitio en `_site/`.
 No se guardan textos completos ni PDF: solo ficha, resumen propio y enlace a la fuente oficial.
 
 ## Temas (lista cerrada)
@@ -43,8 +43,45 @@ Nunca nombres de trabajadores. `resumen` se omite (lo cubre `criterio`).
 ## canales.json
 `id`, `nombre`, `entidad`, `para_que`, `cuando_usarlo`, `costo`, `requisitos` (lista), `telefono` (o null), `enlaces`, `temas`, `verificado`, `notas`.
 
+Campos opcionales (pueden faltar o ser null):
+| Campo | Nota |
+|---|---|
+| `pasos` | lista de textos, en orden |
+| `enlace_directo` | URL http/https al trámite; es el destino del botón. Si falta, se usa el primer enlace oficial |
+| `accion` | texto del botón; si falta, "Ir al portal" |
+| `horario`, `que_pasa_despues` | texto |
+| `publico` | lista con `privado`, `estado`, `hogar`, `todos`; si falta, `todos` |
+| `necesidad` | lista con `denunciar`, `demandar`, `orientacion`, `acoso`, `seguro-pension`, `averiguar`, `urgente`. La primera decide el grupo en `denunciar.html`; si falta, `orientacion` |
+
+El chip "Sitio oficial" sale si el enlace del botón es `gob.pe` o está marcado `oficial: true`. El enlace `tel:` se arma con el primer número de `telefono`.
+
 ## plazos.json
 `id`, `titulo`, `plazo` (texto: "30 días hábiles"), `desde_cuando`, `temas`, `regimenes`, `base_legal`, `enlaces`, `advertencia` (o null), `verificado`.
+
+## guias.json
+Una guía por problema; genera `derechos/<id>.html`. Todos los campos son obligatorios.
+| Campo | Nota |
+|---|---|
+| `id` | único entre todas las fichas |
+| `orden` | entero |
+| `destacada` | true: sale en el inicio |
+| `etiqueta` | la situación en 3 a 6 palabras |
+| `titulo`, `en_corto` | textos; `en_corto` es además la descripción de la página |
+| `alerta` | texto o null |
+| `derechos` | [{`texto`, `fuentes` [{`id`, `articulo` texto o null}]}], cada uno con al menos una fuente |
+| `pasos` | [{`titulo`, `detalle`}] |
+| `pruebas` | lista de textos |
+| `plazos`, `canales`, `normas`, `resoluciones` | listas de id de esa clase (pueden ir vacías) |
+| `relacionadas` | ids de otras guías |
+| `temas`, `regimenes`, `palabras_clave`, `verificado` | como en las demás fichas |
+
+## comparacion.json
+{`verificado`, `nota` (texto o null), `regimenes` [{`id`, `nombre`, `quien`}], `filas` [{`derecho`, `celdas` {id de régimen de esta tabla: texto}, `fuentes` [{`id`, `articulo`}]}]}. Una celda que falte se muestra como "Sin dato" (aviso).
+
+## preguntas.json
+Lista de {`id`, `pregunta`, `respuesta`, `fuentes` [{`id`, `articulo`}], `verificado`}. Sin fuentes solo da aviso.
+
+`fuentes` cita normas, resoluciones, plazos o canales (no guías). Un id citado que no exista, o de otra clase, detiene la construcción.
 
 ## Regla de oro
 Nada de memoria: cada número, fecha, criterio y plazo sale de una página que se abrió. Si no se pudo abrir, `verificado: null` y se explica en `notas`. Menos fichas y seguras antes que muchas y dudosas.

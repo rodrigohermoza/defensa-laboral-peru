@@ -16,6 +16,11 @@ CASOS = [
     ("", {}), ("de la", {}), ("plazo", {"regimen": "general"}), ("leyes", {}), ("despidos", {"clase": "norma"}),
     ("denunciar", {}), ("desnaturalizacion", {}), ("locación de servicios", {"clase": "norma"}),
     ("no me pagan", {}), ("zzzz", {}), ("Ley EJEMPLO 001", {}), ("embar", {}),
+    ("quiero denunciar a mi jefe", {}), ("afp no pagada", {}), ("cuanto me toca de liquidacion", {}),
+    ("estoy en negro", {}), ("horario nocturno", {}), ("sueldo minimo", {}), ("trabajo 12 horas", {}),
+    ("soy practicante y no me pagan", {}), ("me discriminan por mi edad", {}), ("no me dan vacaciones", {}),
+    ("me quieren hacer firmar mi renuncia", {}), ("me accidente en la obra", {}), ("me despedieron", {}),
+    ("liquidasion", {}), ("vacasiones", {}), ("gratificasion", {}), ("essalu", {}), ("sunafyl", {}),
 ]
 
 JS = r"""

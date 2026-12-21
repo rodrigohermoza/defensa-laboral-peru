@@ -229,7 +229,8 @@
     ],
     "me acosan": [
       "hostigamiento sexual",
-      "hostilidad laboral"
+      "hostilidad laboral",
+      "acoso"
     ],
     "acoso laboral": [
       "hostilidad laboral"
@@ -319,7 +320,8 @@
       "modalidades formativas"
     ],
     "practicante": [
-      "modalidades formativas"
+      "modalidades formativas",
+      "practicas"
     ],
     "pasante": [
       "modalidades formativas"
@@ -458,7 +460,8 @@
     ],
     "me acosa": [
       "hostigamiento sexual",
-      "hostilidad laboral"
+      "hostilidad laboral",
+      "acoso"
     ],
     "me toca": [
       "hostigamiento sexual"
@@ -513,6 +516,120 @@
     ],
     "me accidente": [
       "accidente de trabajo"
+    ],
+    "firmar mi renuncia": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "firmar la renuncia": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "firmar renuncia": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "hacer firmar": [
+      "renuncia forzada",
+      "hostilidad laboral"
+    ],
+    "10 horas": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "11 horas": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "12 horas": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "14 horas": [
+      "horas extras",
+      "jornada",
+      "sobretiempo"
+    ],
+    "afp no pagada": [
+      "afp",
+      "aportes",
+      "pensiones"
+    ],
+    "no pagan mi afp": [
+      "afp",
+      "aportes",
+      "pensiones"
+    ],
+    "sueldo minimo": [
+      "remuneracion minima vital"
+    ],
+    "horario nocturno": [
+      "trabajo nocturno",
+      "jornada"
+    ],
+    "turno noche": [
+      "trabajo nocturno",
+      "jornada"
+    ],
+    "por mi edad": [
+      "discriminacion"
+    ],
+    "estoy en negro": [
+      "planilla",
+      "sin contrato o planilla"
+    ],
+    "mi empresa cerro": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "la empresa cerro": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "quebro": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "cerro la empresa": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "cerraron la empresa": [
+      "liquidacion",
+      "beneficios sociales"
+    ],
+    "renunciar": [
+      "aviso de renuncia",
+      "renuncia"
+    ],
+    "voy a renunciar": [
+      "aviso de renuncia",
+      "renuncia"
+    ],
+    "quiero renunciar": [
+      "aviso de renuncia",
+      "renuncia"
+    ],
+    "puedo renunciar": [
+      "aviso de renuncia",
+      "renuncia"
+    ],
+    "jornal": [
+      "construccion civil"
+    ]
+  },
+  "excepto": {
+    "me toca": [
+      "cuanto",
+      "que",
+      "vacaciones",
+      "liquidacion",
+      "gratificacion",
+      "pago",
+      "descanso"
     ]
   }
 }

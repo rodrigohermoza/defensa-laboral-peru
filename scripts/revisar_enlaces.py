@@ -24,7 +24,8 @@ def recolectar(carpeta):
     """{url: [ids que la usan]} respetando el orden de aparición."""
     urls = {}
     for r in nucleo.cargar_registros(carpeta):
-        for e in r.get("enlaces") or []:
+        directo = [{"url": r["enlace_directo"]}] if r.get("enlace_directo") else []
+        for e in (r.get("enlaces") or []) + directo:
             if isinstance(e, dict) and isinstance(e.get("url"), str):
                 urls.setdefault(e["url"], []).append(r.get("id", "?"))
     return urls
@@ -49,23 +50,28 @@ def revisar(url, tiempo=15):
 
 
 def revisar_todas(urls, tiempo, pausa):
-    """Sitios distintos a la vez; dentro de un mismo sitio, de una en una y con pausa."""
+    """Sitios distintos a la vez; dentro de un mismo sitio, con pausa y de una en una (dos si tiene más de 30)."""
     sitios = {}
     for url in urls:
         sitios.setdefault(urlsplit(url).netloc, []).append(url)
 
+    colas = [c for urls_sitio in sitios.values()
+             for c in ((urls_sitio[::2], urls_sitio[1::2]) if len(urls_sitio) > 30 else (urls_sitio,))]
+
     def un_sitio(lista):
         res = {}
-        for i, url in enumerate(lista):
-            if i:
-                time.sleep(pausa)
+        for url in lista:
+            inicio = time.monotonic()
             res[url] = revisar(url, tiempo)
             print(f"{res[url][0]:9} {url}", flush=True)
+            # La pausa se cuenta de inicio a inicio: si el sitio ya tardó más, no se espera de nuevo
+            if url != lista[-1]:
+                time.sleep(max(0, pausa - (time.monotonic() - inicio)))
         return res
 
     todo = {}
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        for res in ex.map(un_sitio, sitios.values()):
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        for res in ex.map(un_sitio, sorted(colas, key=len, reverse=True)):
             todo.update(res)
     return todo
 
@@ -90,8 +96,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--datos", default=str(nucleo.MANUAL))
     ap.add_argument("--salida", default=str(nucleo.RAIZ / "results" / "enlaces.md"))
-    ap.add_argument("--pausa", type=float, default=2.0)
-    ap.add_argument("--tiempo", type=float, default=15.0)
+    ap.add_argument("--pausa", type=float, default=0.8, help="segundos entre pedidos a un mismo sitio")
+    ap.add_argument("--tiempo", type=float, default=30.0)
     ap.add_argument("--limite", type=int, default=0, help="revisar solo las primeras N (0 = todas)")
     a = ap.parse_args(argv)
     urls = recolectar(a.datos)

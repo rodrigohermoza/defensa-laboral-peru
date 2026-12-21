@@ -27,9 +27,28 @@ class Normalizacion(unittest.TestCase):
         self.assertIn("desnaturalizacion", t)
 
 
+class Tipeo(unittest.TestCase):
+    def setUp(self):
+        self.cfg = nucleo.cargar_config()
+        nucleo.preparar_docs(nucleo.cargar_registros(ayuda.DATOS), self.cfg)
+
+    def test_una_letra(self):
+        self.assertEqual(nucleo.corregir("despedieron", self.cfg), "despidieron")
+        self.assertEqual(nucleo.corregir("liquidasion", self.cfg), "liquidacion")
+
+    def test_no_toca_lo_correcto_ni_lo_corto_ni_lo_a_medias(self):
+        for p in ("despidieron", "pago", "embar", "liquida", "qqqqqqqq"):
+            self.assertEqual(nucleo.corregir(p, self.cfg), p)
+
+    def test_excepcion_de_frase(self):
+        self.assertNotIn("hostigamiento", nucleo.terminos("cuanto me toca de liquidacion", self.cfg)[0])
+        self.assertIn("hostigamiento", nucleo.terminos("mi jefe me toca", self.cfg)[0])
+
+
 class Orden(unittest.TestCase):
     def test_me_botaron(self):
-        self.assertEqual(ayuda.buscar_ids("me botaron")[0], "ej-ley-despido")
+        self.assertEqual(ayuda.buscar_ids("me botaron")[0], "despido")
+        self.assertEqual(ayuda.buscar_ids("me botaron", clase="norma")[0], "ej-ley-despido")
 
     def test_precedente_sube(self):
         self.assertEqual(ayuda.buscar_ids("despido embarazada", clase="resolucion"), ["ej-res-b", "ej-res-a"])

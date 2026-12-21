@@ -1,0 +1,154 @@
+[
+  {
+    "id": "se-entera-mi-jefe",
+    "pregunta": "¿Mi jefe sabrá que lo denuncié?",
+    "respuesta": "La denuncia pide tus datos, pero la inspección debe mantener en reserva tu identidad y la existencia de la denuncia. Pide la reserva al presentarla. En un juicio, en cambio, tu nombre sí aparece.",
+    "fuentes": [
+      {
+        "id": "ds-019-2006-tr",
+        "articulo": "Art. 8.4"
+      },
+      {
+        "id": "sunafil-denuncia-virtual",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "denunciar-o-demandar",
+    "pregunta": "¿Es lo mismo denunciar que demandar?",
+    "respuesta": "No. La denuncia va a SUNAFIL, que inspecciona, ordena corregir y puede multar a la empresa; la multa no es para ti. La demanda va a un juez, que puede ordenar que te paguen o que te repongan. Puedes hacer ambas.",
+    "fuentes": [
+      {
+        "id": "ley-28806",
+        "articulo": "Arts. 10 y 14"
+      },
+      {
+        "id": "ley-29497",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "plazo-se-detiene",
+    "pregunta": "¿Denunciar detiene el plazo para demandar?",
+    "respuesta": "No confíes en eso. El plazo de 30 días para demandar por despido no se interrumpe. Denuncia si quieres, pero presenta tu demanda a tiempo.",
+    "fuentes": [
+      {
+        "id": "ds-003-97-tr",
+        "articulo": "Art. 36"
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "necesito-abogado",
+    "pregunta": "¿Necesito abogado?",
+    "respuesta": "Para denunciar ante SUNAFIL, no figura entre los requisitos. Para demandar, puedes ir sin abogado si reclamas hasta 10 URP (S/ 5,500 en 2026). Entre 10 y 70 URP, el juez decide.",
+    "fuentes": [
+      {
+        "id": "ley-29497",
+        "articulo": "Art. 16"
+      },
+      {
+        "id": "pj-demanda-laboral",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "cuanto-cuesta",
+    "pregunta": "¿Cuánto cuesta reclamar?",
+    "respuesta": "La consulta telefónica, la conciliación del Ministerio de Trabajo y la Defensa Pública son gratuitas. En un juicio, el trabajador no paga costas ni costos si reclama hasta 70 URP, salvo mala fe.",
+    "fuentes": [
+      {
+        "id": "consultas-laborales-0800",
+        "articulo": null
+      },
+      {
+        "id": "mtpe-conciliacion",
+        "articulo": null
+      },
+      {
+        "id": "defensa-publica-alegra",
+        "articulo": null
+      },
+      {
+        "id": "ley-29497",
+        "articulo": "Art. 14"
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "sin-contrato-puedo",
+    "pregunta": "No tengo contrato ni boletas. ¿Puedo reclamar?",
+    "respuesta": "Sí. Si trabajabas en persona, con pago y bajo órdenes, se presume que hay contrato. Junta mensajes, depósitos, fotos y testigos.",
+    "fuentes": [
+      {
+        "id": "ds-003-97-tr",
+        "articulo": "Art. 4"
+      },
+      {
+        "id": "rsp-006-2022",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "ya-no-trabajo",
+    "pregunta": "Ya no trabajo ahí. ¿Todavía puedo reclamar mis beneficios?",
+    "respuesta": "Sí, en general hasta 4 años después de que terminó el vínculo. Para reclamar el despido el plazo es mucho menor: 30 días naturales.",
+    "fuentes": [
+      {
+        "id": "ley-27321",
+        "articulo": "Artículo único"
+      },
+      {
+        "id": "ds-003-97-tr",
+        "articulo": "Art. 36"
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "represalias",
+    "pregunta": "¿Pueden despedirme por reclamar?",
+    "respuesta": "No. Despedirte por presentar una queja o participar en un proceso contra el empleador es un motivo de despido nulo. Puedes pedir que te repongan.",
+    "fuentes": [
+      {
+        "id": "ds-003-97-tr",
+        "articulo": "Arts. 29 y 34"
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "soy-extranjero",
+    "pregunta": "Soy extranjero. ¿Puedo pedir ayuda?",
+    "respuesta": "La asesoría del Ministerio de Trabajo acepta pasaporte, carné de extranjería o permiso temporal de permanencia, además del DNI.",
+    "fuentes": [
+      {
+        "id": "mtpe-asesorias-laborales",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "no-se-ruc",
+    "pregunta": "No sé el RUC de la empresa. ¿Qué hago?",
+    "respuesta": "Búscalo gratis en la página de SUNAT. También suele estar en boletas, facturas o comprobantes del local.",
+    "fuentes": [
+      {
+        "id": "sunat-consulta-ruc",
+        "articulo": null
+      }
+    ],
+    "verificado": "2026-12-21"
+  }
+]

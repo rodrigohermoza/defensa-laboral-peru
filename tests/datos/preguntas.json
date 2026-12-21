@@ -1,0 +1,14 @@
+[
+ {
+  "id": "ejemplo-anonima",
+  "pregunta": "¿Pregunta de ejemplo?",
+  "respuesta": "Respuesta inventada.",
+  "fuentes": [
+   {
+    "id": "ej-canal-denuncia",
+    "articulo": null
+   }
+  ],
+  "verificado": null
+ }
+]

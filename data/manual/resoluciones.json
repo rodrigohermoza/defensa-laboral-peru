@@ -955,13 +955,18 @@
     "estado": "vigente",
     "enlaces": [
       {
-        "titulo": "Copia del texto publicado en El Peruano (LP Derecho)",
+        "titulo": "El Peruano, Precedentes Vinculantes, edición del 03/08/2025 (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDgwMw==",
+        "oficial": true
+      },
+      {
+        "titulo": "Copia del texto (LP Derecho)",
         "url": "https://img.lpderecho.pe/wp-content/uploads/2025/08/Resolucion-de-Sala-Plena-008-2025-SUNAFIL-TFL-LPDerecho.pdf",
         "oficial": false
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Sin enlace oficial: es una copia del texto publicado en El Peruano el 3-8-2025. En la misma resolución se explica (no como precedente) que quien trabajó al menos un mes tiene derecho a vacaciones truncas proporcionales. Resumen parcial; obliga a la inspección, no a los jueces."
+    "verificado": "2026-12-21",
+    "notas": "En la misma resolución se explica (no como precedente) que quien trabajó al menos un mes tiene derecho a vacaciones truncas proporcionales. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces."
   },
   {
     "id": "rsp-010-2025",
@@ -989,23 +994,28 @@
     "estado": "vigente",
     "enlaces": [
       {
-        "titulo": "Copia del texto publicado en El Peruano (LP Derecho)",
+        "titulo": "El Peruano, Precedentes Vinculantes, edición del 22/10/2025 (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MTAyMg==",
+        "oficial": true
+      },
+      {
+        "titulo": "Copia del texto (LP Derecho)",
         "url": "https://img.lpderecho.pe/wp-content/uploads/2025/10/Resolucion-de-Sala-Plena-010-2025-Sunafil-TFL-LPDerecho.pdf",
         "oficial": false
       }
     ],
-    "verificado": "2026-12-19",
-    "notas": "Sin enlace oficial: es una copia del texto publicado en El Peruano el 22-10-2025. El caso trataba de gratificaciones y vacaciones no pagadas. Obliga a la inspección, no a los jueces."
+    "verificado": "2026-12-21",
+    "notas": "El caso trataba de gratificaciones y vacaciones no pagadas. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces."
   },
   {
     "id": "rsp-004-2025",
     "numero": "Resolución de Sala Plena N.° 004-2025-SUNAFIL/TFL",
-    "fecha": null,
+    "fecha": "2025-07-16",
     "organo": "tfl-sala-plena",
     "asunto": "Cómo determina la inspección una relación laboral por primacía de la realidad.",
-    "criterio": "Según reseñas de prensa, fija criterios para que la inspección pueda declarar que hubo relación laboral y exigir beneficios sociales.",
+    "criterio": "Si la inspección halla una relación laboral bajo un contrato civil (locación, comisión mercantil), debe reunir información para determinar su verdadera naturaleza y justificar la subordinación, en el requerimiento o en un documento previo al que remita, antes de exigir el pago de beneficios sociales. (Fund. 6.32 y 6.33)",
     "precedente": true,
-    "a_favor_de": "trabajador",
+    "a_favor_de": "mixto",
     "temas": [
       "sin-contrato-o-planilla",
       "recibos-por-honorarios"
@@ -1018,16 +1028,16 @@
       "locación de servicios",
       "beneficios sociales"
     ],
-    "estado": "sin-confirmar",
+    "estado": "vigente",
     "enlaces": [
       {
-        "titulo": "Nota en El Peruano",
-        "url": "https://www.elperuano.pe/noticia/276362-sunafil-fija-precedentes-inspecciones-deben-justificar-vinculo-laboral-para-exigir-beneficios",
+        "titulo": "El Peruano, Precedentes Vinculantes, edición del 16/07/2025 (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg==",
         "oficial": true
       }
     ],
-    "verificado": null,
-    "notas": "Sin confirmar: no pudimos abrir la resolución. Búscala en El Peruano o en gob.pe antes de citarla. Otras notas indican que solo los jueces laborales pueden declarar la desnaturalización de un contrato civil; confirma el alcance."
+    "verificado": "2026-12-21",
+    "notas": "Publicada en El Peruano el 16-07-2025; emitida el 4-06-2025. Obliga a la inspección, no a los jueces."
   },
   {
     "id": "tc-0206-2005-pa",
@@ -1193,10 +1203,10 @@
   {
     "id": "tfl-ps-899-2023",
     "numero": "Resolución N.° 899-2023-SUNAFIL/TFL-Primera Sala",
-    "fecha": null,
+    "fecha": "2023-09-20",
     "organo": "tfl-primera-sala",
     "asunto": "Presunción de permanencia en el centro de trabajo como sobretiempo.",
-    "criterio": "Según una nota de El Peruano, si el empleador no dispone que el personal se retire al terminar su jornada, se presume que la permanencia fue acordada y debe pagarse como horas extras.",
+    "criterio": "Si el trabajador acredita que se quedó después de su hora de salida, se presume que hizo sobretiempo con autorización tácita; al empleador le toca probar que permaneció por otra razón. Se confirmó la sanción.",
     "precedente": false,
     "a_favor_de": "trabajador",
     "temas": [
@@ -1210,21 +1220,26 @@
       "me quedo después de la hora de salida",
       "sobretiempo"
     ],
-    "estado": "sin-confirmar",
+    "estado": "vigente",
     "enlaces": [
+      {
+        "titulo": "Copia de la resolución (LP Derecho)",
+        "url": "https://img.lpderecho.pe/wp-content/uploads/2023/10/Resolucion-899-2023-Sunafil-TFL-Primera-Sala-LPDerecho.pdf",
+        "oficial": false
+      },
       {
         "titulo": "Nota en El Peruano",
         "url": "https://elperuano.pe/noticia/229302-horas-extras-estas-son-las-nuevas-presunciones-adoptadas-por-el-tfl-para-la-remuneracion-en-sobretiempo",
         "oficial": true
       }
     ],
-    "verificado": null,
-    "notas": "Sin confirmar: el dato sale de una nota de prensa; no pudimos abrir la resolución ni conocemos su fecha. Búscala en gob.pe antes de citarla."
+    "verificado": "2026-12-21",
+    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. Resumen basado en una lectura parcial (fund. 6.4 y parte resolutiva)."
   },
   {
     "id": "cs-cas-1485-2021-lambayeque",
     "numero": "Casación N.° 1485-2021-Lambayeque",
-    "fecha": null,
+    "fecha": "2023-11-09",
     "organo": "corte-suprema",
     "asunto": "Cuándo se desnaturaliza la tercerización laboral.",
     "criterio": "Según una nota de El Peruano, la Corte Suprema indicó dos supuestos: incumplir los requisitos legales de la tercerización o comprobar subordinación directa a la empresa principal; en ambos el vínculo pasa a ser directo e indeterminado.",
@@ -1249,9 +1264,14 @@
         "titulo": "Nota en El Peruano (17-4-2026)",
         "url": "https://www.elperuano.pe/noticia/293776-atencion-empleadores-criterios-jurisprudenciales-sobre-la-desnaturalizacion-de-la-tercerizacion-laboral",
         "oficial": true
+      },
+      {
+        "titulo": "Casación 4517-2023-Lambayeque, que la cita (copia LP Derecho)",
+        "url": "https://img.lpderecho.pe/wp-content/uploads/2026/03/Casacion-Laboral-4517-2023-Lambayeque-LPDerecho.pdf",
+        "oficial": false
       }
     ],
     "verificado": null,
-    "notas": "Sin confirmar: el dato sale de una nota de prensa; no pudimos abrir la casación. Búscala en el Poder Judicial antes de citarla. No es un precedente vinculante."
+    "notas": "Sin abrir: no se pudo abrir la casación misma. Su fecha (9-11-2023) y sus dos supuestos constan en la Casación 4517-2023-Lambayeque (copia no oficial) y en una nota de El Peruano. No es un precedente vinculante."
   }
 ]

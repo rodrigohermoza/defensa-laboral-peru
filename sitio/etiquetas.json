@@ -37,16 +37,18 @@
     "todos": "Todos los regímenes"
   },
   "clases": {
+    "guia": "Guías",
     "plazo": "Plazos",
+    "canal": "Dónde reclamar",
     "norma": "Leyes y normas",
-    "resolucion": "Resoluciones",
-    "canal": "Dónde pedir ayuda"
+    "resolucion": "Resoluciones"
   },
   "clases_singular": {
+    "guia": "Guía",
     "plazo": "Plazo",
+    "canal": "Canal de ayuda",
     "norma": "Norma",
-    "resolucion": "Resolución",
-    "canal": "Canal de ayuda"
+    "resolucion": "Resolución"
   },
   "tipos_norma": {
     "ley": "Ley",
@@ -99,5 +101,20 @@
     "trabajo-del-hogar": "trabajo del hogar",
     "teletrabajo": "teletrabajo",
     "inspeccion-y-denuncia": "inspección"
+  },
+  "publicos": {
+    "privado": "Empresa privada",
+    "estado": "El Estado",
+    "hogar": "Una casa",
+    "nose": "No sé"
+  },
+  "necesidades": {
+    "urgente": "Urgente",
+    "denunciar": "Denunciar que no cumplen la ley",
+    "acoso": "Ayuda por acoso",
+    "demandar": "Cobrar o demandar",
+    "orientacion": "Que me orienten",
+    "seguro-pension": "Ver mi seguro o pensión",
+    "averiguar": "Averiguar datos"
   }
 }

@@ -14,3 +14,9 @@
 | D-10 | 2026-12-19 | Se descarta lo que puntúa menos del 25% del mejor de su clase | Palabras como "trabajo" traían decenas de fichas sin relación |
 | D-11 | 2026-12-19 | Repositorio público `defensa-laboral-peru`, commits con el seudónimo Defensa-laboral | Aprobado por el autor; sin datos personales en lo público |
 | D-12 | 2026-12-19 | Código MIT y fichas CC BY 4.0 | Aprobado por el autor; permite reutilizar citando la fuente |
+| D-13 | 2026-12-21 | Guías por situación, página "Dónde denunciar" y comparación por tipo de trabajo, además del buscador | Pedido del autor: quien tiene un problema necesita saber qué hacer, no solo encontrar la ley |
+| D-14 | 2026-12-21 | Páginas HTML ya construidas (`scripts/paginas.py`) | Se leen sin JavaScript, se comparten por enlace y aparecen en buscadores |
+| D-15 | 2026-12-21 | Cada derecho de una guía cita el id de una ficha; si no existe, la construcción falla | Ninguna afirmación legal sin fuente |
+| D-16 | 2026-12-21 | Lo escrito en el buscador ya no queda en la dirección ni en el historial; "Copiar enlace" lo arma al pedirlo | En un equipo compartido, otra persona podría verlo |
+| D-17 | 2026-12-21 | Amarillo de casco, tinta y azul petróleo | Se distingue de los portales del Estado y resalta los plazos |
+| D-18 | 2026-12-21 | Las guías pesan 175% en el buscador y se muestran 3 resultados por clase | Lo primero es qué hacer; antes una búsqueda llegaba a 18 000 px de alto en el celular |

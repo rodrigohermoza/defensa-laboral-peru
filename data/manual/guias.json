@@ -1,0 +1,2586 @@
+[
+  {
+    "id": "despido",
+    "orden": 1,
+    "destacada": true,
+    "etiqueta": "Me despidieron",
+    "titulo": "Te despidieron: qué puedes reclamar",
+    "en_corto": "Para despedirte necesitan una causa justa y deben decírtela por escrito. Si no la hubo, puedes pedir una indemnización; en algunos casos, volver a tu puesto.",
+    "alerta": "Tienes 30 días naturales desde el despido para demandar. Cuentan sábados, domingos y feriados. Denunciar ante SUNAFIL no reemplaza la demanda.",
+    "derechos": [
+      {
+        "texto": "Si trabajas 4 horas o más al día, solo pueden despedirte por una causa justa que el empleador debe demostrar. Esta protección empieza al terminar el período de prueba, que es de 3 meses y puede ser mayor si se pactó por escrito.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Arts. 10 y 22"
+          }
+        ]
+      },
+      {
+        "texto": "Antes de despedirte por tu conducta deben darte por escrito al menos 6 días naturales para defenderte.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 31"
+          }
+        ]
+      },
+      {
+        "texto": "El despido se comunica con una carta que diga la causa y la fecha. Después no pueden cambiar la causa.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 32"
+          }
+        ]
+      },
+      {
+        "texto": "Si el despido fue arbitrario, te corresponde una indemnización de una remuneración y media por cada año completo, hasta 12 remuneraciones.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 38"
+          }
+        ]
+      },
+      {
+        "texto": "Si tenías contrato temporal, la indemnización es de una remuneración y media por cada mes que faltaba para terminarlo, hasta 12.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 76"
+          }
+        ]
+      },
+      {
+        "texto": "El despido es nulo si fue por embarazo, por afiliarte a un sindicato, por quejarte contra el empleador o por discriminación. En ese caso puedes pedir que te repongan.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Arts. 29 y 34"
+          }
+        ]
+      },
+      {
+        "texto": "Con o sin causa, deben pagarte tu liquidación.",
+        "fuentes": [
+          {
+            "id": "ds-001-97-tr",
+            "articulo": "Art. 3"
+          },
+          {
+            "id": "ley-27735",
+            "articulo": "Art. 7"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Anota la fecha exacta del despido",
+        "detalle": "Desde ese día corren los 30 días para demandar."
+      },
+      {
+        "titulo": "Pide la carta de despido",
+        "detalle": "Si no te la dan o no te dejan entrar, déjalo registrado: mensajes, testigos o una constancia policial ayudan a probarlo."
+      },
+      {
+        "titulo": "No firmes una renuncia",
+        "detalle": "Tampoco firmes papeles en blanco ni un documento que diga que ya te pagaron todo si no es cierto."
+      },
+      {
+        "titulo": "Busca un abogado esta misma semana",
+        "detalle": "El Ministerio de Trabajo y la Defensa Pública pueden atenderte gratis si cumples sus requisitos."
+      },
+      {
+        "titulo": "Presenta la demanda dentro del plazo",
+        "detalle": "Es el Poder Judicial, no SUNAFIL, quien ordena la indemnización o la reposición."
+      }
+    ],
+    "pruebas": [
+      "Carta de despido o de preaviso",
+      "Contrato y boletas de pago",
+      "Mensajes o correos donde te avisan que ya no vayas",
+      "Nombres de testigos",
+      "Fotos de tu horario, fotocheck o registro de asistencia"
+    ],
+    "plazos": [
+      "impugnar-despido",
+      "liquidacion-48-horas"
+    ],
+    "canales": [
+      "mtpe-patrocinio-judicial",
+      "pj-demanda-laboral",
+      "defensa-publica-alegra",
+      "consultas-laborales-0800"
+    ],
+    "normas": [
+      "ds-003-97-tr",
+      "ds-001-96-tr",
+      "ds-013-2013-produce"
+    ],
+    "resoluciones": [
+      "tc-0206-2005-pa",
+      "rsp-012-2022",
+      "tc-01124-2001-aa"
+    ],
+    "relacionadas": [
+      "liquidacion",
+      "contrato-temporal",
+      "embarazo-y-licencias",
+      "discriminacion"
+    ],
+    "temas": [
+      "despido"
+    ],
+    "regimenes": [
+      "general",
+      "mype"
+    ],
+    "palabras_clave": [
+      "me botaron",
+      "me despidieron",
+      "me echaron",
+      "despido arbitrario",
+      "despido injustificado",
+      "indemnización por despido",
+      "reposición",
+      "carta de despido",
+      "no me dejan entrar a trabajar"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "sueldo-impago",
+    "orden": 2,
+    "destacada": true,
+    "etiqueta": "No me pagan mi sueldo",
+    "titulo": "No te pagan, te pagan tarde o te pagan menos",
+    "en_corto": "Tu sueldo se cobra antes que cualquier otra deuda de la empresa. No pagarlo a tiempo es una infracción y también un acto de hostilidad.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "El sueldo mínimo es de S/ 1,230 al mes desde el 1 de octubre de 2026. El segundo aumento, hasta S/ 1,300, se fijará con otro decreto en el primer semestre de 2027.",
+        "fuentes": [
+          {
+            "id": "ds-015-2026-tr",
+            "articulo": "Art. 1"
+          }
+        ]
+      },
+      {
+        "texto": "El pago de tu sueldo y de tus beneficios tiene prioridad sobre cualquier otra deuda del empleador.",
+        "fuentes": [
+          {
+            "id": "constitucion-1993-trabajo",
+            "articulo": "Art. 24"
+          }
+        ]
+      },
+      {
+        "texto": "No pagar íntegro y a tiempo es una infracción grave que SUNAFIL puede multar.",
+        "fuentes": [
+          {
+            "id": "ds-019-2006-tr",
+            "articulo": "Art. 24.4"
+          }
+        ]
+      },
+      {
+        "texto": "No pagarte a tiempo, o bajarte el sueldo, es un acto de hostilidad: puedes exigir que pare o darte por despedido y pedir indemnización.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Arts. 30 y 35"
+          }
+        ]
+      },
+      {
+        "texto": "Deben entregarte tu boleta de pago a más tardar el tercer día hábil después de pagarte.",
+        "fuentes": [
+          {
+            "id": "ds-001-98-tr",
+            "articulo": "Art. 19"
+          }
+        ]
+      },
+      {
+        "texto": "Si tienes hijos menores de 18 años, puede tocarte la asignación familiar: 10% del sueldo mínimo. No aplica si tu sueldo se fija por negociación colectiva.",
+        "fuentes": [
+          {
+            "id": "ley-25129",
+            "articulo": "Arts. 1 y 2"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Haz una lista de lo que te deben",
+        "detalle": "Mes, monto pactado, monto pagado y diferencia."
+      },
+      {
+        "titulo": "Reclama por escrito",
+        "detalle": "Un correo o una carta con cargo a Recursos Humanos sirve. Guarda la respuesta."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "Puede inspeccionar a la empresa, ordenarle que pague y multarla."
+      },
+      {
+        "titulo": "Si no pagan, ve a conciliación o a juicio",
+        "detalle": "El Ministerio de Trabajo concilia gratis. Un juez puede ordenar el pago."
+      }
+    ],
+    "pruebas": [
+      "Boletas de pago",
+      "Estados de cuenta o vouchers de depósito",
+      "Contrato o mensaje donde se acordó tu sueldo",
+      "Tu reclamo por escrito y su cargo"
+    ],
+    "plazos": [
+      "hostilidad-emplazar-6-dias",
+      "boleta-de-pago",
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "mtpe-conciliacion",
+      "consultas-laborales-0800",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "constitucion-1993-trabajo",
+      "ds-015-2026-tr",
+      "ds-001-98-tr",
+      "ley-25129"
+    ],
+    "resoluciones": [
+      "rsp-010-2025"
+    ],
+    "relacionadas": [
+      "hostilidad",
+      "horas-extras",
+      "liquidacion"
+    ],
+    "temas": [
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general",
+      "mype",
+      "hogar",
+      "agrario"
+    ],
+    "palabras_clave": [
+      "no me pagan",
+      "no me pagan mi sueldo",
+      "me pagan tarde",
+      "me deben",
+      "sueldo mínimo",
+      "me pagan menos del mínimo",
+      "RMV",
+      "boleta de pago",
+      "asignación familiar",
+      "me descontaron"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "liquidacion",
+    "orden": 3,
+    "destacada": true,
+    "etiqueta": "Salí y no me liquidan",
+    "titulo": "Dejaste el trabajo y no te pagan tu liquidación",
+    "en_corto": "Al terminar el trabajo, por renuncia o por despido, deben pagarte lo que se acumuló: CTS, gratificación y vacaciones que quedaron pendientes.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "La CTS que no se llegó a depositar y la gratificación proporcional se pagan dentro de las 48 horas de tu salida.",
+        "fuentes": [
+          {
+            "id": "ds-001-97-tr",
+            "articulo": "Art. 3"
+          },
+          {
+            "id": "liquidacion-48-horas",
+            "articulo": null
+          }
+        ]
+      },
+      {
+        "texto": "Vacaciones: si cumpliste el año y no las tomaste, te las pagan completas. Si no llegaste al año, te pagan la parte proporcional.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Art. 22"
+          }
+        ]
+      },
+      {
+        "texto": "Gratificación proporcional: te corresponde si trabajaste al menos un mes en el semestre.",
+        "fuentes": [
+          {
+            "id": "ley-27735",
+            "articulo": "Art. 7"
+          }
+        ]
+      },
+      {
+        "texto": "Utilidades: si la empresa las reparte y saliste antes, puedes cobrar tu parte después.",
+        "fuentes": [
+          {
+            "id": "dleg-892",
+            "articulo": "Art. 9"
+          }
+        ]
+      },
+      {
+        "texto": "Deben darte la hoja que explica cómo calcularon tu CTS y los demás beneficios.",
+        "fuentes": [
+          {
+            "id": "ds-019-2006-tr",
+            "articulo": "Art. 23.2"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Pide la hoja de liquidación por escrito",
+        "detalle": "Debe decir cuánto te pagan por cada concepto."
+      },
+      {
+        "titulo": "Revisa los cálculos",
+        "detalle": "El Ministerio de Trabajo orienta gratis. Lleva tus fechas de ingreso y salida y tu último sueldo."
+      },
+      {
+        "titulo": "Si firmas, aclara lo que falta",
+        "detalle": "Escribe junto a tu firma que no estás conforme con el monto y pide copia."
+      },
+      {
+        "titulo": "Denuncia o concilia",
+        "detalle": "SUNAFIL atiende también a quien ya no trabaja en la empresa."
+      },
+      {
+        "titulo": "Si no pagan, demanda",
+        "detalle": "El plazo general es de 4 años desde que terminó la relación laboral."
+      }
+    ],
+    "pruebas": [
+      "Carta de renuncia o de despido con cargo",
+      "Boletas de pago, sobre todo la última",
+      "Constancias de depósito de CTS",
+      "Hoja de liquidación"
+    ],
+    "plazos": [
+      "liquidacion-48-horas",
+      "prescripcion-beneficios",
+      "pago-utilidades"
+    ],
+    "canales": [
+      "mtpe-asesorias-laborales",
+      "mtpe-conciliacion",
+      "sunafil-denuncia-virtual",
+      "mtpe-patrocinio-judicial",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-001-97-tr",
+      "ley-27735",
+      "dleg-713",
+      "ley-27321",
+      "dleg-892"
+    ],
+    "resoluciones": [
+      "rsp-008-2025"
+    ],
+    "relacionadas": [
+      "despido",
+      "gratificaciones-y-cts",
+      "vacaciones"
+    ],
+    "temas": [
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "liquidación",
+      "no me pagan mi liquidación",
+      "cuánto me toca de liquidación",
+      "beneficios sociales",
+      "renuncié y no me pagan",
+      "vacaciones truncas",
+      "finiquito"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "sin-planilla",
+    "orden": 4,
+    "destacada": true,
+    "etiqueta": "Trabajo sin contrato o en negro",
+    "titulo": "Sin contrato, sin planilla o con recibos por honorarios",
+    "en_corto": "No tener contrato escrito no te quita derechos. Si trabajas en persona, te pagan y recibes órdenes, la ley presume que tienes un contrato indefinido.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Si prestas servicios pagados y bajo órdenes, se presume que hay contrato de trabajo a plazo indeterminado.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 4"
+          }
+        ]
+      },
+      {
+        "texto": "Cuentan los hechos, no el papel: si los documentos dicen una cosa y la realidad otra, vale la realidad.",
+        "fuentes": [
+          {
+            "id": "rsp-006-2022",
+            "articulo": "Fund. 6.22 a 6.24"
+          }
+        ]
+      },
+      {
+        "texto": "Trabajar siempre para la misma empresa, en su actividad principal, y que te pidan exclusividad son señales de que eres trabajador, aunque des recibos por honorarios.",
+        "fuentes": [
+          {
+            "id": "rsp-014-2024",
+            "articulo": "Fund. 6.14 a 6.24"
+          }
+        ]
+      },
+      {
+        "texto": "En un juicio te basta acreditar que prestaste servicios. Al empleador le toca probar que te pagó y que cumplió la ley.",
+        "fuentes": [
+          {
+            "id": "ley-29497",
+            "articulo": "Art. 23"
+          }
+        ]
+      },
+      {
+        "texto": "Desde que ingresas deben inscribirte en un sistema de pensiones, AFP u ONP, incluso en una microempresa.",
+        "fuentes": [
+          {
+            "id": "rsp-025-2024",
+            "articulo": "Fund. 6.2, 6.3 y 6.7"
+          }
+        ]
+      },
+      {
+        "texto": "No inscribirte en la seguridad social es una infracción muy grave.",
+        "fuentes": [
+          {
+            "id": "ds-019-2006-tr",
+            "articulo": "Art. 44-B"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Junta pruebas antes de reclamar",
+        "detalle": "Es más fácil mientras sigues trabajando ahí."
+      },
+      {
+        "titulo": "Averigua si estás en planilla",
+        "detalle": "Ojo: si no apareces, «Verifica tu Chamba» avisa a la empresa. Reúne tus pruebas primero."
+      },
+      {
+        "titulo": "Busca el RUC del empleador",
+        "detalle": "Suele figurar en facturas, boletas o en la página de SUNAT."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL mientras sigues trabajando",
+        "detalle": "El inspector puede ir al lugar y comprobar cómo trabajas."
+      },
+      {
+        "titulo": "Si ya saliste, demanda",
+        "detalle": "Un juez puede reconocer tu relación laboral y ordenar el pago de tus beneficios."
+      }
+    ],
+    "pruebas": [
+      "Mensajes donde te dan órdenes u horarios",
+      "Depósitos, yapeos o recibos por honorarios",
+      "Fotos en el lugar de trabajo, uniforme o fotocheck",
+      "Correos de la empresa",
+      "Nombres de compañeros que puedan declarar"
+    ],
+    "plazos": [
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-verifica-planilla",
+      "sunafil-denuncia-virtual",
+      "sunat-consulta-ruc",
+      "consultas-laborales-0800",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-003-97-tr",
+      "ley-29497"
+    ],
+    "resoluciones": [
+      "rsp-006-2022",
+      "rsp-014-2024",
+      "rsp-021-2024",
+      "rsp-004-2025",
+      "rsp-025-2024"
+    ],
+    "relacionadas": [
+      "contrato-temporal",
+      "afp-y-essalud",
+      "despido"
+    ],
+    "temas": [
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "sin contrato",
+      "sin planilla",
+      "en negro",
+      "trabajo informal",
+      "no estoy en planilla",
+      "recibo por honorarios",
+      "locación de servicios",
+      "cuarta categoría",
+      "no me dieron contrato"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "horas-extras",
+    "orden": 5,
+    "destacada": true,
+    "etiqueta": "Trabajo más de 8 horas",
+    "titulo": "Horas extras, descansos y feriados",
+    "en_corto": "La jornada máxima es de 8 horas al día o 48 a la semana. Lo que pase de eso es voluntario y se paga con recargo.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Las dos primeras horas extras se pagan con al menos 25% más. Desde la tercera, con al menos 35% más.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Art. 10"
+          }
+        ]
+      },
+      {
+        "texto": "Las horas extras son voluntarias. Si te las imponen, además deben pagarte una indemnización igual al valor de la hora extra.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Art. 9"
+          }
+        ]
+      },
+      {
+        "texto": "Solo pueden cambiarte horas extras por descanso si lo acordaste por escrito.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Arts. 10 y 26 del reglamento"
+          }
+        ]
+      },
+      {
+        "texto": "Tienes al menos 45 minutos de refrigerio si trabajas en horario corrido, y van dentro de la jornada, no al inicio ni al final.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Art. 7"
+          },
+          {
+            "id": "rsp-024-2024",
+            "articulo": "Fund. 6.2 a 6.22"
+          }
+        ]
+      },
+      {
+        "texto": "Tienes 24 horas seguidas de descanso por semana. No se reemplaza pagándote más.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Art. 1"
+          },
+          {
+            "id": "rsp-008-2022",
+            "articulo": "Fund. 6.10 a 6.12"
+          }
+        ]
+      },
+      {
+        "texto": "Si trabajas un feriado, o tu día de descanso, sin otro día libre a cambio, te pagan ese trabajo con un recargo de 100%.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Arts. 3 y 9"
+          }
+        ]
+      },
+      {
+        "texto": "Si trabajas de noche (de 10 p. m. a 6 a. m.), no pueden pagarte menos que el sueldo mínimo más 35%.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Art. 8"
+          }
+        ]
+      },
+      {
+        "texto": "No tienen este límite el personal de dirección, quien no tiene fiscalización inmediata ni quien hace labores de espera, vigilancia o custodia con pausas.",
+        "fuentes": [
+          {
+            "id": "ds-007-2002-tr",
+            "articulo": "Art. 5"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Lleva tu propio registro",
+        "detalle": "Anota cada día la hora de entrada, la de salida y quién te pidió quedarte."
+      },
+      {
+        "titulo": "Compara con tu boleta",
+        "detalle": "Las horas extras deben aparecer ahí."
+      },
+      {
+        "titulo": "Reclama por escrito",
+        "detalle": "Pide el pago de las horas y adjunta tu registro."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "La inspección puede pedir el registro de asistencia de la empresa."
+      }
+    ],
+    "pruebas": [
+      "Tu registro diario de horas",
+      "Fotos del marcador o del cuaderno de asistencia",
+      "Mensajes enviados o recibidos fuera de horario",
+      "Boletas de pago"
+    ],
+    "plazos": [
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "mtpe-conciliacion",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-007-2002-tr",
+      "dleg-713",
+      "ley-31572"
+    ],
+    "resoluciones": [
+      "rsp-008-2022",
+      "rsp-024-2024",
+      "rsp-003-2023",
+      "tfl-ps-899-2023"
+    ],
+    "relacionadas": [
+      "sueldo-impago",
+      "vacaciones",
+      "hostilidad"
+    ],
+    "temas": [
+      "horas-extras-y-jornada"
+    ],
+    "regimenes": [
+      "general",
+      "mype",
+      "hogar",
+      "agrario"
+    ],
+    "palabras_clave": [
+      "horas extras",
+      "trabajo 12 horas",
+      "trabajo más de 8 horas",
+      "sobretiempo",
+      "trabajo los domingos",
+      "feriado",
+      "horario nocturno",
+      "turno noche",
+      "refrigerio",
+      "no me dejan descansar",
+      "jornada"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "hostilidad",
+    "orden": 6,
+    "destacada": true,
+    "etiqueta": "Me maltratan o me presionan para renunciar",
+    "titulo": "Maltrato, rebajas o presión para que renuncies",
+    "en_corto": "Humillarte, bajarte el sueldo o la categoría, trasladarte para perjudicarte o dejarte sin tareas puede ser un acto de hostilidad. No tienes que renunciar para reclamar.",
+    "alerta": "No firmes una renuncia bajo presión. Antes de demandar por hostilidad debes enviar una carta al empleador, y los plazos son cortos.",
+    "derechos": [
+      {
+        "texto": "La ley considera hostilidad, entre otros casos: no pagarte a tiempo, rebajarte sin motivo la categoría o el sueldo, trasladarte para perjudicarte, poner en riesgo tu salud, la violencia o las ofensas graves, y la discriminación.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 30"
+          }
+        ]
+      },
+      {
+        "texto": "Dejarte sin tareas y sin motivo afecta tu dignidad y es hostilidad.",
+        "fuentes": [
+          {
+            "id": "rsp-004-2024",
+            "articulo": "Fund. 6.28, 6.31 y 6.34"
+          }
+        ]
+      },
+      {
+        "texto": "Un traslado solo vale si tiene una razón objetiva.",
+        "fuentes": [
+          {
+            "id": "rsp-005-2024",
+            "articulo": null
+          }
+        ]
+      },
+      {
+        "texto": "Puedes elegir: pedir que la hostilidad termine, o darte por despedido y cobrar la indemnización.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 35"
+          }
+        ]
+      },
+      {
+        "texto": "Si decides renunciar por tu cuenta, avisas por escrito con 30 días. Puedes pedir que te exoneren del plazo.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 18"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Anota cada hecho",
+        "detalle": "Fecha, lugar, qué pasó y quién estaba."
+      },
+      {
+        "titulo": "Envía una carta notarial o con cargo",
+        "detalle": "Describe los hechos y dale al empleador al menos 6 días naturales para responder o corregir."
+      },
+      {
+        "titulo": "Consulta con un abogado antes de darte por despedido",
+        "detalle": "Es una decisión que no conviene tomar sin orientación."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "La inspección exige pruebas del daño o de la intención: lleva todo lo que tengas."
+      },
+      {
+        "titulo": "Demanda dentro del plazo",
+        "detalle": "30 días naturales. No esperes al último."
+      }
+    ],
+    "pruebas": [
+      "Mensajes, correos o audios",
+      "Cartas de traslado o de cambio de puesto",
+      "Boletas antes y después de la rebaja",
+      "Descansos médicos o constancias psicológicas",
+      "Testigos"
+    ],
+    "plazos": [
+      "hostilidad-emplazar-6-dias",
+      "preaviso-renuncia"
+    ],
+    "canales": [
+      "consultas-laborales-0800",
+      "mtpe-patrocinio-judicial",
+      "sunafil-denuncia-virtual",
+      "defensa-publica-alegra",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-003-97-tr",
+      "ds-001-96-tr"
+    ],
+    "resoluciones": [
+      "rsp-004-2024",
+      "rsp-005-2024",
+      "rsp-002-2023",
+      "rsp-006-2024",
+      "tfl-ps-825-2023"
+    ],
+    "relacionadas": [
+      "acoso-sexual",
+      "despido",
+      "discriminacion"
+    ],
+    "temas": [
+      "hostilidad-laboral",
+      "renuncia-forzada"
+    ],
+    "regimenes": [
+      "general",
+      "mype"
+    ],
+    "palabras_clave": [
+      "me gritan",
+      "me humillan",
+      "me maltratan",
+      "acoso laboral",
+      "mobbing",
+      "me quieren hacer renunciar",
+      "me quieren hacer firmar mi renuncia",
+      "me obligan a renunciar",
+      "me bajaron el sueldo",
+      "me cambiaron de puesto",
+      "me trasladaron",
+      "no me dan trabajo",
+      "hostilidad"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "acoso-sexual",
+    "orden": 7,
+    "destacada": true,
+    "etiqueta": "Sufro acoso sexual en el trabajo",
+    "titulo": "Acoso u hostigamiento sexual en el trabajo",
+    "en_corto": "No tienes que aguantarlo ni resolverlo a solas. La empresa debe protegerte apenas te quejas, y hay ayuda gratuita por teléfono.",
+    "alerta": "Si estás en peligro, llama al 105 (Policía) o a la Línea 100, que atiende las 24 horas.",
+    "derechos": [
+      {
+        "texto": "La empresa debe ofrecerte atención médica y psicológica en un máximo de 1 día hábil desde tu queja.",
+        "fuentes": [
+          {
+            "id": "ds-014-2019-mimp",
+            "articulo": "Art. 17"
+          }
+        ]
+      },
+      {
+        "texto": "Las medidas de protección deben dictarse en un máximo de 3 días hábiles.",
+        "fuentes": [
+          {
+            "id": "ds-014-2019-mimp",
+            "articulo": "Art. 18"
+          }
+        ]
+      },
+      {
+        "texto": "Si la empresa no investiga o no te protege, puedes acudir a SUNAFIL.",
+        "fuentes": [
+          {
+            "id": "ds-014-2019-mimp",
+            "articulo": "Art. 26"
+          }
+        ]
+      },
+      {
+        "texto": "También puedes demandar que el acoso termine o una indemnización. El plazo es de 30 días calendario.",
+        "fuentes": [
+          {
+            "id": "ds-014-2019-mimp",
+            "articulo": "Art. 26"
+          },
+          {
+            "id": "ley-27942",
+            "articulo": "Art. 10"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Ponte a salvo",
+        "detalle": "Si hay peligro o hubo agresión, busca ayuda de inmediato."
+      },
+      {
+        "titulo": "Guarda las pruebas",
+        "detalle": "No borres mensajes. Haz capturas donde se vean la fecha y quién escribe."
+      },
+      {
+        "titulo": "Llama al 1819",
+        "detalle": "El servicio Trabaja Sin Acoso del Ministerio de Trabajo da orientación legal y psicológica gratis."
+      },
+      {
+        "titulo": "Presenta tu queja en la empresa",
+        "detalle": "Por escrito, a Recursos Humanos o al comité. Pide un cargo."
+      },
+      {
+        "titulo": "Denuncia también fuera",
+        "detalle": "Ante SUNAFIL si la empresa no cumple. Ante la Policía o la Fiscalía si es un delito. Son caminos distintos y puedes usar ambos."
+      }
+    ],
+    "pruebas": [
+      "Mensajes, correos, audios o fotos",
+      "Fechas, lugares y testigos",
+      "Copia de tu queja con cargo",
+      "Constancias médicas o psicológicas"
+    ],
+    "plazos": [
+      "hostigamiento-medidas-proteccion"
+    ],
+    "canales": [
+      "trabaja-sin-acoso",
+      "linea-100",
+      "cud-1818-acoso-sexual",
+      "servir-estado-sin-acoso",
+      "sunafil-denuncia-virtual"
+    ],
+    "normas": [
+      "ley-27942",
+      "ds-014-2019-mimp"
+    ],
+    "resoluciones": [
+      "tfl-ps-0008-2025"
+    ],
+    "relacionadas": [
+      "hostilidad",
+      "despido"
+    ],
+    "temas": [
+      "hostigamiento-sexual"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "acoso sexual",
+      "hostigamiento sexual",
+      "mi jefe me acosa",
+      "mi jefe me toca",
+      "me tocan",
+      "me manda mensajes",
+      "propuestas sexuales",
+      "tocamientos"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "embarazo-y-licencias",
+    "orden": 8,
+    "destacada": true,
+    "etiqueta": "Estoy embarazada o voy a ser papá",
+    "titulo": "Embarazo, lactancia y licencia de papá",
+    "en_corto": "No pueden despedirte ni dejar de renovarte por estar embarazada o dar de lactar. Tienes descanso pagado antes y después del parto.",
+    "alerta": "Avisa tu embarazo por escrito y guarda el cargo: ese documento te protege si te despiden.",
+    "derechos": [
+      {
+        "texto": "El despido por embarazo o lactancia es nulo hasta 90 días después del nacimiento, incluso en período de prueba, si avisaste por documento.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 29"
+          }
+        ]
+      },
+      {
+        "texto": "Tampoco pueden dejar de renovarte el contrato por estar embarazada o en lactancia.",
+        "fuentes": [
+          {
+            "id": "ley-30709",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "Para la inspección del trabajo hay protección en cualquier régimen, aunque no hayas avisado.",
+        "fuentes": [
+          {
+            "id": "rsp-012-2022",
+            "articulo": "Fund. 6.1.15 a 6.1.20"
+          }
+        ]
+      },
+      {
+        "texto": "Descanso por maternidad: 49 días antes y 49 después del parto. Son 30 días más si es parto múltiple o el bebé tiene discapacidad.",
+        "fuentes": [
+          {
+            "id": "ley-26644",
+            "articulo": "Art. 1"
+          }
+        ]
+      },
+      {
+        "texto": "Lactancia: una hora diaria pagada hasta que tu bebé cumpla un año.",
+        "fuentes": [
+          {
+            "id": "ley-27240",
+            "articulo": "Art. 1"
+          }
+        ]
+      },
+      {
+        "texto": "Licencia de papá: 10 días calendario seguidos. Son 20 si es prematuro o parto múltiple, y 30 en casos graves.",
+        "fuentes": [
+          {
+            "id": "ley-29409",
+            "articulo": "Art. 2"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Avisa por escrito",
+        "detalle": "Entrega el certificado médico con una carta y quédate con una copia sellada, o envíalo por correo."
+      },
+      {
+        "titulo": "Define tu descanso",
+        "detalle": "Si quieres pasar días del prenatal al postnatal, avisa al menos 2 meses antes de la fecha probable de parto."
+      },
+      {
+        "titulo": "Si te despiden o no te renuevan, actúa rápido",
+        "detalle": "Tienes 30 días naturales para demandar."
+      },
+      {
+        "titulo": "Denuncia",
+        "detalle": "SUNAFIL recibe denuncias por despido relacionado con el embarazo."
+      }
+    ],
+    "pruebas": [
+      "Certificado médico o ecografía",
+      "Carta de aviso con cargo",
+      "Contratos y renovaciones",
+      "Mensajes sobre tu embarazo",
+      "Carta de despido o de no renovación"
+    ],
+    "plazos": [
+      "impugnar-despido",
+      "maternidad-comunicacion",
+      "paternidad-dias"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "mtpe-patrocinio-judicial",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-26644",
+      "ley-30709",
+      "ley-27240",
+      "ley-29409",
+      "ds-003-97-tr"
+    ],
+    "resoluciones": [
+      "rsp-012-2022"
+    ],
+    "relacionadas": [
+      "despido",
+      "contrato-temporal",
+      "discriminacion"
+    ],
+    "temas": [
+      "maternidad-y-licencias"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "embarazada",
+      "me botaron por estar embarazada",
+      "no me renovaron por embarazo",
+      "gestante",
+      "lactancia",
+      "descanso prenatal",
+      "licencia de paternidad",
+      "maternidad",
+      "voy a ser papá"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "accidente-y-seguridad",
+    "orden": 9,
+    "destacada": true,
+    "etiqueta": "Me accidenté o trabajo en peligro",
+    "titulo": "Accidente de trabajo o condiciones peligrosas",
+    "en_corto": "Primero, tu salud: busca atención médica ya. Después, que el accidente quede registrado. Si hay peligro inminente, puedes parar y salir del lugar.",
+    "alerta": "Pide que en el centro de salud anoten que fue un accidente de trabajo.",
+    "derechos": [
+      {
+        "texto": "El empleador debe garantizar tu seguridad y salud en el trabajo.",
+        "fuentes": [
+          {
+            "id": "ley-29783",
+            "articulo": "Art. 49"
+          }
+        ]
+      },
+      {
+        "texto": "Ante un peligro inminente puedes interrumpir tu trabajo y abandonar el lugar.",
+        "fuentes": [
+          {
+            "id": "ley-29783",
+            "articulo": "Art. 63"
+          }
+        ]
+      },
+      {
+        "texto": "Si trabajas para una contratista, tienes el mismo nivel de protección.",
+        "fuentes": [
+          {
+            "id": "ley-29783",
+            "articulo": "Art. 77"
+          }
+        ]
+      },
+      {
+        "texto": "En actividades de riesgo, el empleador debe pagar el seguro SCTR para todos, también para los eventuales.",
+        "fuentes": [
+          {
+            "id": "ds-003-98-sa",
+            "articulo": "Arts. 5 y 6"
+          }
+        ]
+      },
+      {
+        "texto": "El SCTR cubre la atención médica hasta tu recuperación, la rehabilitación y las prótesis.",
+        "fuentes": [
+          {
+            "id": "ds-003-98-sa",
+            "articulo": "Art. 13"
+          }
+        ]
+      },
+      {
+        "texto": "Si hubo una muerte o un incidente peligroso, el empleador debe avisar al Ministerio de Trabajo dentro de 24 horas.",
+        "fuentes": [
+          {
+            "id": "ds-005-2012-tr",
+            "articulo": "Art. 110"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Busca atención médica",
+        "detalle": "Di que ocurrió trabajando y pide copia de lo que escriban."
+      },
+      {
+        "titulo": "Avisa a tu empleador por escrito",
+        "detalle": "Aunque ya lo sepa. Indica fecha, hora, lugar y testigos."
+      },
+      {
+        "titulo": "Pregunta por tu seguro",
+        "detalle": "EsSalud y, si tu trabajo es de riesgo, el SCTR."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "Si no te dieron equipos o capacitación, si no registran el accidente o si el peligro sigue."
+      }
+    ],
+    "pruebas": [
+      "Informe de la atención médica",
+      "Fotos del lugar y de los equipos",
+      "Testigos",
+      "Aviso enviado al empleador",
+      "Descansos médicos"
+    ],
+    "plazos": [
+      "accidente-notificacion-24-horas"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "essalud-acreditacion",
+      "essalud-en-linea",
+      "consultas-laborales-0800"
+    ],
+    "normas": [
+      "ley-29783",
+      "ds-005-2012-tr",
+      "ds-003-98-sa"
+    ],
+    "resoluciones": [
+      "rsp-002-2025"
+    ],
+    "relacionadas": [
+      "afp-y-essalud",
+      "tercerizacion",
+      "sin-planilla"
+    ],
+    "temas": [
+      "accidente-de-trabajo",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "accidente de trabajo",
+      "me accidenté",
+      "me accidenté en la obra",
+      "me lesioné",
+      "enfermedad ocupacional",
+      "no me dan equipos de protección",
+      "trabajo peligroso",
+      "SCTR",
+      "casco"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "contrato-temporal",
+    "orden": 10,
+    "destacada": true,
+    "etiqueta": "No me renovaron el contrato",
+    "titulo": "Contratos temporales y a plazo fijo",
+    "en_corto": "Un contrato temporal necesita una razón real y escrita. Si te lo renuevan para cubrir un puesto permanente, puede haberse vuelto indefinido.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Debe ser por escrito y decir cuánto dura y por qué es temporal.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 72"
+          }
+        ]
+      },
+      {
+        "texto": "Se vuelve indefinido si sigues trabajando después de que vence, o si hubo simulación o fraude.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 77"
+          }
+        ]
+      },
+      {
+        "texto": "Sumados, los contratos temporales sucesivos con la misma empresa no pueden pasar de 5 años.",
+        "fuentes": [
+          {
+            "id": "contratos-modalidad-5-anios",
+            "articulo": null
+          }
+        ]
+      },
+      {
+        "texto": "Si te despiden sin causa antes de que venza, la indemnización es de una remuneración y media por cada mes que faltaba, hasta 12.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 76"
+          }
+        ]
+      },
+      {
+        "texto": "No pueden dejar de renovarte por embarazo o lactancia.",
+        "fuentes": [
+          {
+            "id": "ley-30709",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "Tienes las mismas gratificaciones sea cual sea tu tipo de contrato.",
+        "fuentes": [
+          {
+            "id": "ley-27735",
+            "articulo": "Art. 1"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Reúne todos tus contratos y renovaciones",
+        "detalle": "Revisa las fechas y el motivo que figura en cada uno."
+      },
+      {
+        "titulo": "Compara el motivo con lo que haces",
+        "detalle": "Si el motivo es «temporal» pero tu labor es permanente, puede haber fraude."
+      },
+      {
+        "titulo": "Consulta antes de que venza",
+        "detalle": "Es más fácil reclamar mientras sigues trabajando."
+      },
+      {
+        "titulo": "Si no te renovaron y crees que eras indefinido",
+        "detalle": "Cuenta como despido: tienes 30 días naturales para demandar."
+      }
+    ],
+    "pruebas": [
+      "Todos tus contratos y adendas",
+      "Boletas de todos los períodos",
+      "Mensajes de trabajo después del vencimiento",
+      "Descripción de tus funciones"
+    ],
+    "plazos": [
+      "contratos-modalidad-5-anios",
+      "impugnar-despido",
+      "periodo-de-prueba",
+      "agrario-readmision-temporada"
+    ],
+    "canales": [
+      "consultas-laborales-0800",
+      "sunafil-denuncia-virtual",
+      "mtpe-patrocinio-judicial",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-003-97-tr"
+    ],
+    "resoluciones": [
+      "rsp-021-2024",
+      "rsp-006-2022",
+      "tc-05057-2013-pa"
+    ],
+    "relacionadas": [
+      "despido",
+      "sin-planilla",
+      "embarazo-y-licencias"
+    ],
+    "temas": [
+      "contratos-temporales"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "no me renovaron",
+      "no me renuevan",
+      "contrato temporal",
+      "plazo fijo",
+      "contrato por obra",
+      "se venció mi contrato",
+      "cumplí mi contrato",
+      "período de prueba",
+      "contrato intermitente"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "gratificaciones-y-cts",
+    "orden": 11,
+    "destacada": true,
+    "etiqueta": "No me dan gratificación o CTS",
+    "titulo": "Gratificaciones y CTS",
+    "en_corto": "La gratificación llega en julio y en diciembre. La CTS se deposita en mayo y en noviembre. El monto depende de tu tipo de trabajo.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "En el régimen general son dos gratificaciones al año, cada una igual a tu remuneración. Se pagan en la primera quincena de julio y de diciembre.",
+        "fuentes": [
+          {
+            "id": "ley-27735",
+            "articulo": "Arts. 1, 2 y 5"
+          }
+        ]
+      },
+      {
+        "texto": "Si llevas menos de seis meses, te pagan la parte proporcional.",
+        "fuentes": [
+          {
+            "id": "ley-27735",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "Junto con la gratificación recibes una bonificación extraordinaria: 9% si tienes EsSalud o 6.75% si tienes EPS.",
+        "fuentes": [
+          {
+            "id": "ley-30334",
+            "articulo": "Art. 3"
+          }
+        ]
+      },
+      {
+        "texto": "La CTS es para quien trabaja en promedio 4 horas diarias o más. Se deposita en los primeros 15 días de mayo y de noviembre.",
+        "fuentes": [
+          {
+            "id": "ds-001-97-tr",
+            "articulo": "Arts. 4 y 22"
+          }
+        ]
+      },
+      {
+        "texto": "En una pequeña empresa, cada gratificación es de media remuneración y la CTS es de 15 remuneraciones diarias por año. La microempresa no está obligada a dar ninguna de las dos.",
+        "fuentes": [
+          {
+            "id": "ds-013-2013-produce",
+            "articulo": "Art. 50"
+          }
+        ]
+      },
+      {
+        "texto": "Hasta el 31 de diciembre de 2026 puedes retirar toda tu CTS depositada. Después, sin prórroga, vuelve el tope de 50%.",
+        "fuentes": [
+          {
+            "id": "ds-001-97-tr",
+            "articulo": "Art. 41"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Mira qué tipo de empresa es",
+        "detalle": "En la comparación por tipo de trabajo ves qué te corresponde."
+      },
+      {
+        "titulo": "Revisa tu banco y tu boleta",
+        "detalle": "El empleador debe darte la hoja con el cálculo de tu CTS."
+      },
+      {
+        "titulo": "Reclama por escrito",
+        "detalle": "Pide el pago o el depósito y guarda el cargo."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "No pagar estos beneficios completos y a tiempo es una infracción grave."
+      }
+    ],
+    "pruebas": [
+      "Boletas de julio y diciembre",
+      "Estado de cuenta de tu CTS",
+      "Hoja de liquidación de CTS",
+      "Tu reclamo con cargo"
+    ],
+    "plazos": [
+      "pago-gratificaciones",
+      "depositos-cts",
+      "cts-retiro-100",
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "mtpe-conciliacion",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-27735",
+      "ley-30334",
+      "ds-001-97-tr",
+      "ds-013-2013-produce"
+    ],
+    "resoluciones": [
+      "rsp-010-2025"
+    ],
+    "relacionadas": [
+      "liquidacion",
+      "sueldo-impago",
+      "vacaciones"
+    ],
+    "temas": [
+      "gratificaciones",
+      "cts"
+    ],
+    "regimenes": [
+      "general",
+      "mype"
+    ],
+    "palabras_clave": [
+      "gratificación",
+      "grati",
+      "no me pagaron grati",
+      "aguinaldo",
+      "CTS",
+      "no me depositan CTS",
+      "retirar CTS",
+      "bonificación extraordinaria",
+      "compensación por tiempo de servicios"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "vacaciones",
+    "orden": 12,
+    "destacada": false,
+    "etiqueta": "No me dan vacaciones",
+    "titulo": "Vacaciones que no te dan o no te pagan",
+    "en_corto": "Por cada año completo te tocan 30 días calendario pagados, si cumples los días mínimos de asistencia. En una micro o pequeña empresa son 15.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Son 30 días calendario por cada año completo de servicios, sujeto a un mínimo de días trabajados.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Art. 10"
+          }
+        ]
+      },
+      {
+        "texto": "En la micro y pequeña empresa son al menos 15 días calendario.",
+        "fuentes": [
+          {
+            "id": "ds-013-2013-produce",
+            "articulo": "Art. 55"
+          }
+        ]
+      },
+      {
+        "texto": "Si no te las dan dentro del año siguiente a aquel en que las ganaste, te deben tres pagos: tu trabajo, el descanso que no tomaste y una indemnización igual a una remuneración.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Art. 23"
+          }
+        ]
+      },
+      {
+        "texto": "Si te vas antes de cumplir el año, te pagan la parte proporcional.",
+        "fuentes": [
+          {
+            "id": "dleg-713",
+            "articulo": "Art. 22"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Calcula desde cuándo te tocan",
+        "detalle": "Cuenta desde tu fecha de ingreso, año por año."
+      },
+      {
+        "titulo": "Pídelas por escrito",
+        "detalle": "Propón fechas y guarda el cargo o el correo."
+      },
+      {
+        "titulo": "No firmes que las tomaste si no es cierto",
+        "detalle": "Ese papel se usará como prueba en tu contra."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "También puedes hacerlo después de salir de la empresa."
+      }
+    ],
+    "pruebas": [
+      "Contrato o boleta con tu fecha de ingreso",
+      "Solicitudes de vacaciones y respuestas",
+      "Boletas del período",
+      "Registro de asistencia"
+    ],
+    "plazos": [
+      "vacaciones-goce",
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "mtpe-conciliacion",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "dleg-713",
+      "ds-013-2013-produce"
+    ],
+    "resoluciones": [
+      "rsp-008-2025",
+      "rsp-010-2024"
+    ],
+    "relacionadas": [
+      "liquidacion",
+      "horas-extras"
+    ],
+    "temas": [
+      "vacaciones"
+    ],
+    "regimenes": [
+      "general",
+      "mype"
+    ],
+    "palabras_clave": [
+      "vacaciones",
+      "no me dan vacaciones",
+      "no me pagan vacaciones",
+      "triple vacacional",
+      "vacaciones truncas",
+      "vacaciones acumuladas"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "afp-y-essalud",
+    "orden": 13,
+    "destacada": true,
+    "etiqueta": "No me pagan AFP, ONP o EsSalud",
+    "titulo": "AFP, ONP y EsSalud: tu empleador no aporta",
+    "en_corto": "Si te descuentan para tu pensión, ese dinero es tuyo y el empleador debe entregarlo. Puedes comprobarlo tú mismo en línea.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Desde que ingresas deben inscribirte en la ONP o en la AFP que elijas, incluso en una microempresa.",
+        "fuentes": [
+          {
+            "id": "rsp-025-2024",
+            "articulo": "Fund. 6.2, 6.3 y 6.7"
+          }
+        ]
+      },
+      {
+        "texto": "Si estás en una AFP, el empleador retiene tu aporte y lo paga en los primeros 5 días del mes siguiente. Si no paga, la AFP debe cobrarle.",
+        "fuentes": [
+          {
+            "id": "ds-054-97-ef",
+            "articulo": "Arts. 34 y 37"
+          }
+        ]
+      },
+      {
+        "texto": "Si estás en la ONP, el empleador debe retener tu aporte cuando te paga.",
+        "fuentes": [
+          {
+            "id": "dl-19990",
+            "articulo": "Art. 11"
+          }
+        ]
+      },
+      {
+        "texto": "Descontarte la AFP y no pagarla es una infracción muy grave. También lo es no inscribirte en la seguridad social.",
+        "fuentes": [
+          {
+            "id": "ds-019-2006-tr",
+            "articulo": "Art. 44-B"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Mira tu boleta",
+        "detalle": "Revisa cuánto te descuentan y para qué sistema."
+      },
+      {
+        "titulo": "Compara con tu estado de cuenta",
+        "detalle": "El de tu AFP o el de la ONP. Busca los meses que faltan."
+      },
+      {
+        "titulo": "Verifica tu EsSalud",
+        "detalle": "En la ventanilla VIVA ves si tu seguro está activo."
+      },
+      {
+        "titulo": "Reclama por escrito a tu empleador",
+        "detalle": "Pide la constancia de pago de los meses que faltan."
+      },
+      {
+        "titulo": "Avisa a tu AFP y denuncia ante SUNAFIL",
+        "detalle": "La AFP puede cobrar la deuda. SUNAFIL puede multar."
+      }
+    ],
+    "pruebas": [
+      "Boletas con el descuento",
+      "Estado de cuenta de AFP u ONP",
+      "Captura de VIVA de EsSalud",
+      "Tu reclamo con cargo"
+    ],
+    "plazos": [
+      "aportes-afp"
+    ],
+    "canales": [
+      "essalud-acreditacion",
+      "onp-aportes",
+      "afp-aportes-reclamo",
+      "sunafil-verifica-planilla",
+      "sunafil-denuncia-virtual"
+    ],
+    "normas": [
+      "ds-054-97-ef",
+      "dl-19990",
+      "ds-019-2006-tr"
+    ],
+    "resoluciones": [
+      "rsp-025-2024"
+    ],
+    "relacionadas": [
+      "sin-planilla",
+      "accidente-y-seguridad"
+    ],
+    "temas": [
+      "seguro-y-pensiones"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "AFP",
+      "ONP",
+      "EsSalud",
+      "afp no pagada",
+      "no me pagan mi AFP",
+      "no me aportan",
+      "no tengo seguro",
+      "pensión",
+      "me descuentan y no pagan"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "discriminacion",
+    "orden": 14,
+    "destacada": false,
+    "etiqueta": "Me discriminan",
+    "titulo": "Discriminación y sueldos desiguales",
+    "en_corto": "No pueden tratarte peor ni pagarte menos por tu sexo, embarazo, raza, religión, opinión, idioma, discapacidad u otro motivo parecido.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "En el trabajo rige la igualdad de oportunidades sin discriminación, y no puedes renunciar a tus derechos.",
+        "fuentes": [
+          {
+            "id": "constitucion-1993-trabajo",
+            "articulo": "Art. 26"
+          }
+        ]
+      },
+      {
+        "texto": "Varones y mujeres deben ganar igual por igual trabajo.",
+        "fuentes": [
+          {
+            "id": "ley-30709",
+            "articulo": "Art. 1"
+          }
+        ]
+      },
+      {
+        "texto": "La empresa debe tener un cuadro de categorías y funciones.",
+        "fuentes": [
+          {
+            "id": "ley-30709",
+            "articulo": "Art. 2"
+          }
+        ]
+      },
+      {
+        "texto": "Un despido por discriminación es nulo: puedes pedir volver a tu puesto.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Arts. 29 y 34"
+          }
+        ]
+      },
+      {
+        "texto": "Discriminarte también es un acto de hostilidad.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Art. 30"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Anota la diferencia de trato",
+        "detalle": "Quién, cuándo, qué pasó y cómo tratan a otros en tu misma situación."
+      },
+      {
+        "titulo": "Pide explicaciones por escrito",
+        "detalle": "Por ejemplo, la categoría de tu puesto y su remuneración."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "La discriminación está entre los derechos fundamentales que inspecciona."
+      },
+      {
+        "titulo": "Si te despidieron, demanda",
+        "detalle": "Tienes 30 días naturales."
+      }
+    ],
+    "pruebas": [
+      "Avisos de trabajo o mensajes discriminatorios",
+      "Boletas y descripción de funciones",
+      "Testigos",
+      "Respuestas de la empresa"
+    ],
+    "plazos": [
+      "impugnar-despido",
+      "hostilidad-emplazar-6-dias"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "mtpe-patrocinio-judicial",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-30709",
+      "constitucion-1993-trabajo",
+      "ds-003-97-tr"
+    ],
+    "resoluciones": [
+      "rsp-009-2024",
+      "rsp-012-2022"
+    ],
+    "relacionadas": [
+      "embarazo-y-licencias",
+      "hostilidad",
+      "sindicato"
+    ],
+    "temas": [
+      "discriminacion-e-igualdad-salarial"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "me discriminan",
+      "discriminación",
+      "me discriminan por mi edad",
+      "me pagan menos que a mis compañeros",
+      "brecha salarial",
+      "por ser mujer",
+      "por mi raza",
+      "discapacidad",
+      "racismo"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "trabajo-del-hogar",
+    "orden": 15,
+    "destacada": true,
+    "etiqueta": "Trabajo en una casa",
+    "titulo": "Trabajo del hogar: tus derechos",
+    "en_corto": "Limpiar, cocinar o cuidar en una casa es un trabajo con derechos: sueldo mínimo, gratificaciones, CTS, vacaciones y descanso.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Por jornada completa no pueden pagarte menos que el sueldo mínimo: S/ 1,230 desde octubre de 2026.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 6"
+          },
+          {
+            "id": "ds-015-2026-tr",
+            "articulo": "Art. 1"
+          }
+        ]
+      },
+      {
+        "texto": "Jornada máxima de 8 horas al día o 48 a la semana. Si debes quedarte a disposición, ese tiempo cuenta como trabajo extra.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 10"
+          }
+        ]
+      },
+      {
+        "texto": "Dos gratificaciones al año, cada una de una remuneración mensual, y CTS.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 9"
+          }
+        ]
+      },
+      {
+        "texto": "30 días de vacaciones por año y descanso el 30 de marzo, feriado del sector.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 11"
+          }
+        ]
+      },
+      {
+        "texto": "Deben darte boleta de pago.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 8"
+          }
+        ]
+      },
+      {
+        "texto": "La edad mínima es de 18 años.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 7"
+          }
+        ]
+      },
+      {
+        "texto": "Si no puedes conseguir pruebas por culpa del empleador, en el juicio se presume cierto lo que dices.",
+        "fuentes": [
+          {
+            "id": "ley-31047",
+            "articulo": "Art. 25"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Anota tus horarios y pagos",
+        "detalle": "Un cuaderno con fechas sirve. Guarda mensajes y yapeos."
+      },
+      {
+        "titulo": "Pide tu contrato y tu boleta",
+        "detalle": "Por mensaje, para que quede constancia."
+      },
+      {
+        "titulo": "Llama gratis al 0800-16872",
+        "detalle": "Te orientan sobre lo que te corresponde."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "El inspector entra a la casa solo con permiso o con orden de un juez. Si el empleador se niega, tu versión pesa más."
+      }
+    ],
+    "pruebas": [
+      "Mensajes con tu empleador",
+      "Yapeos o depósitos",
+      "Tu cuaderno de horarios",
+      "Nombres de vecinos o vigilantes que te vieron trabajar"
+    ],
+    "plazos": [
+      "prescripcion-beneficios",
+      "impugnar-despido"
+    ],
+    "canales": [
+      "consultas-laborales-0800",
+      "sunafil-denuncia-virtual",
+      "defensa-publica-alegra",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-31047",
+      "ds-015-2026-tr"
+    ],
+    "resoluciones": [],
+    "relacionadas": [
+      "sueldo-impago",
+      "horas-extras",
+      "despido"
+    ],
+    "temas": [
+      "trabajo-del-hogar"
+    ],
+    "regimenes": [
+      "hogar"
+    ],
+    "palabras_clave": [
+      "trabajadora del hogar",
+      "empleada del hogar",
+      "trabajo en una casa",
+      "nana",
+      "niñera",
+      "cuidadora",
+      "cama adentro",
+      "cama afuera",
+      "limpieza en casa"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "tercerizacion",
+    "orden": 16,
+    "destacada": false,
+    "etiqueta": "Trabajo por una service o contratista",
+    "titulo": "Service, tercerización y contratistas",
+    "en_corto": "La empresa donde realmente trabajas también puede responder por lo que te deben. Si solo le prestan personal, puedes ser su trabajador directo.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Tercerizar exige que la contratista tenga recursos propios, responda por el resultado y dirija a su gente. Nunca vale solo prestar personal.",
+        "fuentes": [
+          {
+            "id": "ley-29245",
+            "articulo": "Art. 2"
+          }
+        ]
+      },
+      {
+        "texto": "Si solo hubo préstamo de personal, tu relación es directa con la empresa principal.",
+        "fuentes": [
+          {
+            "id": "ley-29245",
+            "articulo": "Art. 5"
+          }
+        ]
+      },
+      {
+        "texto": "La empresa principal responde junto con la tercerizadora por tus derechos durante el desplazamiento y un año después.",
+        "fuentes": [
+          {
+            "id": "ley-29245",
+            "articulo": "Art. 9"
+          }
+        ]
+      },
+      {
+        "texto": "Una empresa de servicios temporales no puede cubrir de forma permanente la actividad principal de la empresa usuaria.",
+        "fuentes": [
+          {
+            "id": "ley-27626",
+            "articulo": "Art. 3"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Identifica a las dos empresas",
+        "detalle": "La que te paga y aquella donde trabajas. Busca el RUC de ambas."
+      },
+      {
+        "titulo": "Anota quién te da las órdenes",
+        "detalle": "Si te manda la empresa principal, es una señal importante."
+      },
+      {
+        "titulo": "Reclama a las dos por escrito",
+        "detalle": "Así ninguna podrá decir que no sabía."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL a ambas",
+        "detalle": "La inspección puede abarcar a todas las empresas involucradas."
+      }
+    ],
+    "pruebas": [
+      "Contrato con la service",
+      "Mensajes u órdenes de la empresa principal",
+      "Fotocheck o ingreso a sus locales",
+      "Boletas de pago"
+    ],
+    "plazos": [
+      "tercerizacion-responsabilidad",
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "sunat-consulta-ruc",
+      "consultas-laborales-0800",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-29245",
+      "ley-27626"
+    ],
+    "resoluciones": [
+      "rsp-020-2024",
+      "rsp-002-2025",
+      "cs-cas-1485-2021-lambayeque"
+    ],
+    "relacionadas": [
+      "sin-planilla",
+      "liquidacion",
+      "accidente-y-seguridad"
+    ],
+    "temas": [
+      "tercerizacion"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "service",
+      "trabajo en una service",
+      "tercerización",
+      "contratista",
+      "tercero",
+      "intermediación",
+      "empresa principal",
+      "me contrató otra empresa"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "practicantes",
+    "orden": 17,
+    "destacada": false,
+    "etiqueta": "Hago prácticas",
+    "titulo": "Prácticas y convenios de formación",
+    "en_corto": "Las prácticas tienen reglas propias: convenio firmado, horario limitado y una subvención. Si en realidad haces el trabajo de un empleado, puedes ser reconocido como trabajador.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "La subvención por jornada completa no puede ser menor al sueldo mínimo. Con menos horas, es proporcional.",
+        "fuentes": [
+          {
+            "id": "ley-28518",
+            "articulo": "Art. 45"
+          }
+        ]
+      },
+      {
+        "texto": "Horario máximo: 8 horas al día o 48 a la semana. En prácticas preprofesionales, 6 horas o 30 a la semana.",
+        "fuentes": [
+          {
+            "id": "ley-28518",
+            "articulo": "Art. 44"
+          }
+        ]
+      },
+      {
+        "texto": "Media subvención adicional por cada seis meses seguidos y 15 días de descanso pagado si pasas de 12 meses.",
+        "fuentes": [
+          {
+            "id": "ley-28518",
+            "articulo": "Art. 42"
+          }
+        ]
+      },
+      {
+        "texto": "Pasas a ser trabajador si no hay convenio firmado, si no te capacitan, si haces labores ajenas a tu carrera o si sigues después del vencimiento.",
+        "fuentes": [
+          {
+            "id": "ley-28518",
+            "articulo": "Art. 51"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Pide copia de tu convenio",
+        "detalle": "Revisa la fecha de fin, el horario y la subvención."
+      },
+      {
+        "titulo": "Compara el convenio con lo que haces",
+        "detalle": "Anota las tareas que no tienen que ver con tu carrera."
+      },
+      {
+        "titulo": "Habla también con tu centro de estudios",
+        "detalle": "Si es una práctica preprofesional, suele firmar el convenio."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "La inspección debe comprobar primero que tu práctica estaba desnaturalizada."
+      }
+    ],
+    "pruebas": [
+      "Convenio de prácticas",
+      "Mensajes con tareas y horarios",
+      "Pagos recibidos",
+      "Constancia de estudios"
+    ],
+    "plazos": [
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "consultas-laborales-0800",
+      "sunafil-denuncia-virtual",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ley-28518",
+      "ds-015-2026-tr"
+    ],
+    "resoluciones": [
+      "rsp-007-2024",
+      "rsp-021-2024"
+    ],
+    "relacionadas": [
+      "sin-planilla",
+      "horas-extras"
+    ],
+    "temas": [
+      "modalidades-formativas"
+    ],
+    "regimenes": [
+      "formativo"
+    ],
+    "palabras_clave": [
+      "practicante",
+      "prácticas",
+      "soy practicante y no me pagan",
+      "prácticas preprofesionales",
+      "subvención",
+      "pasante",
+      "convenio de prácticas"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "estado-cas",
+    "orden": 18,
+    "destacada": false,
+    "etiqueta": "Trabajo para el Estado",
+    "titulo": "CAS y trabajadores del Estado",
+    "en_corto": "Si tienes contrato CAS te corresponden vacaciones, gratificaciones, seguro y, desde marzo de 2026, CTS. SUNAFIL no es tu puerta: es SERVIR.",
+    "alerta": "Para apelar una decisión de tu entidad tienes 15 días hábiles. Para ir a juicio, confirma tu plazo con un abogado cuanto antes: el tuyo puede ser distinto al del sector privado.",
+    "derechos": [
+      {
+        "texto": "Jornada de hasta 8 horas al día o 48 a la semana, descanso semanal y sueldo no menor al mínimo.",
+        "fuentes": [
+          {
+            "id": "dleg-1057",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "30 días de vacaciones al año.",
+        "fuentes": [
+          {
+            "id": "dleg-1057",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "Gratificaciones de julio y diciembre, cada una de una remuneración mensual.",
+        "fuentes": [
+          {
+            "id": "dleg-1057",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "CTS de una remuneración por año de servicio, que se paga cuando termina el vínculo.",
+        "fuentes": [
+          {
+            "id": "dleg-1057",
+            "articulo": "Art. 6"
+          }
+        ]
+      },
+      {
+        "texto": "Si te despiden sin causa o no la prueban, el juez declara nulo el despido y ordena reponerte.",
+        "fuentes": [
+          {
+            "id": "dleg-1057",
+            "articulo": "Art. 10"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Anota la fecha en que te notificaron",
+        "detalle": "De ahí corre el plazo para apelar."
+      },
+      {
+        "titulo": "Pide por escrito a Recursos Humanos",
+        "detalle": "Las respuestas de una entidad pública deben quedar documentadas."
+      },
+      {
+        "titulo": "Consulta a SERVIR",
+        "detalle": "Llama al 0-800-10024, opción 1, temas laborales."
+      },
+      {
+        "titulo": "Apela ante el Tribunal del Servicio Civil",
+        "detalle": "Ve en casos de ingreso, ascenso, sanciones y término de la relación. Se presenta en tu propia entidad y es gratis."
+      },
+      {
+        "titulo": "Si pierdes o no aplica, ve al Poder Judicial",
+        "detalle": "Para eso conviene tener abogado."
+      }
+    ],
+    "pruebas": [
+      "Contrato CAS y adendas",
+      "Cartas y resoluciones con la fecha de notificación",
+      "Boletas de pago",
+      "Tus solicitudes con cargo"
+    ],
+    "plazos": [],
+    "canales": [
+      "servir-central-sector-publico",
+      "servir-tribunal-apelacion",
+      "servir-estado-sin-acoso",
+      "defensoria-del-pueblo-queja"
+    ],
+    "normas": [
+      "dleg-1057"
+    ],
+    "resoluciones": [
+      "tc-05057-2013-pa"
+    ],
+    "relacionadas": [
+      "acoso-sexual",
+      "contrato-temporal"
+    ],
+    "temas": [
+      "contratos-temporales",
+      "despido"
+    ],
+    "regimenes": [
+      "cas",
+      "publico"
+    ],
+    "palabras_clave": [
+      "CAS",
+      "trabajo para el Estado",
+      "sector público",
+      "municipalidad",
+      "servidor público",
+      "contrato administrativo de servicios",
+      "SERVIR",
+      "trabajo en un ministerio"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "sindicato",
+    "orden": 19,
+    "destacada": false,
+    "etiqueta": "Me persiguen por sindicalizarme",
+    "titulo": "Sindicatos, negociación y huelga",
+    "en_corto": "Puedes formar un sindicato o afiliarte sin pedir permiso. No pueden despedirte, trasladarte ni castigarte por eso.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Tienes derecho a sindicarte sin autorización previa. Afiliarte o no es decisión tuya.",
+        "fuentes": [
+          {
+            "id": "ds-010-2003-tr",
+            "articulo": "Arts. 2 y 3"
+          }
+        ]
+      },
+      {
+        "texto": "Despedirte por afiliarte o por ser representante es nulo: puedes pedir volver a tu puesto.",
+        "fuentes": [
+          {
+            "id": "ds-003-97-tr",
+            "articulo": "Arts. 29 y 34"
+          }
+        ]
+      },
+      {
+        "texto": "Hay protección especial para dirigentes y para quienes están formando un sindicato, hasta tres meses después del registro.",
+        "fuentes": [
+          {
+            "id": "ds-010-2003-tr",
+            "articulo": "Art. 31"
+          }
+        ]
+      },
+      {
+        "texto": "La empresa no puede trasladar a sindicalizados sin informar los motivos y probarlos.",
+        "fuentes": [
+          {
+            "id": "rsp-002-2024",
+            "articulo": "Fund. 6.36 a 6.41"
+          }
+        ]
+      },
+      {
+        "texto": "Sancionar o amenazar a quienes hacen huelga es una infracción.",
+        "fuentes": [
+          {
+            "id": "rsp-001-2025",
+            "articulo": "Fund. 6.15 a 6.17"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Reúnan el mínimo de afiliados",
+        "detalle": "20 para un sindicato de empresa y 50 para uno de gremio."
+      },
+      {
+        "titulo": "Hagan la asamblea y el registro",
+        "detalle": "El trámite es gratuito ante el Ministerio de Trabajo o el gobierno regional."
+      },
+      {
+        "titulo": "Dejen constancia de todo",
+        "detalle": "Comuniquen por escrito a la empresa y guarden el cargo."
+      },
+      {
+        "titulo": "Denuncien las represalias",
+        "detalle": "SUNAFIL recibe denuncias por actos antisindicales."
+      }
+    ],
+    "pruebas": [
+      "Acta de asamblea y lista de afiliados",
+      "Cartas a la empresa con cargo",
+      "Mensajes o cartas con amenazas",
+      "Cambios de puesto o sanciones posteriores"
+    ],
+    "plazos": [
+      "huelga-aviso",
+      "impugnar-despido"
+    ],
+    "canales": [
+      "registro-sindical",
+      "sunafil-denuncia-virtual",
+      "consultas-laborales-0800",
+      "pj-demanda-laboral"
+    ],
+    "normas": [
+      "ds-010-2003-tr",
+      "constitucion-1993-trabajo"
+    ],
+    "resoluciones": [
+      "rsp-002-2024",
+      "rsp-009-2022",
+      "rsp-004-2023",
+      "rsp-009-2024",
+      "rsp-026-2024",
+      "rsp-001-2025",
+      "rsp-022-2024"
+    ],
+    "relacionadas": [
+      "despido",
+      "discriminacion",
+      "hostilidad"
+    ],
+    "temas": [
+      "sindicatos-y-huelga"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "sindicato",
+      "me botaron por el sindicato",
+      "huelga",
+      "negociación colectiva",
+      "formar un sindicato",
+      "afiliarme",
+      "dirigente sindical"
+    ],
+    "verificado": "2026-12-21"
+  },
+  {
+    "id": "construccion-civil",
+    "orden": 20,
+    "destacada": false,
+    "etiqueta": "Trabajo en construcción civil",
+    "titulo": "Construcción civil: jornal y beneficios",
+    "en_corto": "En construcción civil te pagan por día según tu categoría, con montos que se actualizan cada año por convenio.",
+    "alerta": null,
+    "derechos": [
+      {
+        "texto": "Jornal básico diario hasta el 31 de diciembre de 2026: operario S/ 89.30, oficial S/ 69.75, peón S/ 62.80.",
+        "fuentes": [
+          {
+            "id": "rm-197-2025-tr",
+            "articulo": "Jornal básico 2026"
+          }
+        ]
+      },
+      {
+        "texto": "Desde el 1 de enero de 2027 el jornal diario sube S/ 4.00 para el operario, S/ 3.10 para el oficial y S/ 2.80 para el peón.",
+        "fuentes": [
+          {
+            "id": "rm-393-2026-tr",
+            "articulo": "Cláusula Primera"
+          }
+        ]
+      },
+      {
+        "texto": "En 2027 la bonificación por movilidad es de S/ 9.50 por cada día trabajado.",
+        "fuentes": [
+          {
+            "id": "rm-393-2026-tr",
+            "articulo": "Cláusula Segunda"
+          }
+        ]
+      },
+      {
+        "texto": "Te corresponden gratificaciones de julio y diciembre, 30 días de vacaciones por año con el mismo empleador y una CTS de 15% de tus jornales básicos, que ya incluye utilidades.",
+        "fuentes": [
+          {
+            "id": "rm-197-2025-tr",
+            "articulo": "Beneficios"
+          }
+        ]
+      },
+      {
+        "texto": "En actividades de riesgo, el empleador paga el seguro SCTR para todos, también para los eventuales.",
+        "fuentes": [
+          {
+            "id": "ds-003-98-sa",
+            "articulo": "Arts. 5 y 6"
+          }
+        ]
+      },
+      {
+        "texto": "Ante un peligro inminente puedes parar y salir del lugar.",
+        "fuentes": [
+          {
+            "id": "ley-29783",
+            "articulo": "Art. 63"
+          }
+        ]
+      }
+    ],
+    "pasos": [
+      {
+        "titulo": "Confirma tu categoría",
+        "detalle": "Operario, oficial o peón. De ella depende tu jornal."
+      },
+      {
+        "titulo": "Compara tu boleta con la tabla",
+        "detalle": "Anota los días trabajados y lo que te pagaron por cada uno."
+      },
+      {
+        "titulo": "Identifica a tu empleador",
+        "detalle": "Puede ser la contratista y no la dueña de la obra. Anota el nombre del cartel y busca su RUC."
+      },
+      {
+        "titulo": "Denuncia ante SUNAFIL",
+        "detalle": "Recibe también los casos de construcción civil. Da la dirección exacta de la obra."
+      }
+    ],
+    "pruebas": [
+      "Boletas o comprobantes de pago",
+      "Tu registro de días trabajados",
+      "Fotos de la obra y de su cartel",
+      "Fotocheck o constancia de ingreso a la obra"
+    ],
+    "plazos": [
+      "accidente-notificacion-24-horas",
+      "prescripcion-beneficios"
+    ],
+    "canales": [
+      "sunafil-denuncia-virtual",
+      "sunat-consulta-ruc",
+      "consultas-laborales-0800",
+      "mtpe-conciliacion"
+    ],
+    "normas": [
+      "rm-197-2025-tr",
+      "rm-393-2026-tr",
+      "ds-003-98-sa"
+    ],
+    "resoluciones": [],
+    "relacionadas": [
+      "accidente-y-seguridad",
+      "sin-planilla",
+      "tercerizacion"
+    ],
+    "temas": [
+      "remuneraciones",
+      "liquidacion-y-beneficios"
+    ],
+    "regimenes": [
+      "construccion-civil"
+    ],
+    "palabras_clave": [
+      "construcción civil",
+      "jornal",
+      "obrero",
+      "operario",
+      "oficial",
+      "peón",
+      "tabla salarial",
+      "trabajo en una obra",
+      "jornal de construcción"
+    ],
+    "verificado": "2026-12-21"
+  }
+]

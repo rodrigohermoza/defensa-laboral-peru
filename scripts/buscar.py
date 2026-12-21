@@ -2,7 +2,7 @@
 """Buscador en terminal (mismo orden que la web).
 
 Uso: python3 -I scripts/buscar.py "me despidieron embarazada" [--tema T] [--regimen R]
-     [--clase plazo|norma|resolucion|canal] [--json] [--limite N]
+     [--clase guia|plazo|canal|norma|resolucion] [--json] [--limite N]
 """
 import argparse
 import json
@@ -30,7 +30,7 @@ def main(argv=None):
     ap.add_argument("--clase")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--limite", type=int, default=10, help="0 = sin límite")
-    ap.add_argument("--datos", help="indice.json o carpeta con los 4 JSON (por defecto _site o data/manual)")
+    ap.add_argument("--datos", help="indice.json o carpeta con los JSON de fichas (por defecto _site o data/manual)")
     ap.add_argument("--config", help="carpeta con pesos.json, sinonimos.json y etiquetas.json")
     a = ap.parse_args(argv)
 
@@ -43,6 +43,7 @@ def main(argv=None):
             return 2
     registros = cargar(a.datos)
     docs = nucleo.preparar_docs(registros, cfg)
+    por_id = {r["id"]: r for r in registros}
     res = nucleo.buscar(docs, a.consulta, cfg, a.tema, a.regimen, a.clase)
     total = len(res)
     if a.limite > 0:
@@ -66,7 +67,7 @@ def main(argv=None):
         return 0
     print(f"{len(res)} de {total} resultado(s).\n")
     for _, r in res:
-        print(nucleo.ficha_md(r, et, 2))
+        print(nucleo.ficha_md(r, et, 2, por_id))
     return 0
 
 

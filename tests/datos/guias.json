@@ -1,0 +1,107 @@
+[
+ {
+  "id": "despido",
+  "orden": 1,
+  "destacada": true,
+  "etiqueta": "Me botaron del trabajo",
+  "titulo": "Despido de ejemplo",
+  "en_corto": "[EJEMPLO FICTICIO] Texto corto inventado para probar.",
+  "alerta": "Alerta de ejemplo con un plazo.",
+  "derechos": [
+   {
+    "texto": "Derecho inventado de ejemplo.",
+    "fuentes": [
+     {
+      "id": "ej-ley-despido",
+      "articulo": "1"
+     }
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "titulo": "Paso de ejemplo",
+    "detalle": "Detalle inventado."
+   }
+  ],
+  "pruebas": [
+   "Prueba de ejemplo"
+  ],
+  "plazos": [
+   "ej-plazo-despido"
+  ],
+  "canales": [
+   "ej-canal-denuncia"
+  ],
+  "normas": [
+   "ej-ley-despido"
+  ],
+  "resoluciones": [
+   "ej-res-a"
+  ],
+  "relacionadas": [
+   "sueldo-impago"
+  ],
+  "temas": [
+   "despido"
+  ],
+  "regimenes": [
+   "general"
+  ],
+  "palabras_clave": [
+   "me botaron",
+   "despido"
+  ],
+  "verificado": "2026-01-10"
+ },
+ {
+  "id": "sueldo-impago",
+  "orden": 2,
+  "destacada": false,
+  "etiqueta": "No me pagan mi sueldo",
+  "titulo": "Sueldo sin pagar de ejemplo",
+  "en_corto": "[EJEMPLO FICTICIO] Otro texto corto inventado.",
+  "alerta": null,
+  "derechos": [
+   {
+    "texto": "Derecho inventado de ejemplo.",
+    "fuentes": [
+     {
+      "id": "ej-ley-despido",
+      "articulo": "1"
+     }
+    ]
+   }
+  ],
+  "pasos": [
+   {
+    "titulo": "Paso de ejemplo",
+    "detalle": "Detalle inventado."
+   }
+  ],
+  "pruebas": [
+   "Prueba de ejemplo"
+  ],
+  "plazos": [],
+  "canales": [
+   "ej-canal-denuncia"
+  ],
+  "normas": [
+   "ej-ley-despido"
+  ],
+  "resoluciones": [
+   "ej-res-a"
+  ],
+  "relacionadas": [],
+  "temas": [
+   "remuneraciones"
+  ],
+  "regimenes": [
+   "general"
+  ],
+  "palabras_clave": [
+   "no me pagan sueldo"
+  ],
+  "verificado": "2026-01-10"
+ }
+]
