@@ -13,3 +13,4 @@
 | P-09 | "Quiero denunciar a mi jefe" mostraba accidentes; "afp no pagada" casi nada | Todas las palabras pesaban igual y no había guías | Las palabras raras pesan más, se tolera una letra mal escrita y hay consultas reales en las pruebas |
 | P-10 | Tras actualizar, el navegador mostraba el HTML nuevo con el estilo viejo | Copia guardada de `estilo.css` | `?v=` con la huella del contenido en CSS, JS y datos |
 | P-11 | `make enlaces` tardaba varios minutos y daba por caído un PDF lento del Congreso | Pausa de 2 s tras cada enlace y espera máxima de 15 s | Ritmo de 0,8 s por sitio, sitios en paralelo y espera de 30 s: unos 45 s |
+| P-12 | La publicación en GitHub falló en el último paso: "No artifacts named github-pages" | Fallo pasajero: el paquete se subió, pero el paso siguiente no lo encontró | `gh run rerun ID` con el mismo commit, sin cambiar nada |

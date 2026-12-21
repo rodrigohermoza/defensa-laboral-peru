@@ -18,3 +18,4 @@
 - Buscador más preciso, tolerante a errores de tipeo y con resultados cortos.
 - 46 pruebas pasan; 166 enlaces, ninguno caído. Probado en 360, 375 y 1280 px, claro y oscuro, con teclado y contraste AA (inicio, resultados, denunciar y una guía).
 - Tres agentes Sonnet: ver `docs/08-agentes.md`. Nada instalado.
+- Publicada con la aprobación del autor. El primer intento falló en GitHub y el segundo pasó (P-12). En línea responden las guías, la página de denuncias y las 143 fichas.
