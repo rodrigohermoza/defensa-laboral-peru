@@ -240,9 +240,9 @@
       "Tu reclamo por escrito y su cargo"
     ],
     "plazos": [
+      "prescripcion-beneficios",
       "hostilidad-emplazar-6-dias",
-      "boleta-de-pago",
-      "prescripcion-beneficios"
+      "boleta-de-pago"
     ],
     "canales": [
       "sunafil-denuncia-virtual",
@@ -1327,8 +1327,8 @@
       "Descripción de tus funciones"
     ],
     "plazos": [
-      "contratos-modalidad-5-anios",
       "impugnar-despido",
+      "contratos-modalidad-5-anios",
       "periodo-de-prueba",
       "agrario-readmision-temporada"
     ],
@@ -1953,8 +1953,8 @@
       "Nombres de vecinos o vigilantes que te vieron trabajar"
     ],
     "plazos": [
-      "prescripcion-beneficios",
-      "impugnar-despido"
+      "impugnar-despido",
+      "prescripcion-beneficios"
     ],
     "canales": [
       "consultas-laborales-0800",
@@ -2217,7 +2217,7 @@
     "etiqueta": "Trabajo para el Estado",
     "titulo": "CAS y trabajadores del Estado",
     "en_corto": "Si tienes contrato CAS te corresponden vacaciones, gratificaciones, seguro y, desde marzo de 2026, CTS. SUNAFIL no es tu puerta: es SERVIR.",
-    "alerta": "Para apelar una decisión de tu entidad tienes 15 días hábiles. Para ir a juicio, confirma tu plazo con un abogado cuanto antes: el tuyo puede ser distinto al del sector privado.",
+    "alerta": "Para apelar una decisión de tu entidad tienes 15 días hábiles. Para ir a juicio, la ley da en general 3 meses, pero tu caso puede ir por otra vía con otro plazo: confírmalo cuanto antes con un abogado.",
     "derechos": [
       {
         "texto": "Jornada de hasta 8 horas al día o 48 a la semana, descanso semanal y sueldo no menor al mínimo.",
@@ -2293,7 +2293,9 @@
       "Boletas de pago",
       "Tus solicitudes con cargo"
     ],
-    "plazos": [],
+    "plazos": [
+      "demandar-al-estado"
+    ],
     "canales": [
       "servir-central-sector-publico",
       "servir-tribunal-apelacion",
@@ -2301,7 +2303,8 @@
       "defensoria-del-pueblo-queja"
     ],
     "normas": [
-      "dleg-1057"
+      "dleg-1057",
+      "tuo-ley-27584"
     ],
     "resoluciones": [
       "tc-05057-2013-pa"
@@ -2326,9 +2329,10 @@
       "servidor público",
       "contrato administrativo de servicios",
       "SERVIR",
-      "trabajo en un ministerio"
+      "trabajo en un ministerio",
+      "demandar al Estado"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-22"
   },
   {
     "id": "sindicato",
@@ -2410,8 +2414,8 @@
       "Cambios de puesto o sanciones posteriores"
     ],
     "plazos": [
-      "huelga-aviso",
-      "impugnar-despido"
+      "impugnar-despido",
+      "huelga-aviso"
     ],
     "canales": [
       "registro-sindical",
@@ -2464,7 +2468,7 @@
     "alerta": null,
     "derechos": [
       {
-        "texto": "Jornal básico diario hasta el 31 de diciembre de 2026: operario S/ 89.30, oficial S/ 69.75, peón S/ 62.80.",
+        "texto": "Jornal básico diario del 1 de enero al 31 de diciembre de 2026: operario S/ 89.30, oficial S/ 69.75, peón S/ 62.80.",
         "fuentes": [
           {
             "id": "rm-197-2025-tr",
@@ -2473,7 +2477,7 @@
         ]
       },
       {
-        "texto": "Desde el 1 de enero de 2027 el jornal diario sube S/ 4.00 para el operario, S/ 3.10 para el oficial y S/ 2.80 para el peón.",
+        "texto": "Desde el 1 de enero de 2027 sube S/ 4.00 para el operario, S/ 3.10 para el oficial y S/ 2.80 para el peón. Sumado al de 2026 da S/ 93.30, S/ 72.85 y S/ 65.60 por día.",
         "fuentes": [
           {
             "id": "rm-393-2026-tr",
@@ -2581,6 +2585,6 @@
       "trabajo en una obra",
       "jornal de construcción"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-22"
   }
 ]

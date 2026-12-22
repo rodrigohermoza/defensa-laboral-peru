@@ -1,5 +1,111 @@
 [
   {
+    "id": "rsp-002-2021",
+    "numero": "Resolución de Sala Plena N.° 002-2021-SUNAFIL/TFL",
+    "fecha": "2021-11-18",
+    "organo": "tfl-sala-plena",
+    "asunto": "Diferencias de sueldo por antigüedad.",
+    "criterio": "Se pueden pagar sueldos distintos en una misma categoría por antigüedad u otros criterios objetivos, pero deben sustentarse con escalas o jerarquías remunerativas. La inspección puede revisar si la antigüedad genera discriminación indirecta, en especial contra las mujeres. (Fund. 13 a 15)",
+    "precedente": true,
+    "a_favor_de": "mixto",
+    "temas": [
+      "discriminacion-e-igualdad-salarial",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "igualdad salarial",
+      "antigüedad",
+      "escala salarial",
+      "diferencia de sueldo"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/2807523-002-2021-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/2899125/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20002-2021-SUNAFIL-TFL.pdf.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "La ficha de gob.pe muestra 18-08-2021, pero la publicación en El Peruano es del 18-11-2021. La RSP 008-2023 agregó criterios sobre otros puntos de esta resolución. Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden pagarle más a otro en mi puesto solo por tener más años?",
+    "respuesta": "Depende. Sí, por antigüedad u otro criterio objetivo, pero debe estar sustentado en escalas o jerarquías de sueldo.",
+    "te_sirve": "Pide que te muestren la escala salarial. Si la antigüedad perjudica sobre todo a mujeres con interrupciones por cuidado familiar, menciónalo al denunciar.",
+    "normas": [
+      "ley-30709",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "discriminacion",
+      "sueldo-impago"
+    ],
+    "frases": [
+      "mi compañero gana más haciendo lo mismo",
+      "no hay escala de sueldos",
+      "los antiguos ganan más",
+      "a las mujeres nos pagan menos"
+    ]
+  },
+  {
+    "id": "rsp-001-2022",
+    "numero": "Resolución de Sala Plena N.° 001-2022-SUNAFIL/TFL",
+    "fecha": "2022-02-04",
+    "organo": "tfl-sala-plena",
+    "asunto": "Negar o frenar el ingreso del inspector al centro de trabajo.",
+    "criterio": "Los inspectores pueden entrar a cualquier hora y sin aviso. Negar las facilidades de ingreso es obstrucción, y si el inspector se retira tras las objeciones del empleador, hay sanción cuando no existía un riesgo real y documentado que justificara impedirle entrar. (Fund. 6.13 a 6.16)",
+    "precedente": true,
+    "a_favor_de": "trabajador",
+    "temas": [
+      "inspeccion-y-denuncia",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "obstrucción a la inspección",
+      "no dejan entrar a SUNAFIL",
+      "visita inspectiva"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/2807544-001-2022-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/2899132/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20001-2022-SUNAFIL-TFL.pdf.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Puede la empresa no dejar entrar al inspector de SUNAFIL?",
+    "respuesta": "No. Negarle facilidades es obstrucción; solo se justifica con un riesgo real y documentado.",
+    "te_sirve": "Si no dejaron entrar al inspector o lo hicieron esperar con pretextos, cuéntalo y pide que conste. Anota la hora y quién lo impidió.",
+    "normas": [
+      "ley-28806",
+      "ds-019-2006-tr"
+    ],
+    "guias": [],
+    "frases": [
+      "no dejaron entrar a SUNAFIL",
+      "el vigilante no abrió la puerta al inspector",
+      "piden inducción para no dejar pasar al inspector",
+      "escondieron a los trabajadores cuando llegó la inspección"
+    ]
+  },
+  {
     "id": "rsp-004-2022",
     "numero": "Resolución de Sala Plena N.° 004-2022-SUNAFIL/TFL",
     "fecha": "2022-08-17",
@@ -36,7 +142,77 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden obligarme a quedarme a dormir en el trabajo?",
+    "respuesta": "No. Imponerlo sin consultar y castigar a quien no acepta es hostilidad; incluso por salud se debe respetar el límite de jornada.",
+    "te_sirve": "Te respalda si te retienen varios días sin consultarte. El caso fue en una mina durante la COVID-19, así que compara bien tu situación.",
+    "normas": [
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "hostilidad",
+      "horas-extras"
+    ],
+    "frases": [
+      "me obligan a quedarme a dormir en el campamento",
+      "no me dejan salir de la mina",
+      "turnos de muchos días seguidos",
+      "me castigan si no me quedo"
+    ]
+  },
+  {
+    "id": "rsp-005-2022",
+    "numero": "Resolución de Sala Plena N.° 005-2022-SUNAFIL/TFL",
+    "fecha": "2022-08-18",
+    "organo": "tfl-sala-plena",
+    "asunto": "Accidente de trabajo: cuándo se sanciona y qué se debe probar.",
+    "criterio": "Un accidente puede tener varias causas y cada incumplimiento que lo cause puede sancionarse por separado. Para la infracción muy grave se debe probar que el incumplimiento de seguridad ocasionó el accidente y el daño o la muerte. (Fund. 6.15 y 6.18 a 6.21)",
+    "precedente": true,
+    "a_favor_de": "mixto",
+    "temas": [
+      "accidente-de-trabajo",
+      "seguridad-y-salud",
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "accidente mortal",
+      "nexo causal",
+      "investigación de accidente"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/3369475-005-2022-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3535974/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20005-2022-SUNAFIL-TFL.pdf.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Si me accidento en el trabajo, ¿multan a la empresa automáticamente?",
+    "respuesta": "No. Hay que probar que un incumplimiento de seguridad causó el accidente; si fueron varios, cada uno puede sancionarse.",
+    "te_sirve": "Reúne informe médico, fotos, testigos y qué faltaba (equipo, capacitación, supervisión). En el caso se anuló la multa de supervisión y quedaron las demás.",
+    "normas": [
+      "ley-29783",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "me accidenté en la obra",
+      "mi familiar murió en el trabajo",
+      "no había equipo de protección",
+      "la empresa dice que fue mi culpa"
+    ]
   },
   {
     "id": "rsp-006-2022",
@@ -74,7 +250,24 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Vale lo que firmé si en la práctica trabajo de otra manera?",
+    "respuesta": "No. Si los hechos no coinciden con los papeles, se prefieren los hechos, aunque hayas aceptado el documento.",
+    "te_sirve": "Sirve para reclamar aunque firmaste otra cosa. Junta pruebas de lo que pasa de verdad: horarios, órdenes, chats y correos, porque el inspector debe sustentarlo.",
+    "normas": [
+      "constitucion-1993-trabajo",
+      "ley-28806"
+    ],
+    "guias": [
+      "sin-planilla",
+      "contrato-temporal"
+    ],
+    "frases": [
+      "firmé un contrato pero en la práctica es otra cosa",
+      "el papel dice algo distinto a lo que hago",
+      "me hicieron firmar y no era verdad",
+      "trabajo como empleado pero figuro distinto"
+    ]
   },
   {
     "id": "rsp-007-2022",
@@ -111,7 +304,20 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Trata de las reglas especiales de la pandemia; puede no aplicarse a casos actuales. Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Trata de las reglas especiales de la pandemia; puede no aplicarse a casos actuales. Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Podían dejar de pagarme con una suspensión perfecta aún sin aprobar?",
+    "respuesta": "Depende. Durante la COVID-19, mientras no se resolviera el pedido no se presumía ilegal; si luego se rechazaba, debían pagarte ese tiempo.",
+    "te_sirve": "Aquí el criterio favoreció sobre todo a la empresa. Si el pedido fue rechazado, úsalo para reclamar el sueldo de ese tiempo. Es una regla de la pandemia.",
+    "normas": [],
+    "guias": [
+      "sueldo-impago"
+    ],
+    "frases": [
+      "me suspendieron sin sueldo en la pandemia",
+      "suspensión perfecta de labores",
+      "no me pagaron mientras esperaban respuesta",
+      "rechazaron la suspensión y no me pagan"
+    ]
   },
   {
     "id": "rsp-008-2022",
@@ -148,7 +354,24 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden hacerme trabajar de lunes a domingo si me pagan más?",
+    "respuesta": "No. El descanso semanal de mínimo 24 horas seguidas debe darse; no se arregla pagando la sobretasa.",
+    "te_sirve": "Úsalo si no te dan día libre aunque te paguen extra. También recuerda el tope de 8 horas diarias o 48 semanales. Guarda horarios y marcaciones.",
+    "normas": [
+      "ds-007-2002-tr",
+      "dleg-713",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "horas-extras"
+    ],
+    "frases": [
+      "trabajo de lunes a domingo",
+      "no me dan día de descanso",
+      "me pagan el domingo pero no descanso",
+      "trabajo más de 48 horas a la semana"
+    ]
   },
   {
     "id": "rsp-009-2022",
@@ -184,7 +407,75 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Puede la empresa dar el convenio del sindicato a los no afiliados?",
+    "respuesta": "Depende. Si el sindicato es minoritario, el convenio se aplica en principio solo a sus afiliados; extenderlo puede afectar la libertad sindical.",
+    "te_sirve": "Si eres del sindicato y la empresa iguala beneficios a los demás, puede ser motivo de denuncia. Ten a la mano el convenio y la prueba de a quién se pagó.",
+    "normas": [
+      "ds-010-2003-tr"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "dan los beneficios del sindicato a todos",
+      "los no afiliados cobran igual que nosotros",
+      "para qué afiliarse si todos reciben",
+      "extendieron el convenio"
+    ]
+  },
+  {
+    "id": "rsp-011-2022",
+    "numero": "Resolución de Sala Plena N.° 011-2022-SUNAFIL/TFL",
+    "fecha": "2022-11-19",
+    "organo": "tfl-sala-plena",
+    "asunto": "Qué es la supervisión en seguridad y salud en el trabajo.",
+    "criterio": "Supervisar no es solo tener un supervisor: el empleador debe tener procedimientos comprobables para medir y prevenir riesgos. Se sanciona la falta de ese sistema, que es distinta de la falta de capacitación o información al trabajador. (Fund. 6.5.14 a 6.5.16)",
+    "precedente": true,
+    "a_favor_de": "mixto",
+    "temas": [
+      "seguridad-y-salud",
+      "accidente-de-trabajo"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "supervisión",
+      "supervisor de seguridad",
+      "accidente sin supervisión"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/3691159-011-2022-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3885334/Resoluci%C3%B3n%20de%20Sala%20Plena%20N%C2%B0%20011-2022-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29%20%281%29.pdf.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Basta que haya un supervisor para cumplir con la seguridad?",
+    "respuesta": "No. La empresa debe tener un sistema de supervisión con procedimientos que se puedan comprobar.",
+    "te_sirve": "Si hubo un accidente, separa dos cosas: si te capacitaron y si alguien controlaba el riesgo. En este caso la empresa logró anular la multa por el accidente mortal.",
+    "normas": [
+      "ley-29783",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "nadie supervisa los trabajos de altura",
+      "el supervisor nunca está",
+      "trabajamos solos sin control",
+      "accidente sin que nadie vigile"
+    ]
   },
   {
     "id": "rsp-012-2022",
@@ -223,7 +514,26 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Ojo: para pedir en juicio la nulidad del despido, el art. 29 e) del D.S. 003-97-TR pide haber avisado antes del embarazo al empleador por documento. Avisa por escrito y guarda el cargo. Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Ojo: para pedir en juicio la nulidad del despido, el art. 29 e) del D.S. 003-97-TR pide haber avisado antes del embarazo al empleador por documento. Avisa por escrito y guarda el cargo. Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Me pueden despedir o no renovar si estoy embarazada y no avisé?",
+    "respuesta": "No. La protección vale en cualquier régimen aunque no hayas avisado; si la empresa no prueba otra causa, se considera injustificado.",
+    "te_sirve": "Úsalo ante SUNAFIL si te sacan estando gestante. Para pedir la nulidad en juicio la ley pide haber avisado por documento: avisa por escrito y guarda el cargo.",
+    "normas": [
+      "ds-003-97-tr",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "despido",
+      "embarazo-y-licencias",
+      "discriminacion",
+      "contrato-temporal"
+    ],
+    "frases": [
+      "me botaron embarazada",
+      "no me renovaron por estar gestando",
+      "me presionan para renunciar por mi embarazo",
+      "no avisé que estaba embarazada"
+    ]
   },
   {
     "id": "rsp-002-2023",
@@ -261,7 +571,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden sancionarme sin dejar que me defienda?",
+    "respuesta": "Depende. Sancionar sin un procedimiento que respete tu defensa y tus pruebas puede ser hostilidad.",
+    "te_sirve": "Pide por escrito los cargos y presenta descargos con pruebas. Los informes de la propia empresa no bastan solos, y la inspección debe valorar tus pruebas.",
+    "normas": [
+      "ds-003-97-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "me suspendieron sin escucharme",
+      "me sancionaron sin pruebas",
+      "no me dejaron hacer mis descargos",
+      "me amonestaron injustamente"
+    ]
   },
   {
     "id": "rsp-003-2023",
@@ -298,7 +624,26 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Trabajo medio tiempo y siempre hago horas extras, ¿es legal?",
+    "respuesta": "Depende. Las horas extras son posibles, pero si son habituales se presume fraude y te corresponden los beneficios de tiempo completo.",
+    "te_sirve": "Si tu contrato es de menos de 4 horas diarias y sueles quedarte más, guarda marcaciones y horarios para pedir los beneficios completos.",
+    "normas": [
+      "ds-007-2002-tr",
+      "ds-001-96-tr",
+      "ds-003-97-tr"
+    ],
+    "guias": [
+      "horas-extras",
+      "contrato-temporal",
+      "gratificaciones-y-cts"
+    ],
+    "frases": [
+      "soy part time pero trabajo todo el día",
+      "me contrataron por 4 horas y hago más",
+      "medio tiempo sin beneficios",
+      "siempre me quedo más de mi horario"
+    ]
   },
   {
     "id": "rsp-004-2023",
@@ -334,7 +679,131 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Puede la empresa igualar beneficios si hay otro sindicato minoritario?",
+    "respuesta": "Depende. Un pacto que le permite igualarlos puede tener efecto antisindical si existe otro sindicato minoritario.",
+    "te_sirve": "Sirve si tu sindicato ve que su convenio pierde valor porque la empresa reparte lo mismo a otros. Reúne el acuerdo y las pruebas de a quién se aplicó.",
+    "normas": [
+      "ds-010-2003-tr",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "igualan beneficios a los demás",
+      "hay dos sindicatos en mi empresa",
+      "debilitan a nuestro sindicato",
+      "el acuerdo permite dar lo mismo a otros"
+    ]
+  },
+  {
+    "id": "rsp-005-2023",
+    "numero": "Resolución de Sala Plena N.° 005-2023-SUNAFIL/TFL",
+    "fecha": "2023-02-17",
+    "organo": "tfl-sala-plena",
+    "asunto": "Medidas preventivas de seguridad que alcanzan a la empresa principal.",
+    "criterio": "El deber de prevenir no es solo de tu empleador directo: también alcanza a la empresa que te recibe en sus instalaciones, con personal propio o de terceros. Las medidas deben ajustarse a las labores y riesgos del puesto, aunque sean especiales o más peligrosos. (Fund. 6.37 a 6.40)",
+    "precedente": true,
+    "a_favor_de": "trabajador",
+    "temas": [
+      "seguridad-y-salud",
+      "accidente-de-trabajo",
+      "tercerizacion"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "contratista",
+      "empresa principal",
+      "medidas preventivas",
+      "IPER"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/3914799-005-2023-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4154511/RSP%20N%C2%BA%20005-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29.pdf.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Trabajo en local ajeno, ¿esa empresa también debe cuidar mi seguridad?",
+    "respuesta": "Sí. La prevención alcanza a la empresa que te acoge en sus instalaciones, no solo a tu empleador directo.",
+    "te_sirve": "Al denunciar un riesgo o accidente, nombra a ambas empresas y describe tu labor real y sus peligros.",
+    "normas": [
+      "ley-29783"
+    ],
+    "guias": [
+      "accidente-y-seguridad",
+      "tercerizacion"
+    ],
+    "frases": [
+      "soy contratista en la mina",
+      "me accidenté en la empresa cliente",
+      "quién debe darme seguridad si soy de service",
+      "mi puesto es peligroso y no hay medidas"
+    ]
+  },
+  {
+    "id": "rsp-007-2023",
+    "numero": "Resolución de Sala Plena N.° 007-2023-SUNAFIL/TFL",
+    "fecha": "2023-04-26",
+    "organo": "tfl-sala-plena",
+    "asunto": "Registro de control de asistencia: faltas de marcación.",
+    "criterio": "El empleador debe implementar el registro de asistencia, cuidar que no se altere y asegurar que su personal marque. Pero si prueba que reaccionó de inmediato ante una omisión que duró poco, puede no haber sanción. (Fund. 6.10 a 6.12 y 6.15 a 6.18)",
+    "precedente": true,
+    "a_favor_de": "empleador",
+    "temas": [
+      "horas-extras-y-jornada",
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "control de asistencia",
+      "marcación",
+      "cuaderno de asistencia"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/4205244-007-2023-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4531574/RSP%20N%C2%BA%20007-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29%20%281%29.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Mi empresa está obligada a llevar un control de asistencia?",
+    "respuesta": "Sí. Debe tener el registro, cuidarlo y asegurar que marques; una omisión breve corregida de inmediato puede no multarse.",
+    "te_sirve": "Si no hay registro o lo alteran, dilo al denunciar horas extras. Lleva tu propio apunte de entradas y salidas. En el caso ganó la empresa porque corrigió rápido.",
+    "normas": [
+      "ds-007-2002-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "horas-extras"
+    ],
+    "frases": [
+      "no hay marcador en mi trabajo",
+      "me hacen marcar salida y sigo trabajando",
+      "alteran el registro de asistencia",
+      "no nos dejan marcar"
+    ]
   },
   {
     "id": "rsp-002-2024",
@@ -371,7 +840,77 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden mandarme a otra sede por estar en el sindicato?",
+    "respuesta": "No. Trasladar sindicalizados sin informar los motivos al sindicato lesiona la libertad sindical; la empresa debe probar la necesidad.",
+    "te_sirve": "Úsalo si mueven a afiliados alegando \"necesidades operativas\" sin demostrarlas. Guarda la carta de traslado y la prueba de tu afiliación.",
+    "normas": [
+      "ds-010-2003-tr",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "sindicato",
+      "hostilidad"
+    ],
+    "frases": [
+      "me mandaron a otra sede por ser del sindicato",
+      "trasladan a los sindicalizados",
+      "dicen que es por necesidad operativa",
+      "cambiaron de local a los afiliados"
+    ]
+  },
+  {
+    "id": "rsp-003-2024",
+    "numero": "Resolución de Sala Plena N.° 003-2024-SUNAFIL/TFL",
+    "fecha": "2024-04-23",
+    "organo": "tfl-sala-plena",
+    "asunto": "Cuándo una falta laboral se puede corregir (subsanar).",
+    "criterio": "Una infracción es subsanable si sus efectos se pueden reparar por completo. Es insubsanable cuando causó un daño real que no se puede revertir, y el inspector debe explicar por qué. (Fund. 6.18 y 6.26 a 6.31)",
+    "precedente": true,
+    "a_favor_de": "empleador",
+    "temas": [
+      "inspeccion-y-denuncia",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "subsanación",
+      "infracción insubsanable",
+      "multa anulada"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/5489738-003-2024-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6235492/5489738-ju20240423.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Si la empresa corrige su falta, ¿se libra de la multa?",
+    "respuesta": "Depende. Las faltas cuyos efectos se pueden reparar son subsanables; las que causaron un daño irreversible no.",
+    "te_sirve": "Si el daño que sufriste no se puede revertir, explícalo y pruébalo. Aquí la empleadora logró anular una multa porque no se motivó el daño irreversible.",
+    "normas": [
+      "ds-019-2006-tr",
+      "ley-28806"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "la empresa arregló todo cuando llegó SUNAFIL",
+      "regularizaron después de la denuncia",
+      "por qué no multaron a mi empresa",
+      "el daño ya está hecho"
+    ]
   },
   {
     "id": "rsp-004-2024",
@@ -409,7 +948,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden dejarme sin tareas para que renuncie?",
+    "respuesta": "No. Dejarte sin tareas sin motivo es un acto de hostilidad; la empresa debe probar una razón objetiva.",
+    "te_sirve": "Anota los días sin labores, guarda correos pidiendo trabajo y retiro de accesos. Eso ayuda a mostrar la hostilidad antes de decidir renunciar.",
+    "normas": [
+      "ds-003-97-tr"
+    ],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "me tienen sin hacer nada",
+      "me quitaron mis funciones",
+      "me aíslan para que renuncie",
+      "ya no me asignan trabajo",
+      "me sacaron los accesos"
+    ]
   },
   {
     "id": "rsp-005-2024",
@@ -446,7 +1001,22 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden cambiarme de ciudad o de sede para perjudicarme?",
+    "respuesta": "No. Es hostilidad; el traslado solo vale con una razón objetiva y razonable.",
+    "te_sirve": "Guarda la carta de traslado y lo que te cuesta: pasajes, viáticos, bonos perdidos. En este caso eso acreditó el perjuicio.",
+    "normas": [
+      "ds-003-97-tr"
+    ],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "me mandaron a otra sede",
+      "me trasladaron a otra ciudad sin razón",
+      "no me pagan pasajes ni viáticos",
+      "me cambiaron de local para que renuncie"
+    ]
   },
   {
     "id": "rsp-006-2024",
@@ -482,7 +1052,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Basta con contar el maltrato para que multen a la empresa?",
+    "respuesta": "No. La inspección debe probar el daño o la conducta dirigida a causarlo y su relación con el empleador; sin pruebas, la multa cae.",
+    "te_sirve": "Te avisa qué preparar: mensajes, correos, testigos, certificados médicos y fechas. Entrega todo al denunciar; sin evidencia la sanción no se sostiene.",
+    "normas": [
+      "ds-019-2006-tr",
+      "ds-003-97-tr"
+    ],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "qué pruebas necesito para denunciar hostigamiento laboral",
+      "mi jefe me maltrata y no tengo pruebas",
+      "archivaron mi denuncia",
+      "cómo demuestro que me hostigan"
+    ]
   },
   {
     "id": "rsp-007-2024",
@@ -520,7 +1106,76 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Soy practicante, ¿me corresponde que me inscriban como trabajador?",
+    "respuesta": "Depende. Solo si la inspección prueba primero que tu convenio estaba desnaturalizado y en realidad eras trabajador.",
+    "te_sirve": "Aquí ganó la empresa porque no se hizo ese análisis. Por eso guarda pruebas de que no te capacitaban y trabajabas como uno más.",
+    "normas": [
+      "ley-28518",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "practicantes"
+    ],
+    "frases": [
+      "soy practicante y hago trabajo normal",
+      "mis prácticas no me enseñan nada",
+      "practicante sin seguro",
+      "me usan como trabajador en mis prácticas"
+    ]
+  },
+  {
+    "id": "rsp-008-2024",
+    "numero": "Resolución de Sala Plena N.° 008-2024-SUNAFIL/TFL",
+    "fecha": "2024-06-02",
+    "organo": "tfl-sala-plena",
+    "asunto": "Qué se debe probar para sancionar por riesgo grave e inminente.",
+    "criterio": "Para la multa del numeral 28.7 no basta probar que la falta de seguridad es grave: la inspección debe sustentar también por qué el riesgo es inminente, y probarlo con suficiencia. (Fund. 6.5, 6.6, 6.13 y 6.14)",
+    "precedente": true,
+    "a_favor_de": "empleador",
+    "temas": [
+      "seguridad-y-salud",
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "riesgo grave e inminente",
+      "condiciones peligrosas",
+      "peligro en el trabajo"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/5630216-008-2024-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6434563/5630216-resolucion-de-sala-plena-n-008-2024-sunafil_tfl.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Basta que mi trabajo sea peligroso para la multa más fuerte?",
+    "respuesta": "Depende. La inspección debe sustentar que el riesgo es grave y además inminente.",
+    "te_sirve": "Aquí se anuló la decisión por falta de ese sustento. Por eso al denunciar explica qué puede pasar pronto y por qué, con fotos, fechas e incidentes previos.",
+    "normas": [
+      "ley-29783",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "trabajo en condiciones peligrosas",
+      "se puede caer en cualquier momento",
+      "no hay arnés en la obra",
+      "cables pelados en mi área"
+    ]
   },
   {
     "id": "rsp-009-2024",
@@ -556,7 +1211,25 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden subir el sueldo solo a los de un sindicato?",
+    "respuesta": "Depende. Debe haber una razón objetiva que la empresa pruebe; si no, es discriminación sindical y debe pagar la diferencia.",
+    "te_sirve": "Si tu sindicato quedó fuera del aumento, junta boletas y comunicados que muestren quién lo recibió y pide que la empresa explique por qué.",
+    "normas": [
+      "constitucion-1993-trabajo",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "sindicato",
+      "discriminacion",
+      "sueldo-impago"
+    ],
+    "frases": [
+      "le subieron el sueldo al otro sindicato y a nosotros no",
+      "no me dieron aumento por mi afiliación",
+      "ganan más los del otro gremio",
+      "aumento solo para algunos"
+    ]
   },
   {
     "id": "rsp-010-2024",
@@ -592,7 +1265,22 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Vale acordar vacaciones adelantadas o por partes en una app?",
+    "respuesta": "Depende. Puede valer si registra la voluntad de ambos, fechas y periodo, es accesible y tuviste tiempo razonable y opción de asesorarte.",
+    "te_sirve": "Revisa qué aceptaste en la plataforma. Si te apuraron o no quedaron claras las fechas, guarda capturas para que la inspección lo revise.",
+    "normas": [
+      "dleg-713"
+    ],
+    "guias": [
+      "vacaciones"
+    ],
+    "frases": [
+      "me hicieron aceptar vacaciones por el sistema",
+      "vacaciones adelantadas en la app",
+      "acepté sin leer en el portal",
+      "me partieron las vacaciones"
+    ]
   },
   {
     "id": "rsp-014-2024",
@@ -631,7 +1319,131 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Doy recibos pero hago trabajo permanente, ¿soy trabajador?",
+    "respuesta": "Depende. Hacer servicios permanentes de la actividad principal es indicio de relación laboral, y un pacto de exclusividad lo refuerza.",
+    "te_sirve": "Junta tu contrato, recibos seguidos, órdenes y horarios. Si te exigen exclusividad, resáltalo: ayuda a mostrar que hay subordinación.",
+    "normas": [
+      "constitucion-1993-trabajo",
+      "ley-28806"
+    ],
+    "guias": [
+      "sin-planilla"
+    ],
+    "frases": [
+      "trabajo con recibos por honorarios hace años",
+      "locación de servicios pero cumplo horario",
+      "no me dejan trabajar para otros",
+      "hago lo mismo que los de planilla"
+    ]
+  },
+  {
+    "id": "rsp-016-2024",
+    "numero": "Resolución de Sala Plena N.° 016-2024-SUNAFIL/TFL",
+    "fecha": "2024-08-03",
+    "organo": "tfl-sala-plena",
+    "asunto": "Licencia por maternidad y permiso de lactancia no se canjean.",
+    "criterio": "La lactancia no se puede compensar ni cambiar por otro beneficio, y tampoco vale un acuerdo para compensar con dinero (como horas extras) los días de descanso por maternidad trabajados. Presentar pruebas que no sirven solo para dilatar se considera mala fe. (Fund. 6.20 a 6.26)",
+    "precedente": true,
+    "a_favor_de": "trabajador",
+    "temas": [
+      "maternidad-y-licencias",
+      "remuneraciones"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "lactancia",
+      "prenatal",
+      "postnatal",
+      "descanso por maternidad"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/6102185-016-2024-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7098899/6102185-rsp-n-016-2024-sunafil_tfl-diario-el-peruano.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden pagarme por no tomar mi lactancia o mi descanso por maternidad?",
+    "respuesta": "No. Ni la hora de lactancia ni el descanso por maternidad se canjean por dinero, aunque lo hayas acordado.",
+    "te_sirve": "Úsalo si trabajaste en tu descanso o sin hora de lactancia a cambio de un pago. Guarda horarios, boletas y mensajes sobre el acuerdo.",
+    "normas": [
+      "ley-27240",
+      "ley-26644"
+    ],
+    "guias": [
+      "embarazo-y-licencias"
+    ],
+    "frases": [
+      "me pagan la hora de lactancia en vez de dármela",
+      "me hicieron trabajar en mi postnatal",
+      "no me dan lactancia",
+      "acordamos pagarme el descanso como horas extras"
+    ]
+  },
+  {
+    "id": "rsp-017-2024",
+    "numero": "Resolución de Sala Plena N.° 017-2024-SUNAFIL/TFL",
+    "fecha": "2024-08-03",
+    "organo": "tfl-sala-plena",
+    "asunto": "Traslado con compensaciones: la inspección debe probar que es hostil.",
+    "criterio": "No todo cambio de condiciones de trabajo es hostilidad. Para sancionarlo, la inspección debe investigar, valorar las pruebas (incluidas las compensaciones que dio la empresa) y motivar por qué el cambio no es un uso legítimo del poder de dirección. (Fund. 6.28 a 6.30 y 6.39)",
+    "precedente": true,
+    "a_favor_de": "empleador",
+    "temas": [
+      "hostilidad-laboral",
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "traslado",
+      "cambio de condiciones",
+      "ius variandi",
+      "bono de traslado"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Ficha en gob.pe (SUNAFIL)",
+        "url": "https://www.gob.pe/institucion/sunafil/normas-legales/6102192-017-2024-sunafil-tfl",
+        "oficial": true
+      },
+      {
+        "titulo": "PDF de la resolución (gob.pe)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7098909/6102192-rsp-n-017-2024-sunafil_tfl-diario-el-peruano.pdf",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Todo cambio de sede o de funciones es hostilidad?",
+    "respuesta": "No. La inspección debe probar y explicar por qué el cambio no es un uso legítimo del poder de dirección.",
+    "te_sirve": "Aquí se anuló la decisión porque no se evaluó la compensación que ofreció la empresa. Si te trasladan, documenta el perjuicio y por qué el pago ofrecido no lo cubre.",
+    "normas": [
+      "ds-003-97-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "me cambiaron de sede pero me ofrecen un bono",
+      "traslado que afecta a mi familia",
+      "cambio de funciones",
+      "es legal que me muevan"
+    ]
   },
   {
     "id": "rsp-020-2024",
@@ -669,7 +1481,24 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Soy de una service y me hostiga la empresa principal, ¿puedo denunciar?",
+    "respuesta": "Sí. La inspección debe revisar si la subcontratación es válida y ordenar inspecciones que alcancen a todas las empresas involucradas.",
+    "te_sirve": "Al denunciar, nombra a tu contratista y a la empresa donde trabajas, y cuenta quién te da las órdenes. Así se puede investigar a ambas.",
+    "normas": [
+      "ley-29245",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "tercerizacion",
+      "hostilidad"
+    ],
+    "frases": [
+      "me maltratan en la empresa donde me destacan",
+      "soy de service y el jefe de la principal me hostiga",
+      "la contratista no hace nada",
+      "a quién denuncio si soy tercerizado"
+    ]
   },
   {
     "id": "rsp-021-2024",
@@ -708,7 +1537,25 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Mi empresa no muestra mi contrato, ¿SUNAFIL puede seguir revisando?",
+    "respuesta": "Sí. Si faltan los documentos, el inspector debe ampliar la inspección y ver cómo trabajas en la realidad, no solo repetir pedidos.",
+    "te_sirve": "Si no te dieron contrato o convenio, dilo al denunciar y aporta pruebas de cómo trabajas de verdad. La falta de papeles no debe frenar la revisión.",
+    "normas": [
+      "ds-019-2006-tr",
+      "ley-28806"
+    ],
+    "guias": [
+      "contrato-temporal",
+      "practicantes",
+      "sin-planilla"
+    ],
+    "frases": [
+      "no tengo copia de mi contrato",
+      "contrato a plazo fijo sin motivo",
+      "nunca me dieron mi convenio de prácticas",
+      "la empresa no muestra los contratos"
+    ]
   },
   {
     "id": "rsp-022-2024",
@@ -744,7 +1591,22 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden multar a la empresa si no da facilidades al sindicato?",
+    "respuesta": "Sí. No dar facilidades a los dirigentes sindicales es una infracción con su propio numeral, el 24.11.",
+    "te_sirve": "Es un punto técnico: te sirve para denunciar pidiendo la infracción correcta. Guarda los pedidos de licencia o facilidades y las respuestas.",
+    "normas": [
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "no dan licencia sindical",
+      "no dejan al dirigente hacer su labor",
+      "niegan permisos al sindicato",
+      "no hay facilidades para la directiva"
+    ]
   },
   {
     "id": "rsp-024-2024",
@@ -781,7 +1643,22 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden quitarme el refrigerio para que salga más temprano?",
+    "respuesta": "No. Con jornada corrida son mínimo 45 minutos dentro del horario; no se elimina por acuerdo ni se usa para salir antes.",
+    "te_sirve": "Úsalo aunque hayas firmado renunciar al refrigerio. Guarda marcaciones y horarios que muestren que no lo tomas.",
+    "normas": [
+      "ds-007-2002-tr"
+    ],
+    "guias": [
+      "horas-extras"
+    ],
+    "frases": [
+      "no me dan hora de almuerzo",
+      "almuerzo trabajando",
+      "firmé para no tener refrigerio y salir antes",
+      "me dan solo 20 minutos para comer"
+    ]
   },
   {
     "id": "rsp-025-2024",
@@ -818,7 +1695,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Mi empleador debe inscribirme en AFP u ONP desde que entro?",
+    "respuesta": "Sí. Desde que ingresas, al sistema que elijas; la obligación alcanza a todos los empleadores, incluidas las microempresas.",
+    "te_sirve": "Si no te inscribieron o no aportan, úsalo al denunciar. Guarda boletas y revisa tu estado de cuenta de AFP u ONP.",
+    "normas": [
+      "dl-19990"
+    ],
+    "guias": [
+      "afp-y-essalud",
+      "sin-planilla"
+    ],
+    "frases": [
+      "no me inscribieron en la AFP",
+      "mi empresa no aporta a la ONP",
+      "es microempresa y dicen que no toca pensión",
+      "no aparecen mis aportes"
+    ]
   },
   {
     "id": "rsp-026-2024",
@@ -853,7 +1746,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden regalar los beneficios del convenio a quienes no están afiliados?",
+    "respuesta": "Depende. Si va contra el convenio o la ley no cubre esa extensión, afecta la libertad sindical y es infracción muy grave.",
+    "te_sirve": "Lee la cláusula del convenio sobre a quién alcanza y averigua cuán representativo es tu sindicato: de eso depende. Luego reúne boletas de los beneficiados.",
+    "normas": [
+      "ds-010-2003-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "pagan el bono del convenio a todos",
+      "la empresa extiende el convenio a no sindicalizados",
+      "el convenio dice solo afiliados",
+      "desaniman la afiliación"
+    ]
   },
   {
     "id": "rsp-001-2025",
@@ -889,7 +1798,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Pueden sancionarme o amenazarme por hacer huelga?",
+    "respuesta": "No. Sancionar huelguistas o poner avisos amenazándolos afecta el derecho de huelga y se multa como infracción específica.",
+    "te_sirve": "Guarda memorandos, sanciones, fotos de avisos y la prueba de que la huelga se realizó. Sirve para denunciar el ataque a la huelga.",
+    "normas": [
+      "ds-010-2003-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "me sancionaron por ir a la huelga",
+      "pusieron carteles amenazando",
+      "amenazan con botar a los huelguistas",
+      "descuentos como castigo por la huelga"
+    ]
   },
   {
     "id": "rsp-002-2025",
@@ -927,7 +1852,173 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie."
+    "notas": "Precedente leído en el PDF oficial. Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Si hubo un accidente mortal en una contrata, ¿responde la principal?",
+    "respuesta": "Depende. La multa agravada sobre toda su planilla no corresponde si la principal solo falló en coordinar la prevención.",
+    "te_sirve": "Aquí se favoreció a la empresa principal en el monto de la multa. No trata de tu indemnización. Documenta qué empresa daba órdenes y medidas de seguridad.",
+    "normas": [
+      "ley-29783",
+      "ley-29245",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad",
+      "tercerizacion"
+    ],
+    "frases": [
+      "murió un compañero de la contratista",
+      "accidente en una subcontrata",
+      "la empresa principal dice que no es su trabajador",
+      "quién responde por el accidente"
+    ]
+  },
+  {
+    "id": "rsp-004-2025",
+    "numero": "Resolución de Sala Plena N.° 004-2025-SUNAFIL/TFL",
+    "fecha": "2025-07-16",
+    "organo": "tfl-sala-plena",
+    "asunto": "Cómo determina la inspección una relación laboral por primacía de la realidad.",
+    "criterio": "Si la inspección halla una relación laboral bajo un contrato civil (locación, comisión mercantil), debe reunir información para determinar su verdadera naturaleza y justificar la subordinación, en el requerimiento o en un documento previo al que remita, antes de exigir el pago de beneficios sociales. (Fund. 6.32 y 6.33)",
+    "precedente": true,
+    "a_favor_de": "mixto",
+    "temas": [
+      "sin-contrato-o-planilla",
+      "recibos-por-honorarios"
+    ],
+    "regimenes": [
+      "todos"
+    ],
+    "palabras_clave": [
+      "primacía de la realidad",
+      "locación de servicios",
+      "beneficios sociales"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "El Peruano, Precedentes Vinculantes, edición del 16/07/2025 (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg==",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-21",
+    "notas": "Publicada en El Peruano el 16-07-2025; emitida el 4-06-2025. Obliga a la inspección, no a los jueces.",
+    "pregunta": "Trabajo con recibos, ¿puede SUNAFIL ordenar que me paguen beneficios?",
+    "respuesta": "Depende. Antes debe reunir información y justificar que hay subordinación, en el requerimiento o en un documento previo.",
+    "te_sirve": "Entrega desde el inicio pruebas de subordinación: horarios, órdenes, correos, fotocheck. Sin ese sustento la orden de pago puede caerse.",
+    "normas": [
+      "ds-019-2006-tr",
+      "ley-28806"
+    ],
+    "guias": [
+      "sin-planilla",
+      "gratificaciones-y-cts",
+      "liquidacion"
+    ],
+    "frases": [
+      "emito recibos y quiero mis beneficios",
+      "comisión mercantil pero tengo jefe",
+      "SUNAFIL puede obligar a pagar si no estoy en planilla",
+      "cómo pruebo subordinación"
+    ]
+  },
+  {
+    "id": "rsp-006-2025",
+    "numero": "Resolución de Sala Plena N.° 006-2025-SUNAFIL/TFL",
+    "fecha": "2025-07-16",
+    "organo": "tfl-sala-plena",
+    "asunto": "Accidente de trabajo y faltas de papeles: se debe probar la relación.",
+    "criterio": "Que falte un documento, como entregar el reglamento de seguridad, no basta para la multa muy grave por accidente: la inspección debe demostrar que esa falta tuvo relación real con el riesgo que causó el daño. (Fund. 6.51 a 6.53)",
+    "precedente": true,
+    "a_favor_de": "mixto",
+    "temas": [
+      "accidente-de-trabajo",
+      "seguridad-y-salud"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "nexo causal",
+      "reglamento de seguridad",
+      "RISST",
+      "capacitación"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Edición de Precedentes Vinculantes de El Peruano (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg==",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Si no me dieron el reglamento de seguridad y me accidenté, ¿basta?",
+    "respuesta": "No. Debe probarse que esa falta influyó en el riesgo que causó tu accidente.",
+    "te_sirve": "Explica qué información o capacitación te faltó y cómo habría evitado el daño. Aquí se quitó la multa del reglamento, pero quedaron las de capacitación y supervisión.",
+    "normas": [
+      "ley-29783",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "no me capacitaron y me accidenté",
+      "nunca me entregaron el reglamento de seguridad",
+      "accidente en almacén",
+      "cómo pruebo que fue por culpa de la empresa"
+    ]
+  },
+  {
+    "id": "rsp-007-2025",
+    "numero": "Resolución de Sala Plena N.° 007-2025-SUNAFIL/TFL",
+    "fecha": "2025-08-03",
+    "organo": "tfl-sala-plena",
+    "asunto": "Vigilancia de la salud del trabajador, incluida la salud mental.",
+    "criterio": "El empleador debe vigilar tu salud física y mental, no solo archivar exámenes médicos. Si sufriste un hecho traumático o estás en tratamiento, debe tomar medidas como evaluación antes de reincorporarte o ajustar tareas. (Fund. 6.19, 6.23 y 6.24)",
+    "precedente": true,
+    "a_favor_de": "trabajador",
+    "temas": [
+      "seguridad-y-salud",
+      "accidente-de-trabajo"
+    ],
+    "regimenes": [
+      "general"
+    ],
+    "palabras_clave": [
+      "salud mental",
+      "reincorporación",
+      "examen médico",
+      "estrés postraumático"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Edición de Precedentes Vinculantes de El Peruano (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDgwMw==",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Debe mi empresa cuidar mi salud mental al volver de un accidente?",
+    "respuesta": "Sí. La vigilancia incluye la salud mental: evaluaciones antes de volver, ajuste de tareas u otras medidas razonables.",
+    "te_sirve": "Comunica tu diagnóstico o tratamiento por escrito y pide evaluación de salud ocupacional antes de volver. La empresa debe saberlo para que se le exija.",
+    "normas": [
+      "ley-29783",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "accidente-y-seguridad"
+    ],
+    "frases": [
+      "volví al trabajo con ansiedad después de un asalto",
+      "no me evaluaron antes de reincorporarme",
+      "estoy en tratamiento psiquiátrico y no cambian mis tareas",
+      "estrés por el trabajo"
+    ]
   },
   {
     "id": "rsp-008-2025",
@@ -966,7 +2057,24 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "En la misma resolución se explica (no como precedente) que quien trabajó al menos un mes tiene derecho a vacaciones truncas proporcionales. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces."
+    "notas": "En la misma resolución se explica (no como precedente) que quien trabajó al menos un mes tiene derecho a vacaciones truncas proporcionales. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces.",
+    "pregunta": "Si me voy antes del año, ¿es infracción no pagarme vacaciones truncas?",
+    "respuesta": "Sí. No pagarlas es una infracción grave (numeral 24.4).",
+    "te_sirve": "Úsalo para reclamar en tu liquidación la parte proporcional de vacaciones. Si varios reclaman lo mismo a la misma empresa, los casos deben acumularse.",
+    "normas": [
+      "dleg-713",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "vacaciones",
+      "liquidacion"
+    ],
+    "frases": [
+      "renuncié y no me pagaron vacaciones",
+      "salí antes de cumplir un año",
+      "mi liquidación no tiene vacaciones truncas",
+      "somos varios sin liquidación"
+    ]
   },
   {
     "id": "rsp-010-2025",
@@ -1005,39 +2113,118 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "El caso trataba de gratificaciones y vacaciones no pagadas. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces."
+    "notas": "El caso trataba de gratificaciones y vacaciones no pagadas. Resumen basado en lectura parcial; obliga a la inspección, no a los jueces.",
+    "pregunta": "Si SUNAFIL ordena pagar varias cosas y una está mal, ¿caen todas?",
+    "respuesta": "No. Cada mandato es independiente: si uno no vale, los demás siguen; quien cumple a tiempo evita la sanción.",
+    "te_sirve": "La empresa no puede librarse de todo por un error en una parte. Sigue tu caso y revisa qué se ordenó sobre gratificaciones o vacaciones.",
+    "normas": [
+      "ds-019-2006-tr",
+      "ley-28806"
+    ],
+    "guias": [
+      "gratificaciones-y-cts",
+      "sueldo-impago",
+      "vacaciones"
+    ],
+    "frases": [
+      "SUNAFIL ordenó pagarme gratificaciones",
+      "la empresa apeló la inspección",
+      "no cumplen el requerimiento",
+      "me deben gratificación y vacaciones"
+    ]
   },
   {
-    "id": "rsp-004-2025",
-    "numero": "Resolución de Sala Plena N.° 004-2025-SUNAFIL/TFL",
-    "fecha": "2025-07-16",
+    "id": "rsp-001-2026",
+    "numero": "Resolución de Sala Plena N.° 001-2026-SUNAFIL/TFL",
+    "fecha": "2026-12-17",
     "organo": "tfl-sala-plena",
-    "asunto": "Cómo determina la inspección una relación laboral por primacía de la realidad.",
-    "criterio": "Si la inspección halla una relación laboral bajo un contrato civil (locación, comisión mercantil), debe reunir información para determinar su verdadera naturaleza y justificar la subordinación, en el requerimiento o en un documento previo al que remita, antes de exigir el pago de beneficios sociales. (Fund. 6.32 y 6.33)",
+    "asunto": "Afectar la negociación colectiva: qué infracción corresponde.",
+    "criterio": "La negociación colectiva es parte de la libertad sindical. Los actos que la afectan se sancionan con la infracción muy grave del numeral 25.10 cuando no hay un tipo más preciso. En el caso se confirmó la multa por no acreditar el inicio de la negociación. (Fund. 6.26)",
     "precedente": true,
     "a_favor_de": "mixto",
     "temas": [
-      "sin-contrato-o-planilla",
-      "recibos-por-honorarios"
+      "sindicatos-y-huelga",
+      "inspeccion-y-denuncia"
     ],
     "regimenes": [
-      "todos"
+      "general"
     ],
     "palabras_clave": [
-      "primacía de la realidad",
-      "locación de servicios",
-      "beneficios sociales"
+      "negociación colectiva",
+      "pliego de reclamos",
+      "libertad sindical"
     ],
     "estado": "vigente",
     "enlaces": [
       {
-        "titulo": "El Peruano, Precedentes Vinculantes, edición del 16/07/2025 (PDF)",
-        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg==",
+        "titulo": "Edición de Precedentes Vinculantes de El Peruano (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI2MTIxNw==",
         "oficial": true
       }
     ],
-    "verificado": "2026-12-21",
-    "notas": "Publicada en El Peruano el 16-07-2025; emitida el 4-06-2025. Obliga a la inspección, no a los jueces."
+    "verificado": "2026-12-22",
+    "notas": "Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "¿Es infracción que la empresa no inicie la negociación colectiva?",
+    "respuesta": "Sí. Afectar la negociación colectiva se sanciona como falta muy grave contra la libertad sindical si no hay un tipo más preciso.",
+    "te_sirve": "Guarda el cargo de entrega del pliego y las respuestas o el silencio de la empresa. La misma resolución anuló otra multa, por incumplir el requerimiento.",
+    "normas": [
+      "ds-010-2003-tr",
+      "ds-019-2006-tr"
+    ],
+    "guias": [
+      "sindicato"
+    ],
+    "frases": [
+      "la empresa no quiere negociar",
+      "presentamos el pliego y no responden",
+      "no inician el trato directo",
+      "frenan la negociación"
+    ]
+  },
+  {
+    "id": "rsp-002-2026",
+    "numero": "Resolución de Sala Plena N.° 002-2026-SUNAFIL/TFL",
+    "fecha": "2026-12-17",
+    "organo": "tfl-sala-plena",
+    "asunto": "Quién sigue los casos de microempresas que antes veía SUNAFIL.",
+    "criterio": "La competencia temporal de SUNAFIL sobre microempresas venció el 10 de julio de 2026 y volvió a los gobiernos regionales (en Lima Metropolitana, a la autoridad que ejerce ese nivel). Los procedimientos en trámite continúan allí, sin retroceder etapas ni suspender plazos. (Fund. 6.23 a 6.27, 6.35, 6.38 y 6.39)",
+    "precedente": true,
+    "a_favor_de": "no-aplica",
+    "temas": [
+      "inspeccion-y-denuncia"
+    ],
+    "regimenes": [
+      "mype"
+    ],
+    "palabras_clave": [
+      "microempresa",
+      "gobierno regional",
+      "Dirección Regional de Trabajo",
+      "Ley 30814"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "Edición de Precedentes Vinculantes de El Peruano (PDF)",
+        "url": "https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI2MTIxNw==",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "No todo empleador pequeño sale de SUNAFIL: revisa el canal de microempresas del sitio y el listado oficial. Precedente leído en el texto oficial (fundamentos citados y parte resolutiva). Obliga a la inspección del trabajo (SUNAFIL), no a los jueces. Antes de citarla, confirma que no haya una resolución posterior que la cambie.",
+    "pregunta": "Mi empleador es microempresa, ¿qué pasa con mi caso en SUNAFIL?",
+    "respuesta": "Depende. Si la microempresa ya no toca a SUNAFIL, el caso sigue en el gobierno regional, sin volver atrás ni suspender plazos.",
+    "te_sirve": "Antes de denunciar averigua quién fiscaliza a tu empleador. Si ya había un procedimiento, pregunta a qué oficina regional pasó.",
+    "normas": [
+      "ley-28806"
+    ],
+    "guias": [],
+    "frases": [
+      "es una microempresa, dónde denuncio",
+      "SUNAFIL dice que ya no ve mi caso",
+      "pasaron mi expediente a la Dirección de Trabajo",
+      "denuncia contra bodega pequeña"
+    ]
   },
   {
     "id": "tc-0206-2005-pa",
@@ -1069,7 +2256,23 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Fecha de la sesión del Pleno. Es de 2005 y la ley y la jurisprudencia han cambiado desde entonces (por ejemplo, el proceso laboral): consulta a un abogado antes de usarla. Resumen basado en una lectura parcial."
+    "notas": "Fecha de la sesión del Pleno. Es de 2005 y la ley y la jurisprudencia han cambiado desde entonces (por ejemplo, el proceso laboral): consulta a un abogado antes de usarla. Resumen basado en una lectura parcial.",
+    "pregunta": "¿Puedo pedir amparo si me despiden?",
+    "respuesta": "Depende. Procede por despido sin causa, fraudulento o nulo cuando la vía laboral no puede reponerte; si hay hechos dudosos, no.",
+    "te_sirve": "Ayuda a escoger la vía si buscas reposición. Es de 2005 y las reglas cambiaron: consulta a un abogado pronto, porque los plazos corren.",
+    "normas": [
+      "constitucion-1993-trabajo",
+      "ds-003-97-tr"
+    ],
+    "guias": [
+      "despido"
+    ],
+    "frases": [
+      "quiero que me repongan",
+      "me botaron sin causa",
+      "despido fraudulento",
+      "puedo poner un amparo"
+    ]
   },
   {
     "id": "tc-05057-2013-pa",
@@ -1102,7 +2305,22 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "La demanda se declaró infundada. Hay normas y sentencias posteriores sobre ingreso y reposición en el Estado: confirma su vigencia antes de usarla. Resumen basado en una lectura parcial."
+    "notas": "La demanda se declaró infundada. Hay normas y sentencias posteriores sobre ingreso y reposición en el Estado: confirma su vigencia antes de usarla. Resumen basado en una lectura parcial.",
+    "pregunta": "¿Pueden reponerme en el Estado si no entré por concurso?",
+    "respuesta": "No. La reposición exige haber ingresado por concurso público a plaza presupuestada, vacante y de duración indeterminada.",
+    "te_sirve": "Aquí perdió el trabajador. Antes de pedir reposición reúne las bases y resultados del concurso; si no hubo, pregunta por otras vías.",
+    "normas": [],
+    "guias": [
+      "estado-cas",
+      "contrato-temporal",
+      "despido"
+    ],
+    "frases": [
+      "me sacaron de la municipalidad",
+      "quiero reposición en el Estado",
+      "entré sin concurso al sector público",
+      "contrato desnaturalizado en una entidad pública"
+    ]
   },
   {
     "id": "tc-01124-2001-aa",
@@ -1135,7 +2353,24 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Resumen basado en una lectura parcial. No confirmamos que fije precedente vinculante. Puede haber sentencias posteriores sobre el tema."
+    "notas": "Resumen basado en una lectura parcial. No confirmamos que fije precedente vinculante. Puede haber sentencias posteriores sobre el tema.",
+    "pregunta": "¿Pueden despedir en masa a los afiliados de un sindicato?",
+    "respuesta": "No. El Tribunal Constitucional ordenó reincorporar a afiliados despedidos y dejó sin aplicar una regla de la ley en ese caso.",
+    "te_sirve": "Es un antecedente importante sobre despido y libertad sindical, pero no confirmamos que sea precedente vinculante y es antiguo. Asesórate.",
+    "normas": [
+      "ds-003-97-tr",
+      "constitucion-1993-trabajo"
+    ],
+    "guias": [
+      "despido",
+      "sindicato"
+    ],
+    "frases": [
+      "botaron a todos los del sindicato",
+      "despido masivo de afiliados",
+      "me despidieron por sindicalizarme",
+      "quiero volver a mi puesto"
+    ]
   },
   {
     "id": "tfl-ps-825-2023",
@@ -1167,7 +2402,20 @@
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. Resumen basado en una lectura parcial."
+    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. Resumen basado en una lectura parcial.",
+    "pregunta": "¿Pueden multar a la empresa por dejarme sin nada que hacer?",
+    "respuesta": "Sí. Se confirmó la multa muy grave porque la empresa no probó que le asignó trabajo.",
+    "te_sirve": "Sirve como ejemplo, no obliga. Guarda correos pidiendo tareas y anota los días sin labores; la empresa tuvo que probar que sí te dio trabajo.",
+    "normas": [],
+    "guias": [
+      "hostilidad"
+    ],
+    "frases": [
+      "estoy sentada sin hacer nada",
+      "no me dan trabajo",
+      "me quitaron mi puesto y funciones",
+      "me tienen congelado"
+    ]
   },
   {
     "id": "tfl-ps-0008-2025",
@@ -1192,13 +2440,34 @@
     "estado": "vigente",
     "enlaces": [
       {
+        "titulo": "Nota en El Peruano sobre la resolución",
+        "url": "https://www.elperuano.pe/noticia/263685-tfl-aclara-deber-del-empleador-en-casos-de-hostigamiento-sexual",
+        "oficial": true
+      },
+      {
         "titulo": "Copia en LP Derecho (publicada en El Peruano)",
         "url": "https://img.lpderecho.pe/wp-content/uploads/2025/02/Resolucion-0008-2025-SUNAFIL-TFL-Primera-Sala-LPDerecho.pdf",
         "oficial": false
       }
     ],
     "verificado": "2026-12-19",
-    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. El Tribunal mantuvo una multa leve por no comunicar el caso al MTPE."
+    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. El Tribunal mantuvo una multa leve por no comunicar el caso al MTPE.",
+    "pregunta": "Denuncié acoso sexual: ¿basta con que me digan dónde atenderme?",
+    "respuesta": "No. Derivar no es solo informar el centro, sino concretar la atención.",
+    "te_sirve": "Pide por escrito la atención psicológica o médica. Ojo: aquí se anuló una multa porque la empresa probó que la trabajadora sí recibió atención.",
+    "normas": [
+      "ley-27942",
+      "ds-014-2019-mimp"
+    ],
+    "guias": [
+      "acoso-sexual"
+    ],
+    "frases": [
+      "denuncié acoso y no me dieron psicólogo",
+      "la empresa solo me dio un teléfono",
+      "hostigamiento sexual de mi jefe",
+      "no me derivaron a atención"
+    ]
   },
   {
     "id": "tfl-ps-899-2023",
@@ -1234,7 +2503,22 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. Resumen basado en una lectura parcial (fund. 6.4 y parte resolutiva)."
+    "notas": "Copia no oficial; no hallamos enlace oficial. No es precedente de observancia obligatoria. Resumen basado en una lectura parcial (fund. 6.4 y parte resolutiva).",
+    "pregunta": "Si me quedo después de mi hora, ¿se presume que hice horas extras?",
+    "respuesta": "Sí. Si pruebas que te quedaste, se presume sobretiempo con autorización tácita; la empresa debe probar que fue por otra razón.",
+    "te_sirve": "Guarda marcaciones, correos o fotos con hora. No es precedente obligatorio y la fuente es una nota de prensa, pero orienta tu reclamo.",
+    "normas": [
+      "ds-007-2002-tr"
+    ],
+    "guias": [
+      "horas-extras"
+    ],
+    "frases": [
+      "me quedo después de mi hora y no pagan",
+      "dicen que nadie me pidió quedarme",
+      "salgo tarde todos los días",
+      "horas extras no autorizadas"
+    ]
   },
   {
     "id": "cs-cas-1485-2021-lambayeque",
@@ -1272,6 +2556,21 @@
       }
     ],
     "verificado": null,
-    "notas": "Sin abrir: no se pudo abrir la casación misma. Su fecha (9-11-2023) y sus dos supuestos constan en la Casación 4517-2023-Lambayeque (copia no oficial) y en una nota de El Peruano. No es un precedente vinculante."
+    "notas": "Sin abrir: no se pudo abrir la casación misma. Su fecha (9-11-2023) y sus dos supuestos constan en la Casación 4517-2023-Lambayeque (copia no oficial) y en una nota de El Peruano. No es un precedente vinculante.",
+    "pregunta": "¿Cuándo paso a ser trabajador directo de la empresa principal?",
+    "respuesta": "Depende. Si no se cumplen los requisitos de la tercerización o la principal te da órdenes directas.",
+    "te_sirve": "Junta correos u órdenes de jefes de la empresa principal. Ojo: este criterio viene de una nota de prensa, no de la casación abierta, y no es precedente.",
+    "normas": [
+      "ley-29245"
+    ],
+    "guias": [
+      "tercerizacion"
+    ],
+    "frases": [
+      "trabajo por service pero me manda la principal",
+      "llevo años por contrata",
+      "tercerización falsa",
+      "quiero pasar a planilla de la empresa principal"
+    ]
   }
 ]

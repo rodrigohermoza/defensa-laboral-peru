@@ -1,7 +1,12 @@
 """Frases comunes sobre las fichas reales: la ficha clave debe salir primera en su clase."""
+import json
+import shutil
+import subprocess
+import tempfile
 import unittest
+from pathlib import Path
 
-import ayuda  # noqa: F401
+import ayuda
 import nucleo
 
 ESPERADO = [
@@ -41,6 +46,93 @@ GUIAS = [
     ("me botaron", "despido"),
     ("no me pagan mi sueldo", "sueldo-impago"),
 ]
+
+# Lo que ve la persona: la guía de la tarjeta de respuesta (None = no se presenta ninguna como "tu caso")
+TARJETA = [
+    ("me botaron estando embarazada", "embarazo-y-licencias"), ("no me pagan hace 2 meses", "sueldo-impago"),
+    ("me tienen sin hacer nada", "hostilidad"), ("me cambiaron de sede", "hostilidad"),
+    ("me mandaron a otra ciudad", "hostilidad"), ("me pagan por recibo", "sin-planilla"), ("me botaron", "despido"),
+    ("me quieren hacer renunciar", "hostilidad"), ("mi jefe me grita", "hostilidad"),
+    ("mi jefe me acosa", "acoso-sexual"), ("no me depositan la cts", "gratificaciones-y-cts"),
+    ("no me pagaron la grati", "gratificaciones-y-cts"), ("no tengo contrato", "sin-planilla"),
+    ("me bajaron el sueldo", "hostilidad"), ("no me renovaron el contrato", "contrato-temporal"),
+    ("soy CAS y no me renuevan", "estado-cas"), ("trabajo en una casa y no me dan descanso", "trabajo-del-hogar"),
+    ("me pagan menos que a un compañero varón", "discriminacion"),
+    ("me botaron por afiliarme al sindicato", "sindicato"), ("trabajo por una service", "tercerizacion"),
+    ("soy practicante y me hacen trabajar de más", "practicantes"),
+    ("me obligan a dormir en la mina", "hostilidad"), ("no me dan licencia de paternidad", "embarazo-y-licencias"),
+    ("me suspendieron sin sueldo", "sueldo-impago"), ("estoy en planilla pero no me aportan a la afp", "afp-y-essalud"),
+    ("receta de ceviche", None),
+]
+NO_LABORALES = ["receta de ceviche", "precio del dolar hoy", "como sacar mi dni", "alquiler de departamento",
+                "futbol peruano", "mi vecino hace ruido", "me robaron el celular", "asdfgh qwerty"]
+
+JS = r"""
+const fs = require("fs");
+const B = require(process.argv[2] + "/buscador.js");
+const leer = f => JSON.parse(fs.readFileSync(f, "utf8"));
+const s = n => leer(process.argv[2] + "/" + n);
+const cfg = B.prepararConfig(s("pesos.json"), s("sinonimos.json"), s("etiquetas.json"));
+const registros = leer(process.argv[3]);
+const docs = B.prepararDocs(registros, cfg), porId = new Map(registros.map(r => [r.id, r]));
+const sug = B.prepararSugerencias(registros, cfg);
+console.log(JSON.stringify(JSON.parse(process.argv[4]).map(q => {
+  const v = B.armar(B.buscar(docs, q, cfg), porId, { texto: q, minimo: cfg.pesos.guia_principal_pct });
+  return { guia: v.guia && v.guia.id, casos: v.casos.map(r => r.id), canales: v.canales.map(r => r.id),
+    decisiones: v.decisiones.map(r => r.id), sugerencias: B.sugerir(sug, q, cfg).map(x => x.id) };
+})));
+"""
+
+
+def ver(consultas):
+    """Corre en node la lógica que decide qué se muestra, con las fichas reales y sus relaciones."""
+    datos = {a: nucleo.leer_json(nucleo.MANUAL / f"{a}.json") for a in nucleo.ARCHIVOS}
+    rel = nucleo.relacionar(datos)
+    regs = [{**r, **rel.get(r["id"], {})} for r in nucleo.cargar_registros(nucleo.MANUAL)]
+    with tempfile.TemporaryDirectory() as t:
+        idx, js = Path(t) / "r.json", Path(t) / "v.js"
+        idx.write_text(json.dumps(regs), encoding="utf-8")
+        js.write_text(JS, encoding="utf-8")
+        out = subprocess.run(["node", str(js), str(ayuda.SITIO), str(idx), json.dumps(consultas)],
+                             capture_output=True, text=True, check=True).stdout
+    return dict(zip(consultas, json.loads(out)))
+
+
+@unittest.skipUnless(shutil.which("node"), "node no está instalado")
+class LoQueSeVe(unittest.TestCase):
+    def test_tarjeta_y_casos(self):
+        vistas = ver([q for q, _ in TARJETA])
+        for consulta, guia in TARJETA:
+            with self.subTest(consulta=consulta):
+                v = vistas[consulta]
+                self.assertEqual(v["guia"], guia)
+                self.assertLessEqual(len(v["casos"]), 3)
+                self.assertEqual(len(set(v["casos"])), len(v["casos"]))
+                self.assertFalse(set(v["casos"]) & set(v["decisiones"]))
+        self.assertIn("rsp-012-2022", vistas["me botaron estando embarazada"]["casos"])
+        self.assertEqual(vistas["me tienen sin hacer nada"]["casos"][0], "rsp-004-2024")
+        self.assertIn("rsp-005-2024", vistas["me cambiaron de sede"]["casos"])
+
+    def test_sugerencias(self):
+        vistas = ver(["me bota", "embaraz", "me cambiaron de sede", "vacac", "a", "zzzz"])
+        self.assertEqual(vistas["me bota"]["sugerencias"][0], "despido")
+        self.assertIn("embarazo-y-licencias", vistas["embaraz"]["sugerencias"])
+        self.assertIn("hostilidad", vistas["me cambiaron de sede"]["sugerencias"])
+        self.assertEqual(vistas["vacac"]["sugerencias"][0], "vacaciones")
+        self.assertEqual(vistas["a"]["sugerencias"], [])
+        self.assertEqual(vistas["zzzz"]["sugerencias"], [])
+        self.assertTrue(all(len(v["sugerencias"]) <= 6 for v in vistas.values()))
+
+
+class NoEsLaboral(unittest.TestCase):
+    def test_aviso(self):
+        cfg = nucleo.cargar_config()
+        docs = nucleo.preparar_docs(nucleo.cargar_registros(nucleo.MANUAL), cfg)
+        for q in NO_LABORALES:
+            self.assertTrue(nucleo.dudosa(docs, q, cfg), q)
+        for q, guia in TARJETA:
+            if guia:
+                self.assertFalse(nucleo.dudosa(docs, q, cfg), q)
 
 
 class ConsultasReales(unittest.TestCase):

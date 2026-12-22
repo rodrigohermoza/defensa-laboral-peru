@@ -9,17 +9,24 @@ import nucleo
 BASE = nucleo.BASE_URL
 # Ruta del sitio dentro del dominio: la 404 se sirve desde cualquier carpeta
 RAIZ_404 = urlsplit(BASE).path
-NAV = (("buscar", "Buscar", "index.html"), ("derechos", "Tus derechos", "derechos/index.html"),
-       ("denunciar", "Dónde denunciar", "denunciar.html"))
+NAV = (("derechos", "Derechos", "derechos/index.html"), ("casos", "Casos", "decisiones/index.html"),
+       ("denunciar", "Denunciar", "denunciar.html"))
+# Las guías, agrupadas como las cuenta la gente. Una guía que no esté aquí sale en "Otras situaciones".
+GRUPOS = (
+    ("Me quedé sin trabajo", ("despido", "contrato-temporal", "liquidacion")),
+    ("No me pagan lo que es", ("sueldo-impago", "horas-extras", "gratificaciones-y-cts", "vacaciones", "afp-y-essalud")),
+    ("Me tratan mal", ("hostilidad", "acoso-sexual", "discriminacion", "sindicato")),
+    ("Mi salud y mi familia", ("accidente-y-seguridad", "embarazo-y-licencias")),
+    ("Mi tipo de trabajo", ("sin-planilla", "trabajo-del-hogar", "tercerizacion", "construccion-civil", "practicantes",
+                            "estado-cas")),
+)
 ORDEN_NECESIDAD = ("urgente", "denunciar", "acoso", "demandar", "orientacion", "seguro-pension", "averiguar")
-RADIOS_NECESIDAD = ORDEN_NECESIDAD[1:]
-# La única tarjeta que se muestra desplegada al llegar: la denuncia más común
-ABIERTA = "sunafil-denuncia-virtual"
+PORTADA_CASOS = ("rsp-004-2024", "rsp-012-2022", "rsp-024-2024")
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; "
        "connect-src 'self'; base-uri 'none'; form-action 'self'")
 FAVICON = "data:image/svg+xml," + quote(
-    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='#ffc91f'/>"
-    "<path d='M13 6h6l-1 14h-4z M13 23h6v5h-6z' fill='#14181f'/></svg>")
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 3h16a6 6 0 0 1 6 6v9a6 6 0 0 1-6 6h-9l-7 6v-6a6 6 0 0 1-6-6V9a6 6 0 0 1 6-6z' fill='#ff7a59'/>"
+    "<path d='M14 7h4l-.6 8h-2.8z M14 17h4v3.500h-4z' fill='#2a1238'/></svg>")
 
 
 def e(valor):
@@ -78,9 +85,8 @@ def cabecera(pre="", actual=None):
     return f"""<a class="saltar" href="#principal">Saltar al contenido</a>
 <header class="cabecera">
   <div class="ancho">
-    <a class="marca" href="{pre}index.html">Defensa laboral Perú</a>
+    <a class="marca" href="{pre}index.html"><span class="globito" aria-hidden="true">!</span><span>Defensa laboral<span class="pais"> Perú</span></span></a>
     <nav aria-label="Principal">{enlaces}</nav>
-    <p class="independiente">Página independiente. No es del Estado ni de SUNAFIL.</p>
   </div>
 </header>"""
 
@@ -88,8 +94,9 @@ def cabecera(pre="", actual=None):
 def pie(pre, generado):
     return f"""<footer class="pie">
   <div class="ancho">
+    <p class="pie-grande">Esta página la hace una persona, no el Estado ni SUNAFIL.</p>
     <p><strong>Es orientación, no asesoría legal.</strong> Confirma en la fuente oficial antes de actuar. Los plazos vencen.</p>
-    <p>La hace una persona, no el Estado. No usa cookies, no mide visitas y no envía lo que escribes.</p>
+    <p>No usa cookies, no mide visitas y no envía lo que escribes.</p>
     <p>Para agentes de IA y programas: <a href="{pre}llms.txt">llms.txt</a> · <a href="{pre}datos/indice.json">datos/indice.json</a> · <a href="{pre}temas/index.md">temas/index.md</a></p>
     <p class="chico">Datos generados el {e(generado)}.</p>
   </div>
@@ -129,13 +136,65 @@ def ordenar_guias(guias):
 
 # ---------- inicio ----------
 
+def globos(guias, pre):
+    """Cada situación como la diría la persona: un globo de diálogo que lleva a su guía."""
+    return ('<ul class="globos">' + "".join(
+        f'<li><a href="{pre}derechos/{e(g["id"])}.html">{e(g["etiqueta"])}</a></li>' for g in guias) + "</ul>")
+
+
+def situaciones_por_grupo(guias, pre, nivel="h3"):
+    por_id = {g["id"]: g for g in guias}
+    grupos = [(nombre, [por_id.pop(i) for i in ids if i in por_id]) for nombre, ids in GRUPOS]
+    grupos.append(("Otras situaciones", list(por_id.values())))
+    return '<div class="grupos">' + "".join(
+        f'<div class="grupo-situacion"><{nivel}>{e(n)}</{nivel}>{globos(gs, pre)}</div>' for n, gs in grupos if gs) + "</div>"
+
+
 def bloque_situaciones(guias):
     if not guias:
-        return ('<h2 id="h-situaciones">¿Qué te pasó?</h2>\n'
+        return ('<h2 id="h-situaciones">O elige tu caso</h2>\n'
                 '<p>Las guías se están preparando. Usa el buscador de arriba.</p>')
-    destacadas = [g for g in guias if g["destacada"]] or guias
-    return ('<h2 id="h-situaciones">¿Qué te pasó?</h2>\n' + filas_guias(destacadas, "")
-            + f'\n<p><a class="mas" href="derechos/index.html">Ver todas las situaciones ({len(guias)})</a></p>')
+    return '<h2 id="h-situaciones">O elige tu caso</h2>\n' + situaciones_por_grupo(guias, "")
+
+
+def bloque_como():
+    return """<section class="como-funciona" aria-labelledby="h-como">
+<div class="ancho">
+<div class="como-texto"><h2 id="h-como">¿Quieres denunciar y no sabes por dónde?</h2>
+<p>Responde tres preguntas. Te damos una sola ruta: a dónde ir primero, qué llevar y qué escribir.</p>
+<p class="botones"><a class="boton" href="denunciar.html">Armar mi denuncia</a></p></div>
+<ol class="tres">
+<li><strong>Cuéntanos tu caso</strong><span>Qué pasó, para quién trabajas y si sigues ahí.</span></li>
+<li><strong>Junta tus pruebas</strong><span>Te damos la lista. Un chat o una foto también cuentan.</span></li>
+<li><strong>Preséntala</strong><span>Con el enlace directo y un texto listo para copiar.</span></li>
+</ol>
+</div>
+</section>"""
+
+
+def bloque_casos(resoluciones):
+    """Tres decisiones que cualquiera entiende, si ya tienen su pregunta escrita."""
+    con = [r for r in resoluciones if r.get("pregunta") and r.get("respuesta") and r.get("verificado")]
+    elegidas = [r for i in PORTADA_CASOS for r in con if r["id"] == i] or con[:3]
+    if not elegidas:
+        return ""
+    return ('<section class="ancho" aria-labelledby="h-casos"><h2 id="h-casos">A otros ya les pasó. Esto se decidió</h2>'
+            + tarjetas_caso(elegidas, "")
+            + '<p><a class="mas" href="decisiones/index.html">Ver todos los casos</a></p></section>')
+
+
+def origen_caso(r):
+    organo = {"tfl": "Tribunal de SUNAFIL", "tc": "Tribunal Constitucional"}.get(
+        str(r.get("organo", "")).split("-")[0], "Tribunal Constitucional" if r["id"].startswith("tc-") else "Corte Suprema")
+    return f'{organo} · {str(r["fecha"])[:4]}' if r.get("fecha") else organo
+
+
+def tarjetas_caso(resos, pre):
+    return '<ul class="casos">' + "".join(
+        f'<li class="caso"><a href="{pre}decisiones/{e(r["id"])}.html">'
+        f'<strong class="caso-pregunta">{e(r.get("pregunta") or r["asunto"])}</strong>'
+        f'<span class="caso-respuesta">{e(r.get("respuesta") or r["criterio"])}</span>'
+        f'<span class="caso-origen">{e(origen_caso(r))}</span></a></li>' for r in resos) + "</ul>"
 
 
 def bloque_urgente(guias, plazos):
@@ -149,30 +208,14 @@ def bloque_urgente(guias, plazos):
     despido = (f'Para demandar tienes <strong class="cifra">{e(plazo["plazo"])}</strong> desde el despido.'
                if plazo and plazo.get("verificado") else "El plazo para demandar es corto: míralo hoy.")
     return f"""<section class="urgente" aria-labelledby="h-urgente">
-<h2 id="h-urgente">Tres cosas que no pueden esperar</h2>
+<div class="ancho">
+<h2 id="h-urgente">Esto no puede esperar</h2>
 <ul>
 <li><h3>{enlace("despido", "Te despidieron")}</h3><p>{despido}</p></li>
 <li><h3>{enlace("acoso-sexual", "Hostigamiento sexual")}</h3><p>La empresa debe darte medidas de protección en un máximo de 3 días hábiles desde tu queja.</p></li>
 <li><h3>{enlace("accidente-y-seguridad", "Accidente grave")}</h3><p>Primero atiéndete. Luego deja constancia de lo que pasó y guarda pruebas.</p></li>
 </ul>
-</section>"""
-
-
-def bloque_accesos(canales):
-    # Uno por cada necesidad principal, no los cuatro primeros del archivo
-    elegidos = []
-    for nec in ("denunciar", "orientacion", "demandar", "acoso"):
-        c = next((c for c in canales if (c.get("necesidad") or [""])[0] == nec), None)
-        if c:
-            elegidos.append(c)
-    botones = "".join(
-        f'<li><a href="denunciar.html#{e(c["id"])}"><span class="fila-texto"><strong>{e(c["nombre"])}</strong></span>'
-        '<span class="flecha" aria-hidden="true">→</span></a></li>'
-        for c in elegidos or canales[:4])
-    return f"""<section aria-labelledby="h-donde">
-<h2 id="h-donde">Dónde denunciar o pedir ayuda</h2>
-<ul class="filas">{botones}</ul>
-<p><a class="mas" href="denunciar.html">Ver todos los canales y cómo usarlos</a></p>
+</div>
 </section>"""
 
 
@@ -182,10 +225,11 @@ def pagina_inicio(plantilla, datos, generado):
         "CABEZA": cabeza("Problemas en el trabajo: tu derecho, tu plazo y dónde reclamar | Defensa laboral Perú",
                          "¿Te despidieron, no te pagan o te acosan? Mira tu derecho, el plazo que tienes y dónde reclamar "
                          "en el Perú, con enlaces a fuentes oficiales.", ""),
-        "CABECERA": cabecera("", "buscar"),
+        "CABECERA": cabecera("", None),
         "SITUACIONES": bloque_situaciones(guias),
         "URGENTE": bloque_urgente(guias, datos.get("plazos") or []),
-        "ACCESOS": bloque_accesos(datos.get("canales") or []),
+        "COMO": bloque_como(),
+        "CASOS": bloque_casos(datos.get("resoluciones") or []),
         "PIE": pie("", generado),
     }
     return re.sub(r"\{\{([A-Z]+)\}\}", lambda m: partes[m.group(1)], plantilla)
@@ -243,13 +287,16 @@ def botones_canal(c):
 
 
 def lista_pasos(pasos):
-    return "<ol>" + "".join(f"<li>{e(p)}</li>" for p in pasos) + "</ol>"
+    """Cada paso puede ser texto o {titulo, detalle}."""
+    return '<ol class="pasos">' + "".join(
+        f'<li><strong>{e(p["titulo"])}</strong><p>{e(p["detalle"])}</p></li>' if isinstance(p, dict)
+        else f"<li><p>{e(p)}</p></li>" for p in pasos) + "</ol>"
 
 
 def resumen_canal(c):
     pasos = f'<details><summary>Cómo hacerlo</summary>{lista_pasos(c["pasos"])}</details>' if c.get("pasos") else ""
     return (f'<li class="canal"><h3><a href="../denunciar.html#{e(c["id"])}">{e(c["nombre"])}</a></h3>'
-            f'<p>{e(c["para_que"])}</p>{botones_canal(c)}{pasos}</li>')
+            f'<p>{e(c.get("resumen") or c["para_que"])}</p>{botones_canal(c)}{pasos}</li>')
 
 
 def pagina_guia(g, por_id, generado):
@@ -261,7 +308,9 @@ def pagina_guia(g, por_id, generado):
 
     L = [f'<nav class="migas" aria-label="Migas"><a href="../index.html">Inicio</a> › <a href="index.html">Tus derechos</a> '
          f'› <span aria-current="page">{e(g["etiqueta"])}</span></nav>',
-         f'<h1>{e(g["titulo"])}</h1>', f'<p class="en-corto">{e(g["en_corto"])}</p>']
+         f'<p class="globo-propio">{e(g["etiqueta"])}</p>',
+         f'<h1>{e(g["titulo"])}</h1>', f'<p class="en-corto">{e(g["en_corto"])}</p>',
+         f'<p class="botones"><a class="boton" href="../denunciar.html#caso={e(g["id"])}">Ver a dónde ir, paso a paso</a></p>']
     if sin:
         L.append(f'<p class="ojo">Algunas fuentes de esta guía aún no están verificadas ({len(sin)}). '
                  'Confírmalas antes de actuar.</p>')
@@ -275,12 +324,6 @@ def pagina_guia(g, por_id, generado):
         L += [tarjeta_plazo(p) for p in plazos]
         L.append("</section>")
 
-    L.append('<h2>Tus derechos</h2><ul class="derechos">')
-    for d in g["derechos"]:
-        fuentes = "".join(f'<p class="fuente">{enlace_ficha(por_id[f["id"]], f.get("articulo"))}</p>' for f in d["fuentes"])
-        L.append(f'<li><p>{e(d["texto"])}</p>{fuentes}</li>')
-    L.append("</ul>")
-
     L.append('<h2>Qué hacer, paso a paso</h2><ol class="pasos">')
     L += [f'<li><h3>{e(p["titulo"])}</h3><p>{e(p["detalle"])}</p></li>' for p in g["pasos"]]
     L.append("</ol>")
@@ -290,8 +333,17 @@ def pagina_guia(g, por_id, generado):
                            for x in g["pruebas"])
         L.append(f'<h2>Guarda estas pruebas</h2><ul class="pruebas">{casillas}</ul>'
                  '<p class="chico">Las marcas no se guardan: si cierras la página, se borran.</p>')
+    L.append('<h2>Tus derechos</h2><ul class="derechos">')
+    for d in g["derechos"]:
+        fuentes = "".join(f'<span class="fuente">{enlace_ficha(por_id[f["id"]], f.get("articulo"))}</span>' for f in d["fuentes"])
+        L.append(f'<li><p>{e(d["texto"])}</p><p class="fuentes-derecho">{fuentes}</p></li>')
+    L.append("</ul>")
+
     if canales:
         L.append('<h2>Dónde reclamar</h2><ul class="canales">' + "".join(resumen_canal(c) for c in canales) + "</ul>")
+    casos = [por_id[i] for i in dict.fromkeys(g.get("casos") or g["resoluciones"]) if por_id[i].get("pregunta")][:4]
+    if casos:
+        L.append("<h2>Casos parecidos al tuyo</h2>" + tarjetas_caso(casos, pre))
     if normas or resos:
         L.append(f'<details class="leyes"><summary>Leyes y resoluciones ({len(normas) + len(resos)})</summary><ul>')
         for x in normas:
@@ -343,81 +395,14 @@ def tabla_comparacion(c, por_id):
 
 def pagina_derechos(datos, por_id, generado):
     guias = ordenar_guias(datos.get("guias") or [])
-    L = ["<h1>Tus derechos en el trabajo</h1>",
+    L = ["<h1>¿Qué te está pasando?</h1>",
          "<p>Elige lo que te pasa. Cada guía dice tus derechos, tu plazo, qué hacer y dónde reclamar.</p>",
-         filas_guias(guias, "../") if guias else "<p>Las guías se están preparando.</p>"]
+         situaciones_por_grupo(guias, "../", "h2") if guias else "<p>Las guías se están preparando.</p>"]
     if datos.get("comparacion"):
         L.append(tabla_comparacion(datos["comparacion"], por_id))
     return documento("Tus derechos laborales, situación por situación | Defensa laboral Perú",
                      "Guías cortas sobre despido, sueldos, vacaciones, horas extras, acoso y más, y qué cambia según tu "
                      "tipo de trabajo en el Perú.", "derechos/", "\n".join(L), generado, "../", "derechos")
-
-
-# ---------- denunciar ----------
-
-def tarjeta_canal(c, abierta=False):
-    publico = c.get("publico") or ["todos"]
-    necesidad = c.get("necesidad") or ["orientacion"]
-    L = [f'<article class="canal-entero" id="{e(c["id"])}" data-publico="{e(" ".join(publico))}" '
-         f'data-necesidad="{e(" ".join(necesidad))}">',
-         f'<h3>{e(c["nombre"])}</h3><p class="entidad">{e(c["entidad"])}</p>', f'<p>{e(c["para_que"])}</p>']
-    if c.get("cuando_usarlo"):
-        L.append(f'<p><strong>Cuándo usarlo:</strong> {e(c["cuando_usarlo"])}</p>')
-    L.append(botones_canal(c))
-    L.append(f'<details class="como"{" open" if abierta else ""}><summary>Cómo hacerlo, paso a paso</summary>')
-    for clave, nombre in (("costo", "Costo"), ("horario", "Horario")):
-        if c.get(clave):
-            L.append(f"<p><strong>{nombre}:</strong> {e(c[clave])}</p>")
-    if c.get("requisitos"):
-        L.append("<h4>Qué necesitas</h4><ul>" + "".join(f"<li>{e(x)}</li>" for x in c["requisitos"]) + "</ul>")
-    if c.get("pasos"):
-        L.append("<h4>Pasos</h4>" + lista_pasos(c["pasos"]))
-    if c.get("que_pasa_despues"):
-        L.append(f'<h4>Qué pasa después</h4><p>{e(c["que_pasa_despues"])}</p>')
-    if c.get("notas"):
-        L.append(f'<p class="notas">{e(c["notas"])}</p>')
-    L.append('<ul class="fuentes">' + "".join(
-        f'<li>{"Fuente oficial" if x["oficial"] else "Fuente no oficial"}: {externo(x["url"], x["titulo"])}</li>'
-        for x in c["enlaces"]) + "</ul></details></article>")
-    return "".join(L)
-
-
-def radios(nombre, leyenda, opciones):
-    items = "".join(f'<label><input type="radio" name="{nombre}" value="{e(k)}" autocomplete="off"> '
-                    f'<span>{e(v)}</span></label>' for k, v in opciones)
-    return f"<fieldset><legend>{e(leyenda)}</legend>{items}</fieldset>"
-
-
-def pagina_denunciar(datos, et, por_id, generado):
-    canales = datos.get("canales") or []
-    preguntas = datos.get("preguntas") or []
-    necesidades = et["necesidades"]
-    L = ["<h1>Dónde denunciar y cómo hacerlo</h1>",
-         '<form id="orientador" class="orientador solo-js" hidden>',
-         radios("publico", "¿Para quién trabajas?", et["publicos"].items()),
-         radios("necesidad", "¿Qué necesitas?", [(k, necesidades[k]) for k in RADIOS_NECESIDAD]),
-         '<button type="reset" class="secundario">Ver todos</button></form>',
-         '<p id="cuantos" class="estado" role="status" aria-live="polite"></p>',
-         """<aside class="distingue"><h2>¿Denunciar o demandar?</h2>
-<p><strong>Denunciar</strong> es pedir a la inspección (SUNAFIL) que revise a la empresa. Puede ordenarle que corrija y multarla, pero la multa no es para ti.</p>
-<p><strong>Demandar</strong> es pedirle a un juez que ordene pagarte o devolverte tu puesto.</p>
-<p>Puedes hacer las dos cosas. Si te despidieron, tienes 30 días naturales para demandar y la denuncia no detiene ese plazo.</p></aside>"""]
-    for nec in ORDEN_NECESIDAD:
-        grupo = [c for c in canales if (c.get("necesidad") or ["orientacion"])[0] == nec]
-        if grupo:
-            L.append(f'<section class="grupo-canales" aria-labelledby="g-{nec}"><h2 id="g-{nec}">{e(necesidades[nec])}</h2>'
-                     + "".join(tarjeta_canal(c, c["id"] == ABIERTA) for c in grupo) + "</section>")
-    if preguntas:
-        L.append('<section aria-labelledby="h-preguntas"><h2 id="h-preguntas">Preguntas frecuentes</h2>')
-        for p in preguntas:
-            fuentes = "".join(f'<p class="fuente">{enlace_ficha(por_id[f["id"]], f.get("articulo"))}</p>'
-                              for f in p["fuentes"])
-            L.append(f'<details id="p-{e(p["id"])}"><summary>{e(p["pregunta"])}</summary><p>{e(p["respuesta"])}</p>'
-                     f'{fuentes}<p class="chico">{e(fecha_txt(p.get("verificado")))}</p></details>')
-        L.append("</section>")
-    return documento("Dónde denunciar y cómo hacerlo | Defensa laboral Perú",
-                     "Portales, teléfonos y pasos para denunciar, demandar o pedir orientación por problemas de trabajo "
-                     "en el Perú.", "denunciar.html", "\n".join(L), generado, "", "denunciar")
 
 
 def pagina_404(generado):
@@ -438,15 +423,19 @@ def escribir(ruta, texto):
 
 def generar(salida, sitio, datos, et, generado):
     por_id = {r["id"]: r for a in nucleo.ARCHIVOS for r in datos.get(a) or []}
-    guias = ordenar_guias(datos.get("guias") or [])
+    relaciones = nucleo.relacionar(datos)
+    guias = [dict(g, casos=relaciones.get(g["id"], {}).get("casos")) for g in ordenar_guias(datos.get("guias") or [])]
     plantilla = (sitio / "index.html").read_text(encoding="utf-8")
     escribir(salida / "index.html", pagina_inicio(plantilla, datos, generado))
     escribir(salida / "derechos" / "index.html", pagina_derechos(datos, por_id, generado))
     for g in guias:
         escribir(salida / "derechos" / f"{g['id']}.html", pagina_guia(g, por_id, generado))
-    escribir(salida / "denunciar.html", pagina_denunciar(datos, et, por_id, generado))
+    import denunciar  # aquí: denunciar usa las plantillas de este archivo
+    denunciar.generar(salida, datos, et, por_id, generado)
     escribir(salida / "404.html", pagina_404(generado))
     rutas = ["", "derechos/", *(f"derechos/{g['id']}.html" for g in guias), "denunciar.html"]
+    import decisiones  # aquí: decisiones usa las plantillas de este archivo
+    rutas += decisiones.generar(salida, datos, et, generado)
     escribir(salida / "sitemap.xml",
              '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
              + "".join(f"<url><loc>{e(BASE + r)}</loc><lastmod>{generado}</lastmod></url>\n" for r in rutas)
@@ -459,10 +448,10 @@ def versionar(salida, sitio):
     """Agrega ?v=... a estilos y código: así nadie ve la página nueva con el estilo viejo guardado en su navegador."""
     h = hashlib.sha256()
     for f in sorted(sitio.iterdir()) + sorted((salida / "datos").glob("*.json")):
-        if f.suffix in (".css", ".js", ".json"):
+        if f.suffix in (".css", ".js", ".json", ".svg"):
             h.update(f.read_bytes())
     v = h.hexdigest()[:10]
     for html in salida.rglob("*.html"):
         t = html.read_text(encoding="utf-8")
-        html.write_text(re.sub(r'((?:href|src)="[^":]*(?:estilo\.css|buscador\.js|pagina\.js))"', rf'\1?v={v}"', t),
+        html.write_text(re.sub(r'((?:href|src)="[^":]*(?:estilo\.css|buscador\.js|pagina\.js|denunciar\.js|gente\.svg))"', rf'\1?v={v}"', t),
                         encoding="utf-8")

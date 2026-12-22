@@ -11,4 +11,4 @@
 | [06-problemas-encontrados.md](06-problemas-encontrados.md) | Síntoma, causa, solución |
 | [07-pendientes.md](07-pendientes.md) | Tareas y preguntas abiertas |
 | [08-agentes.md](08-agentes.md) | Uso de agentes de IA |
-| [09-diseno.md](09-diseno.md) | Páginas, datos de las guías y reglas visuales |
+| [09-diseno.md](09-diseno.md) | Páginas, asistente, datos de las guías y reglas visuales |

@@ -1,10 +1,10 @@
 # Revisión de enlaces
 
-Fecha: 2026-12-21. Total: 166 URL únicas. ok: 162, redirige: 4, bloqueado: 0, caído: 0.
+Fecha: 2026-12-22. Total: 193 URL únicas. ok: 190, redirige: 3, bloqueado: 0, caído: 0.
 
 Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en el navegador.
 
-## ok (162)
+## ok (190)
 
 | URL | Detalle | Fichas |
 |---|---|---|
@@ -45,8 +45,15 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/E3510B404F550911052582BF00753214/$FILE/DS_054-97-EF.pdf | 206 | aportes-afp, ds-054-97-ef |
 | https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=45 | 200 | dl-19990 |
 | https://cdn.www.gob.pe/uploads/document/file/4971684/22_guia_boletas_de_pago.pdf | 206 | boleta-de-pago, ds-001-98-tr |
+| https://busquedas.elperuano.pe/dispositivo/NL/1766381-1 | 200 | demandar-al-estado, tuo-ley-27584 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/2807523-002-2021-sunafil-tfl | 200 | rsp-002-2021 |
+| https://cdn.www.gob.pe/uploads/document/file/2899125/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20002-2021-SUNAFIL-TFL.pdf.pdf | 206 | rsp-002-2021 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/2807544-001-2022-sunafil-tfl | 200 | rsp-001-2022 |
+| https://cdn.www.gob.pe/uploads/document/file/2899132/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20001-2022-SUNAFIL-TFL.pdf.pdf | 206 | rsp-001-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3369473-004-2022-sunafil-tfl | 200 | rsp-004-2022 |
 | https://cdn.www.gob.pe/uploads/document/file/3535971/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20004-2022-SUNAFIL-TFL.pdf.pdf | 206 | rsp-004-2022 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/3369475-005-2022-sunafil-tfl | 200 | rsp-005-2022 |
+| https://cdn.www.gob.pe/uploads/document/file/3535974/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20005-2022-SUNAFIL-TFL.pdf.pdf | 206 | rsp-005-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3489866-006-2022-sunafil-tfl | 200 | rsp-006-2022 |
 | https://cdn.www.gob.pe/uploads/document/file/3653039/Resolucion%20de%20Sala%20Plena%20N%C2%B0%20006-2022-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29.pdf.pdf | 206 | rsp-006-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3621785-007-2022-sunafil-tfl | 200 | rsp-007-2022 |
@@ -55,6 +62,8 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://cdn.www.gob.pe/uploads/document/file/3793899/Resolucion%20de%20Sala%20Plena%20N%20008-%202022-SUNAFIL-TFL.pdf.pdf | 206 | rsp-008-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3621931-009-2022-sunafil-tfl | 200 | rsp-009-2022 |
 | https://cdn.www.gob.pe/uploads/document/file/3793978/Resolucion%20de%20Sala%20Plena%20N%20009-%202022-SUNAFIL-TFL.pdf.pdf | 206 | rsp-009-2022 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/3691159-011-2022-sunafil-tfl | 200 | rsp-011-2022 |
+| https://cdn.www.gob.pe/uploads/document/file/3885334/Resoluci%C3%B3n%20de%20Sala%20Plena%20N%C2%B0%20011-2022-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29%20%281%29.pdf.pdf | 206 | rsp-011-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3691181-012-2022-sunafil-tfl | 200 | rsp-012-2022 |
 | https://cdn.www.gob.pe/uploads/document/file/3885379/Resoluci%C3%B3n%20de%20Sala%20Plena%20N%C2%B0%20012-2022-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29%20%281%29.pdf.pdf | 206 | rsp-012-2022 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3871003-002-2023-sunafil-tfl | 200 | rsp-002-2023 |
@@ -63,8 +72,14 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://cdn.www.gob.pe/uploads/document/file/4153363/RSP%20N%C2%BA%20003-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29.pdf.pdf | 206 | rsp-003-2023 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/3914751-004-2023-sunafil-tfl | 200 | rsp-004-2023 |
 | https://cdn.www.gob.pe/uploads/document/file/4153892/RSP%20N%C2%BA%20004-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29.pdf.pdf | 206 | rsp-004-2023 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/3914799-005-2023-sunafil-tfl | 200 | rsp-005-2023 |
+| https://cdn.www.gob.pe/uploads/document/file/4154511/RSP%20N%C2%BA%20005-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29.pdf.pdf | 206 | rsp-005-2023 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/4205244-007-2023-sunafil-tfl | 200 | rsp-007-2023 |
+| https://cdn.www.gob.pe/uploads/document/file/4531574/RSP%20N%C2%BA%20007-2023-SUNAFIL-TFL%20%28DIARIO%20EL%20PERUANO%29%20%281%29.pdf | 206 | rsp-007-2023 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5256983-002-2024-sunafil-tfl | 200 | rsp-002-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/5926515/5256983-rsp-n-002-2024-sunafil-tfl-diario-el-peruano.pdf | 206 | rsp-002-2024 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/5489738-003-2024-sunafil-tfl | 200 | rsp-003-2024 |
+| https://cdn.www.gob.pe/uploads/document/file/6235492/5489738-ju20240423.pdf | 206 | rsp-003-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5630194-004-2024-sunafil-tfl | 200 | rsp-004-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/6434523/5630194-resolucion-de-sala-plena-n-004-2024-sunafil_tfl.pdf | 206 | rsp-004-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5630200-005-2024-sunafil-tfl | 200 | rsp-005-2024 |
@@ -73,12 +88,18 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://cdn.www.gob.pe/uploads/document/file/6434537/5630205-resolucion-de-sala-plena-n-006-2024-sunafil_tfl.pdf | 206 | rsp-006-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5630211-007-2024-sunafil-tfl | 200 | rsp-007-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/6434549/5630211-resolucion-de-sala-plena-n-007-2024-sunafil_tfl.pdf | 206 | rsp-007-2024 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/5630216-008-2024-sunafil-tfl | 200 | rsp-008-2024 |
+| https://cdn.www.gob.pe/uploads/document/file/6434563/5630216-resolucion-de-sala-plena-n-008-2024-sunafil_tfl.pdf | 206 | rsp-008-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5630227-009-2024-sunafil-tfl | 200 | rsp-009-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/6434584/5630227-resolucion-de-sala-plena-n-009-2024-sunafil_tfl.pdf | 206 | rsp-009-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5630230-010-2024-sunafil-tfl | 200 | rsp-010-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/6434591/5630230-resolucion-de-sala-plena-n-010-2024-sunafil_tfl.pdf | 206 | rsp-010-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/5734072-014-2024-sunafil-tfl | 200 | rsp-014-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/6593964/5734072-resolucion-de-sala-plena-n-014-2024-sunafil_tfl.pdf | 206 | rsp-014-2024 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/6102185-016-2024-sunafil-tfl | 200 | rsp-016-2024 |
+| https://cdn.www.gob.pe/uploads/document/file/7098899/6102185-rsp-n-016-2024-sunafil_tfl-diario-el-peruano.pdf | 206 | rsp-016-2024 |
+| https://www.gob.pe/institucion/sunafil/normas-legales/6102192-017-2024-sunafil-tfl | 200 | rsp-017-2024 |
+| https://cdn.www.gob.pe/uploads/document/file/7098909/6102192-rsp-n-017-2024-sunafil_tfl-diario-el-peruano.pdf | 206 | rsp-017-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/6248592-020-2024-sunafil-tfl | 200 | rsp-020-2024 |
 | https://cdn.www.gob.pe/uploads/document/file/7316444/6248592-rsp-n-020-2024-sunafil-tfl-diario-el-peruano-1.pdf | 206 | rsp-020-2024 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/6324567-021-2024-sunafil-tfl | 200 | rsp-021-2024 |
@@ -95,15 +116,17 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://cdn.www.gob.pe/uploads/document/file/7758954/6556395-ju20250309.pdf | 206 | rsp-001-2025 |
 | https://www.gob.pe/institucion/sunafil/normas-legales/6600844-002-2025-sunafil-tfl | 200 | rsp-002-2025 |
 | https://cdn.www.gob.pe/uploads/document/file/7823349/6600844-ju20250323.pdf | 206 | rsp-002-2025 |
-| https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDgwMw== | 200 | rsp-008-2025 |
+| https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg== | 200 | rsp-004-2025, rsp-006-2025 |
+| https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDgwMw== | 200 | rsp-007-2025, rsp-008-2025 |
 | https://img.lpderecho.pe/wp-content/uploads/2025/08/Resolucion-de-Sala-Plena-008-2025-SUNAFIL-TFL-LPDerecho.pdf | 200 | rsp-008-2025 |
 | https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MTAyMg== | 200 | rsp-010-2025 |
 | https://img.lpderecho.pe/wp-content/uploads/2025/10/Resolucion-de-Sala-Plena-010-2025-Sunafil-TFL-LPDerecho.pdf | 200 | rsp-010-2025 |
-| https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI1MDcxNg== | 200 | rsp-004-2025 |
+| https://epdoc2.elperuano.pe/EpPo/Descarga.asp?Referencias=SlUyMDI2MTIxNw== | 200 | rsp-001-2026, rsp-002-2026 |
 | https://www.tc.gob.pe/jurisprudencia/2005/00206-2005-AA.pdf | 206 | tc-0206-2005-pa |
 | https://www.tc.gob.pe/jurisprudencia/2015/05057-2013-AA.pdf | 206 | tc-05057-2013-pa |
 | https://www.tc.gob.pe/jurisprudencia/2002/01124-2001-AA.pdf | 206 | tc-01124-2001-aa |
 | https://img.lpderecho.pe/wp-content/uploads/2023/11/Resolucion-825-2023-Sunafil-TFL-Primera-Sala-LPDerecho.pdf | 200 | tfl-ps-825-2023 |
+| https://www.elperuano.pe/noticia/263685-tfl-aclara-deber-del-empleador-en-casos-de-hostigamiento-sexual | 200 | tfl-ps-0008-2025 |
 | https://img.lpderecho.pe/wp-content/uploads/2025/02/Resolucion-0008-2025-SUNAFIL-TFL-Primera-Sala-LPDerecho.pdf | 200 | tfl-ps-0008-2025 |
 | https://img.lpderecho.pe/wp-content/uploads/2023/10/Resolucion-899-2023-Sunafil-TFL-Primera-Sala-LPDerecho.pdf | 200 | tfl-ps-899-2023 |
 | https://elperuano.pe/noticia/229302-horas-extras-estas-son-las-nuevas-presunciones-adoptadas-por-el-tfl-para-la-remuneracion-en-sobretiempo | 200 | tfl-ps-899-2023 |
@@ -113,10 +136,15 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://www.gob.pe/institucion/sunafil/noticias/892716-como-realizar-una-denuncia-laboral-ante-la-sunafil | 200 | sunafil-denuncia-presencial, sunafil-denuncia-virtual |
 | https://www.gob.pe/institucion/sunafil/noticias/1206124-sabes-que-tipo-de-denuncias-puedes-presentar-en-la-sunafil | 200 | afp-aportes-reclamo, sunafil-denuncia-virtual |
 | https://www.gob.pe/institucion/sunafil/noticias/930441-atencion-los-locadores-de-servicios-tambien-pueden-presentar-una-denuncia-ante-la-sunafil | 200 | sunafil-denuncia-virtual |
+| https://aplicativosweb10.sunafil.gob.pe/denunciavirtual-app/ | 206 | gobierno-regional-microempresa, sunafil-denuncia-virtual |
+| https://www.gob.pe/institucion/sunafil/campa%C3%B1as/143991-como-presentar-una-denuncia-laboral-ante-sunafil | 200 | sunafil-denuncia-virtual |
+| https://www.gob.pe/institucion/sunafil/noticias/579610-sabes-como-solicitar-una-inspeccion-del-trabajo-ante-la-sunafil | 200 | sunafil-denuncia-virtual |
+| https://aplicativosweb10.sunafil.gob.pe/consulta-tramite-app/ | 206 | sunafil-denuncia-virtual |
 | https://www.gob.pe/institucion/sunafil/noticias/690362-comunicado | 200 | sunafil-denuncia-presencial |
 | https://busquedas.elperuano.pe/dispositivo/NL/2535294-1 | 200 | gobierno-regional-microempresa |
 | https://busquedas.elperuano.pe/dispositivo/NL/2537437-1 | 200 | gobierno-regional-microempresa |
 | https://elperuano.pe/noticia/304324-trabaja-en-una-microempresa-asi-puede-solicitar-una-inspeccion-laboral-en-lima | 200 | gobierno-regional-microempresa |
+| https://www.gob.pe/institucion/mtpe/informes-publicaciones/3966456-directorio-de-gerencias-y-direcciones-regionales-de-trabajo-y-promocion-del-empleo-de-los-gobiernos-regionales-2023 | 200 | gobierno-regional-microempresa |
 | https://aplicativosweb6.sunafil.gob.pe/si.mesaVirtual/registro | 200 | gobierno-regional-microempresa |
 | https://www.gob.pe/34912-central-telefonica-de-la-autoridad-nacional-de-servicio-civil-servir | 200 | servir-central-sector-publico, servir-estado-sin-acoso |
 | https://consultasexternas.servir.gob.pe/CECI/faces/registro/registro_consulta.xhtml | 200 | servir-central-sector-publico |
@@ -171,11 +199,10 @@ Un 403/418 suele ser un sitio que bloquea a los programas: se prueba a mano en e
 | https://tuzonasegura.onp.gob.pe | 206 | onp-aportes |
 | https://www.gob.pe/25770-registrar-sindicato-del-sector-publico-o-privado-en-el-gobierno-regional | 200 | registro-sindical |
 
-## redirige (4)
+## redirige (3)
 
 | URL | Detalle | Fichas |
 |---|---|---|
 | https://busquedas.elperuano.pe/normaslegales/ley-del-regimen-laboral-agrario-y-de-incentivos-para-el-sect-ley-n-31110-1916568-7/ | 200 -> https://busquedas.elperuano.pe/dispositivo/NL/1916568-7 | agrario-readmision-temporada, ley-31110 |
-| https://aplicativosweb2.sunafil.gob.pe/si.denunciasVirtuales | 206 -> https://aplicativosweb10.sunafil.gob.pe/denunciavirtual-app/ | sunafil-denuncia-virtual |
 | https://apps2.defensoria.gob.pe/sidPublic/ | 200 -> https://apps2.defensoria.gob.pe/sidPublic/FormularioVirtualController | defensoria-del-pueblo-queja |
 | https://aplicativosweb6.sunafil.gob.pe/si.verificacionPlanillaElectronica | 200 -> https://aplicativosweb6.sunafil.gob.pe/si.verificacionPlanillaElectronica/timeout | sunafil-verifica-planilla |

@@ -3,32 +3,35 @@
 <head>
 {{CABEZA}}
 </head>
-<body>
+<body class="pagina-inicio">
 {{CABECERA}}
 <main id="principal">
   <section class="portada" aria-labelledby="h-portada">
     <div class="ancho">
-      <h1 id="h-portada">¿Problemas en el trabajo?</h1>
-      <p class="frase">Conoce tu derecho, el plazo que tienes y dónde reclamar.</p>
-      <form id="form" role="search" autocomplete="off" action="derechos/index.html">
-        <label for="q" class="solo-lector">Escribe lo que te pasó</label>
-        <div class="buscador">
-          <input id="q" type="search" class="caja" placeholder="Ej.: me botaron" aria-describedby="ayuda-q" enterkeyhint="search" maxlength="200">
-          <button type="submit">Buscar</button>
-        </div>
-        <p id="ayuda-q" class="ayuda">No pongas tu nombre ni el de tu empresa. Lo que escribes no sale de tu celular.</p>
-        <details id="afinar" class="afinar">
-          <summary>Filtrar por tema o tipo de trabajo</summary>
-          <div class="campos">
-            <div><label for="tema">Tema</label>
-              <select id="tema"><option value="">Cualquier tema</option></select></div>
-            <div><label for="regimen">Tipo de trabajo (régimen)</label>
-              <select id="regimen"><option value="">No sé / cualquiera</option></select></div>
+      <div class="portada-texto">
+        <h1 id="h-portada">¿Qué te pasó en el trabajo?</h1>
+        <p class="frase">Cuéntalo con tus palabras. Te decimos qué derecho tienes, cuánto tiempo te queda y a dónde ir.</p>
+        <form id="form" role="search" autocomplete="off" action="derechos/index.html">
+          <label for="q" class="solo-lector">Escribe lo que te pasó</label>
+          <div class="buscador">
+            <input id="q" type="search" class="caja" placeholder="Ej.: me botaron sin carta" aria-describedby="ayuda-q" enterkeyhint="search" maxlength="200">
+            <button type="submit">Buscar</button>
           </div>
-          <button type="button" id="limpiar" class="secundario">Limpiar</button>
-        </details>
-      </form>
-      <noscript><p class="ayuda">Sin JavaScript no funciona el buscador. Elige tu situación abajo.</p></noscript>
+          <p id="ayuda-q" class="ayuda">No pongas nombres. Lo que escribes no sale de tu celular. Esta página no es del Estado.</p>
+          <details id="afinar" class="afinar">
+            <summary>Filtrar por tema o tipo de trabajo</summary>
+            <div class="campos">
+              <div><label for="tema">Tema</label>
+                <select id="tema"><option value="">Cualquier tema</option></select></div>
+              <div><label for="regimen">Tipo de trabajo</label>
+                <select id="regimen"><option value="">No sé / cualquiera</option></select></div>
+            </div>
+            <button type="button" id="limpiar" class="secundario">Limpiar</button>
+          </details>
+        </form>
+        <noscript><p class="ayuda">Sin JavaScript no funciona el buscador. Elige tu situación abajo.</p></noscript>
+      </div>
+      <img class="gente" src="gente.svg" width="640" height="440" alt="">
     </div>
   </section>
 
@@ -41,14 +44,15 @@
       <button type="button" id="copiar-enlace" class="enlace">Copiar enlace de esta búsqueda</button>
       <span id="copiado" role="status" aria-live="polite"></span>
     </div>
+  </div>
 
-    <div id="inicio">
-      <section aria-labelledby="h-situaciones">
+  <div id="inicio">
+    <section class="ancho situaciones" aria-labelledby="h-situaciones">
 {{SITUACIONES}}
-      </section>
+    </section>
+{{COMO}}
 {{URGENTE}}
-{{ACCESOS}}
-    </div>
+{{CASOS}}
   </div>
 </main>
 {{PIE}}

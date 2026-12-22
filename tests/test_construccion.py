@@ -104,7 +104,10 @@ class Construccion(unittest.TestCase):
                     self.assertFalse(a.get("src", "http").startswith(("http", "//")), p.name)
                 if tag == "link" and a.get("rel") != "canonical":
                     self.assertFalse(a["href"].startswith(("http", "//")), p.name)
-                self.assertNotIn(tag, ("img", "iframe", "style"), p.name)
+                self.assertNotIn(tag, ("iframe", "style"), p.name)
+                if tag == "img":
+                    self.assertIn("alt", a, p.name)
+                    self.assertFalse(a["src"].startswith(("http", "//")), p.name)
                 self.assertFalse([k for k in a if k == "style" or k.startswith("on")], f"{p.name} {tag}")
                 if tag == "a" and a["href"].startswith("http"):
                     self.assertEqual(a.get("rel"), "noopener noreferrer", p.name)
@@ -121,7 +124,7 @@ class Construccion(unittest.TestCase):
                     continue
                 ruta, _, ancla = ref.partition("#")
                 ruta, _, version = ruta.partition("?")
-                if ruta.endswith((".css", ".js")):
+                if ruta.endswith((".css", ".js", ".svg")):
                     self.assertRegex(version, r"^v=[0-9a-f]{10}$", f"{p.name}: {ref} sin versión")
                 if ruta.startswith("/"):
                     self.assertTrue(ruta.startswith(base), ref)
@@ -131,7 +134,10 @@ class Construccion(unittest.TestCase):
                 if destino.is_dir():
                     destino = destino / "index.html"
                 self.assertTrue(destino.exists(), f"{p.name}: {ref}")
-                if ancla:
+                # #caso=<guía> es una orden para el asistente, no un ancla
+                if ancla.startswith("caso="):
+                    self.assertTrue((self.out / "derechos" / f"{ancla[5:]}.html").exists(), ref)
+                elif ancla:
                     clave = next(k for k in ids if k.resolve() == destino.resolve())
                     self.assertIn(ancla, ids[clave], f"{p.name}: {ref}")
 

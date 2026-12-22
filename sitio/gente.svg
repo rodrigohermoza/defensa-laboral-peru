@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img">
+  <g font-family="ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" font-size="25" fill="#2a1238">
+    <path d="M42 22h178a24 24 0 0 1 24 24v32a24 24 0 0 1-24 24h-58l-14 26-10-26H42a24 24 0 0 1-24-24V46a24 24 0 0 1 24-24z" fill="#fff"/>
+    <text x="131" y="71" text-anchor="middle">Me botaron</text>
+    <path d="M314 60h224a24 24 0 0 1 24 24v32a24 24 0 0 1-24 24H352l-22 26 0-26h-16a24 24 0 0 1-24-24V84a24 24 0 0 1 24-24z" fill="#2a1238"/>
+    <text x="426" y="109" text-anchor="middle" fill="#fff">No me pagan</text>
+  </g>
+  <!-- trabajadora de cocina, atrás -->
+  <g>
+    <path d="M236 440c0-86 34-124 90-124s90 38 90 124z" fill="#fff"/>
+    <path d="M326 316c56 0 90 38 90 124h-52c4-60-6-104-38-124z" fill="#ead9e4"/>
+    <path d="M284 440v-72h84v72z" fill="#6a1b78"/>
+    <path d="M296 322l8 46M356 322l-8 46" stroke="#6a1b78" stroke-width="9"/>
+    <path d="M304 284h44v38c0 12-10 20-22 20s-22-8-22-20z" fill="#a9653f"/>
+    <path d="M272 236c0-40 22-62 54-62s54 22 54 62c0 34-6 60-14 74h-80c-8-14-14-40-14-74z" fill="#2b1720"/>
+    <path d="M284 236c0-28 16-44 42-44s42 16 42 44c0 36-18 64-42 64s-42-28-42-64z" fill="#c17a4e"/>
+    <path d="M282 232c14-4 30-14 38-30 8 14 28 24 50 28 0-32-16-50-44-50s-44 18-44 52z" fill="#2b1720"/>
+    <path d="M276 206c-10-34 18-54 50-54s60 20 50 54c-30-12-70-12-100 0z" fill="#ffd54a"/>
+    <path d="M276 206c30-12 70-12 100 0l-1 9c-30-11-68-11-98 0z" fill="#e0ac1c"/>
+    <path d="M306 246v5M346 246v5" stroke="#2b1720" stroke-width="6" stroke-linecap="round"/>
+    <path d="M314 274c8 6 16 6 24 0" stroke="#2b1720" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- obrero -->
+  <g>
+    <path d="M28 440c0-92 40-134 108-134s108 42 108 134z" fill="#00877c"/>
+    <path d="M136 306c68 0 108 42 108 134h-60c4-68-10-114-48-134z" fill="#006a63"/>
+    <path d="M82 322l20 118M190 322l-20 118" stroke="#ffd54a" stroke-width="16"/>
+    <path d="M78 392h116" stroke="#ffd54a" stroke-width="16"/>
+    <path d="M110 270h52v40c0 14-12 24-26 24s-26-10-26-24z" fill="#8a4d30"/>
+    <path d="M86 216h100v18c0 42-20 70-50 70s-50-28-50-70z" fill="#a9653f"/>
+    <path d="M78 218c0-40 24-64 58-64s58 24 58 64z" fill="#fff"/>
+    <path d="M136 154c34 0 58 24 58 64h-30c0-30-8-52-28-64z" fill="#ead9e4"/>
+    <path d="M126 150h20v50h-20z" fill="#fff"/>
+    <path d="M66 214h140a8 8 0 0 1 0 16H66a8 8 0 0 1 0-16z" fill="#fff"/>
+    <path d="M206 214a8 8 0 0 1 0 16H66a8 8 0 0 1-8-8c50 4 110 2 148-8z" fill="#ead9e4"/>
+    <path d="M114 248v5M158 248v5" stroke="#2b1720" stroke-width="6" stroke-linecap="round"/>
+    <path d="M118 268c8-7 28-7 36 0" stroke="#2b1720" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M126 283h20" stroke="#2b1720" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- enfermera -->
+  <g>
+    <path d="M404 440c0-90 38-130 102-130s102 40 102 130z" fill="#8fd3ea"/>
+    <path d="M506 310c64 0 102 40 102 130h-56c4-66-10-112-46-130z" fill="#66b8d4"/>
+    <path d="M476 312l30 44 30-44z" fill="#fff"/>
+    <path d="M482 274h48v36l-24 34-24-34z" fill="#8a4d30"/>
+    <circle cx="556" cy="196" r="26" fill="#1f1118"/>
+    <path d="M450 232c0-42 22-66 56-66s56 24 56 66c0 40-24 70-56 70s-56-30-56-70z" fill="#1f1118"/>
+    <path d="M460 236c0-30 18-48 46-48s46 18 46 48c0 38-20 66-46 66s-46-28-46-66z" fill="#a9653f"/>
+    <path d="M458 230c30 2 66-10 78-36 12 8 18 20 18 38 6-46-16-68-48-68s-54 24-48 66z" fill="#1f1118"/>
+    <path d="M466 240h30v16h-30zM514 240h30v16h-30z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M496 246h18" stroke="#fff" stroke-width="4"/>
+    <path d="M481 246v5M529 246v5" stroke="#1f1118" stroke-width="5" stroke-linecap="round"/>
+    <path d="M494 278c8 6 16 6 24 0" stroke="#1f1118" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M556 372h28v34h-28z" fill="#fff"/><path d="M562 382h16M562 392h10" stroke="#6a1b78" stroke-width="4"/>
+  </g>
+</svg>

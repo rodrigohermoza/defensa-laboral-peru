@@ -410,7 +410,9 @@
       "hostilidad laboral"
     ],
     "me trasladaron": [
-      "hostilidad laboral"
+      "hostilidad",
+      "traslado",
+      "trasladaron"
     ],
     "me bajaron el sueldo": [
       "remuneraciones",
@@ -619,6 +621,74 @@
     ],
     "jornal": [
       "construccion civil"
+    ],
+    "me suspendieron": [
+      "suspension",
+      "remuneraciones"
+    ],
+    "me descuentan": [
+      "descuentos",
+      "remuneraciones",
+      "me descontaron"
+    ],
+    "dormir en": [
+      "pernoctar",
+      "hostilidad"
+    ],
+    "sin hacer nada": [
+      "hostilidad",
+      "ocupacion efectiva"
+    ],
+    "no me asignan tareas": [
+      "hostilidad",
+      "ocupacion efectiva"
+    ],
+    "no me dan tareas": [
+      "hostilidad",
+      "ocupacion efectiva"
+    ],
+    "no me dan funciones": [
+      "hostilidad",
+      "ocupacion efectiva"
+    ],
+    "cambiaron de sede": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "cambio de sede": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "me mandaron a otra ciudad": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "me mandaron a otra sede": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "me quieren trasladar": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "me cambiaron de local": [
+      "hostilidad",
+      "traslado",
+      "trasladaron"
+    ],
+    "soy cas": [
+      "sector publico",
+      "contrato administrativo de servicios",
+      "trabajo para el estado"
+    ],
+    "hacen trabajar de mas": [
+      "horas extras",
+      "jornada"
     ]
   },
   "excepto": {

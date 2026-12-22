@@ -115,7 +115,7 @@
         "oficial": true
       }
     ],
-    "advertencia": "Debes comunicar por escrito el banco o caja elegido hasta el 30 de abril o el 31 de octubre (art. 23). La Ley 32322 permite retirar el 100% de la CTS depositada solo hasta el 31-12-2026; al 21-12-2026 no se halló una prórroga publicada. También hay retiro total por enfermedad terminal o cáncer (D.S. 007-2025-TR). En MYPE y agrario las reglas de CTS son distintas.",
+    "advertencia": "Debes comunicar por escrito el banco o caja elegido hasta el 30 de abril o el 31 de octubre (art. 23). La Ley 32322 permite retirar el 100% de la CTS depositada solo hasta el 31-12-2026; al 22-12-2026 no se halló una prórroga publicada. También hay retiro total por enfermedad terminal o cáncer (D.S. 007-2025-TR). En MYPE y agrario las reglas de CTS son distintas.",
     "verificado": "2026-12-21"
   },
   {
@@ -534,7 +534,31 @@
         "oficial": true
       }
     ],
-    "advertencia": "Al 21-12-2026 no se halló prórroga publicada. Sin prórroga, desde 2027 vuelve el retiro máximo de 50%. Hay un proyecto para ampliarlo hasta 2028, sin aprobar.",
+    "advertencia": "Al 22-12-2026 no se halló prórroga publicada. Sin prórroga, desde 2027 vuelve el retiro máximo de 50%. Hay un proyecto para ampliarlo hasta 2028, sin aprobar.",
     "verificado": "2026-12-21"
+  },
+  {
+    "id": "demandar-al-estado",
+    "titulo": "Demandar una decisión de una entidad del Estado",
+    "plazo": "3 meses",
+    "desde_cuando": "Desde que conociste la decisión o te la notificaron, lo que ocurra primero",
+    "temas": [
+      "despido",
+      "contratos-temporales"
+    ],
+    "regimenes": [
+      "cas",
+      "publico"
+    ],
+    "base_legal": "TUO de la Ley 27584 (D.S. 011-2019-JUS), arts. 4, 18 y 19",
+    "enlaces": [
+      {
+        "titulo": "TUO de la Ley 27584 en El Peruano (D.S. 011-2019-JUS)",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/1766381-1",
+        "oficial": true
+      }
+    ],
+    "advertencia": "Antes debes terminar el reclamo dentro del Estado, salvo excepciones. Algunos casos van por la vía laboral y pueden tener otro plazo. No esperes: consulta a un abogado apenas te notifiquen.",
+    "verificado": "2026-12-22"
   }
 ]

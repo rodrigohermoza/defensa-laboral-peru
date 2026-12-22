@@ -85,3 +85,12 @@ Lista de {`id`, `pregunta`, `respuesta`, `fuentes` [{`id`, `articulo`}], `verifi
 
 ## Regla de oro
 Nada de memoria: cada número, fecha, criterio y plazo sale de una página que se abrió. Si no se pudo abrir, `verificado: null` y se explica en `notas`. Menos fichas y seguras antes que muchas y dudosas.
+
+## Campos agregados el 2026-12-22
+**resoluciones.json** (opcionales): `pregunta` (≤80, como la haría un trabajador), `respuesta` (≤170, empieza con "Sí.", "No." o "Depende."), `te_sirve` (≤200), `normas` y `guias` (ids), `frases` (cómo lo diría la gente; entran al buscador).
+
+**canales.json** (opcionales): `resumen` (≤110), `gratis` (true, false o null si la fuente no lo dice), `modo` [internet, telefono, presencial], `ten_a_mano`, `no_sirve_para` (≤140), `si_no_responden`, `seguimiento` (URL para ver el estado). `pasos` acepta textos o {`titulo`, `detalle`}.
+
+**rutas.json**: qué canales mostrar y en qué orden según guía y tipo de empleador (`privado`, `micro`, `estado`, `hogar`). `por_defecto` más `excepciones` por guía; `si_ya_no` cambia la ruta de quien ya salió; `sustituir.micro` cambia SUNAFIL por el gobierno regional. `scripts/denunciar.py` lo valida: un despido nunca empieza por una denuncia.
+
+**Calculado al construir** (`nucleo.relacionar`, en `datos/indice.json`): `casos` de cada guía y norma, `relacionadas` y `guias` de cada resolución.

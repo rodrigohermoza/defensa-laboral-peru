@@ -49,8 +49,10 @@ def main(argv=None):
     if a.limite > 0:
         res = res[:a.limite]
 
+    dudosa = nucleo.dudosa(docs, a.consulta, cfg)
     if a.json:
         salida = {
+            "parece_no_laboral": dudosa,
             "consulta": a.consulta,
             "filtros": {"tema": a.tema, "regimen": a.regimen, "clase": a.clase},
             "aviso": nucleo.AVISO,
@@ -62,6 +64,8 @@ def main(argv=None):
 
     print(f"# Resultados para: {a.consulta or '(solo filtros)'}")
     print(f"\n> {nucleo.AVISO}\n")
+    if dudosa:
+        print("Ojo: la consulta no parece un problema de trabajo. Si lo es, prueba con otras palabras.\n")
     if not res:
         print("Sin resultados. Prueba con otras palabras o quita filtros.")
         return 0

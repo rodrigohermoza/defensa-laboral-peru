@@ -1,11 +1,11 @@
 # Retomar
 
-**Última actualización:** 2026-12-21 (sesión 2). Leer primero `../CLAUDE.md`.
+**Última actualización:** 2026-12-22 (sesión 3). Leer primero `../CLAUDE.md`.
 
 ## Estado
-- **Página:** https://rodrigohermoza.github.io/defensa-laboral-peru/ . Cada push a `main` prueba, construye y publica. La versión 2 está publicada desde el 2026-12-21.
-- 143 fichas: 20 guías, 39 normas, 23 plazos, 35 resoluciones y 26 canales. Además, 10 preguntas y una comparación por tipo de trabajo.
-- 46 pruebas; 166 enlaces revisados el 2026-12-21.
+- **Página:** https://rodrigohermoza.github.io/defensa-laboral-peru/ . Cada push a `main` prueba, construye y publica. La versión 3 está publicada desde el 2026-12-22.
+- 159 fichas: 20 guías, 40 normas, 24 plazos, 49 resoluciones y 26 canales. Además, 10 preguntas, una comparación por tipo de trabajo y las rutas de denuncia.
+- 61 pruebas; 193 enlaces revisados el 2026-12-22.
 - Ningún abogado ha revisado el contenido.
 
 ## Próximos pasos
@@ -15,7 +15,7 @@ Lista completa en `07-pendientes.md`. Lo que tiene fecha:
 
 ## Cómo trabajar
 - Tras cada push, comprobar con `gh run list --limit 1` que la publicación terminó bien. Si falla solo el último paso, `gh run rerun ID` (P-12).
-- Las guías citan fichas por id: primero la ficha verificada, después la guía. Diseño en `09-diseno.md`.
+- Las guías citan fichas por id: primero la ficha verificada, después la guía. Una guía nueva va también en `GRUPOS` (`scripts/paginas.py`) y, si su ruta es distinta, en `rutas.json`. Diseño en `09-diseno.md`.
 - Editar `data/manual/*.json` → `make probar` → `make construir` → `make ver`.
 - Tras agregar enlaces: `make enlaces`.
 

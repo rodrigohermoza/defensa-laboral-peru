@@ -20,3 +20,7 @@
 | D-16 | 2026-12-21 | Lo escrito en el buscador ya no queda en la dirección ni en el historial; "Copiar enlace" lo arma al pedirlo | En un equipo compartido, otra persona podría verlo |
 | D-17 | 2026-12-21 | Amarillo de casco, tinta y azul petróleo | Se distingue de los portales del Estado y resalta los plazos |
 | D-18 | 2026-12-21 | Las guías pesan 175% en el buscador y se muestran 3 resultados por clase | Lo primero es qué hacer; antes una búsqueda llegaba a 18 000 px de alto en el celular |
+| D-19 | 2026-12-22 | Nueva imagen: globos de diálogo, coral y berenjena, ilustración propia. Reemplaza a D-17 | El autor la veía gubernamental. La página habla con las palabras de la gente |
+| D-20 | 2026-12-22 | Asistente de tres preguntas que da una sola ruta; los 26 canales quedan plegados debajo | Ver todos los canales a la vez no decía por dónde empezar |
+| D-21 | 2026-12-22 | Borrador de denuncia que se arma en la página y se copia a mano | Escribir es la parte difícil; así nada se envía ni se guarda |
+| D-22 | 2026-12-22 | Cada resolución se presenta como pregunta y respuesta, con página propia, y se relaciona con guías y leyes | Un número de resolución no le dice nada a un trabajador |

@@ -36,6 +36,8 @@ ESPECIFICACION = {
         "temas": ("temas", True), "regimenes": ("regimenes", True),
         "palabras_clave": ("lista_texto", False), "estado": ("enum:estados", True),
         "enlaces": ("enlaces", True), "verificado": ("fecha?", True), "notas": ("texto?", False),
+        "pregunta": ("max:80?", False), "respuesta": ("respuesta?", False), "te_sirve": ("max:200?", False),
+        "normas": ("ids?", False), "guias": ("ids?", False), "frases": ("lista_texto?", False),
     },
     "canales": {
         "id": ("id", True), "nombre": ("texto", True), "entidad": ("texto", True),
@@ -43,7 +45,9 @@ ESPECIFICACION = {
         "requisitos": ("lista_texto", False), "telefono": ("texto?", False),
         "enlaces": ("enlaces", True), "temas": ("temas", True),
         "verificado": ("fecha?", True), "notas": ("texto?", False),
-        "pasos": ("lista_texto?", False), "enlace_directo": ("url?", False), "accion": ("texto?", False),
+        "pasos": ("pasos_canal?", False), "resumen": ("max:110?", False), "gratis": ("bool?", False),
+        "modo": ("varios:modo?", False), "ten_a_mano": ("lista_texto?", False), "no_sirve_para": ("max:140?", False),
+        "si_no_responden": ("texto?", False), "seguimiento": ("url?", False), "enlace_directo": ("url?", False), "accion": ("texto?", False),
         "horario": ("texto?", False), "que_pasa_despues": ("texto?", False),
         "publico": ("varios:publico?", False), "necesidad": ("varios:necesidad?", False),
     },
@@ -64,7 +68,7 @@ ESPECIFICACION = {
     },
 }
 
-LISTAS = {"publico": ("privado", "estado", "hogar", "todos"),
+LISTAS = {"modo": ("internet", "telefono", "presencial"), "publico": ("privado", "estado", "hogar", "todos"),
           "necesidad": ("denunciar", "demandar", "orientacion", "acoso", "seguro-pension", "averiguar", "urgente")}
 # campo de una guía -> archivo donde deben estar los ids
 REFERENCIAS = {"plazos": "plazos", "canales": "canales", "normas": "normas",
@@ -123,6 +127,16 @@ def chequear(tipo, v, et, hoy):
         return None if isinstance(v, str) and RE_ID.match(v) else "id inválido: minúsculas, números y guiones"
     if base == "texto":
         return None if _texto(v) else "debe ser un texto no vacío"
+    if base.startswith("max:"):
+        largo = int(base[4:])
+        if not _texto(v):
+            return "debe ser un texto no vacío"
+        return None if len(v) <= largo else f"tiene {len(v)} caracteres y el máximo es {largo}"
+    if base == "respuesta":
+        msg = chequear("max:170", v, et, hoy)
+        if msg:
+            return msg
+        return None if re.match(r"(Sí|No|Depende)\.( |$)", v) else "debe empezar con 'Sí.', 'No.' o 'Depende.'"
     if base == "fecha":
         return _fecha(v, hoy)
     if base == "bool":
@@ -159,6 +173,10 @@ def chequear(tipo, v, et, hoy):
         ok = isinstance(v, list) and v and all(
             isinstance(p, dict) and _texto(p.get("titulo")) and _texto(p.get("detalle")) for p in v)
         return None if ok else "debe ser una lista de {titulo, detalle}"
+    if base == "pasos_canal":
+        ok = isinstance(v, list) and v and all(_texto(p) or (
+            isinstance(p, dict) and _texto(p.get("titulo")) and _texto(p.get("detalle"))) for p in v)
+        return None if ok else "debe ser una lista de textos o de {titulo, detalle}"
     if base == "lista_texto":
         ok = isinstance(v, list) and all(_texto(x) for x in v)
         return None if ok else "debe ser una lista de textos no vacíos"
@@ -227,6 +245,7 @@ def validar(datos, et, hoy=None):
             if isinstance(enl, list) and enl and not any(isinstance(e, dict) and e.get("oficial") for e in enl):
                 avisos.append(f"{donde}: ningún enlace oficial")
     _validar_referencias(datos, errores)
+    _validar_resoluciones(datos, errores)
     _validar_extras(datos, et, hoy, errores, avisos)
     if sin_verificar:
         avisos.append(f"{sin_verificar} ficha(s) con verificado=null (se mostrarán como sin verificar)")
@@ -266,6 +285,19 @@ def _validar_referencias(datos, errores):
         for d in g.get("derechos") or []:
             if isinstance(d, dict):
                 _revisar_fuentes(d.get("fuentes") or [], citables, donde, errores)
+
+
+def _validar_resoluciones(datos, errores):
+    for i, r in enumerate(datos.get("resoluciones") or []):
+        if not isinstance(r, dict):
+            continue
+        for campo in ("normas", "guias"):
+            v = r.get(campo)
+            if v is None or chequear("ids", v, None, None):
+                continue
+            existen = _ids(datos, campo)
+            errores += [f"resoluciones.json[{i}] (id={r.get('id')}): '{campo}' cita '{x}', que no está en {campo}.json"
+                        for x in v if x not in existen]
 
 
 def _validar_extras(datos, et, hoy, errores, avisos):
@@ -395,6 +427,7 @@ Datos generados el {generado}. Fichas: {cuenta['normas']} normas, {cuenta['resol
 ## Dónde está cada cosa (rutas relativas a la carpeta donde está este archivo)
 - datos/indice.json: todo unido. Objeto con `generado`, `aviso` y `registros` (lista). Cada registro trae `clase`: guia, plazo, canal, norma o resolucion.
 - datos/normas.json, datos/resoluciones.json, datos/plazos.json, datos/canales.json, datos/guias.json: un archivo por clase.
+- datos/rutas.json: por guía y tipo de empleador (privado, micro, estado, hogar), a qué canales ir y en qué orden, si sigue trabajando ahí (`si`) o no (`no`).
 - datos/preguntas.json (preguntas frecuentes) y datos/comparacion.json (derechos según el tipo de trabajo).
 - derechos/index.html, derechos/<id>.html (una guía por problema) y denunciar.html (dónde y cómo): HTML legible sin JavaScript.
 - temas/index.md y temas/<tema>.md: un Markdown por tema, legible sin JavaScript.
@@ -404,9 +437,10 @@ Datos generados el {generado}. Fichas: {cuenta['normas']} normas, {cuenta['resol
 ## Esquema breve
 Todos: `id`, `temas` (lista cerrada), `enlaces` [{{titulo, url, oficial}}], `verificado` (AAAA-MM-DD o null).
 - norma: tipo, numero, titulo, nombre_comun, fecha, regimenes, resumen, articulos [{{numero, que_dice}}], palabras_clave, estado, notas.
-- resolucion: numero, organo, asunto, criterio, precedente (true = observancia obligatoria), a_favor_de, regimenes, estado.
+- resolucion: numero, organo, asunto, criterio, precedente (true = observancia obligatoria), a_favor_de, regimenes, estado. Opcionales: pregunta, respuesta, te_sirve, normas, guias, frases.
+- Solo en datos/indice.json (calculado al construir): guia.casos (decisiones parecidas), resolucion.relacionadas y resolucion.guias, norma.casos y norma.guias.
 - plazo: titulo, plazo, desde_cuando, base_legal, regimenes, advertencia.
-- canal: nombre, entidad, para_que, cuando_usarlo, costo, requisitos, telefono, pasos, enlace_directo, accion, horario, que_pasa_despues, publico, necesidad.
+- canal: nombre, entidad, para_que, cuando_usarlo, costo, requisitos, telefono, pasos, enlace_directo, accion, horario, que_pasa_despues, publico, necesidad. Opcionales: resumen, gratis, modo, ten_a_mano, no_sirve_para, seguimiento. Cada paso es un texto o {{titulo, detalle}}.
 - guia: etiqueta, titulo, en_corto, alerta, derechos [{{texto, fuentes [{{id, articulo}}]}}], pasos, pruebas, plazos, canales, normas, resoluciones, relacionadas.
 
 Regímenes: {regs}.
@@ -454,6 +488,9 @@ def construir(datos, et, salida, sitio):
         lista = datos.get(archivo) or []
         escribir(salida / "datos" / f"{archivo}.json", volcar(lista))
         registros += [{"clase": clase, **r} for r in lista]
+    # Cada ficha del índice sabe con cuáles otras se relaciona (los JSON por clase quedan como se escribieron)
+    relaciones = nucleo.relacionar(datos)
+    registros = [{**r, **relaciones.get(r["id"], {})} for r in registros]
     escribir(salida / "datos" / "indice.json", volcar(
         {"generado": hoy, "aviso": nucleo.AVISO, "total": len(registros), "registros": registros}))
     for nombre, vacio in (("preguntas", []), ("comparacion", None)):
@@ -499,6 +536,10 @@ def main(argv=None):
     e2, a2 = validar(datos, et)
     errores += e2
     avisos += a2
+    if not errores and datos_dir.resolve() == nucleo.MANUAL.resolve():
+        import denunciar
+        errores += [f"rutas.json: {m}" for m in denunciar.validar(
+            denunciar.cargar_rutas(), {g["id"] for g in datos["guias"]}, datos["canales"])]
     for m in avisos:
         print(f"AVISO: {m}")
     if errores:

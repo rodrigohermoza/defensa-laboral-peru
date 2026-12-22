@@ -350,7 +350,7 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "Texto actualizado al 17-12-2025. Ley 32322 (9-05-2025): permite retirar el 100% de la CTS depositada solo hasta el 31-12-2026. Al 21-12-2026 no se halló prórroga publicada; hay un proyecto para ampliarlo hasta 2028, sin aprobar (prensa). D.S. 007-2025-TR (17-12-2025) amplía el retiro total por enfermedad terminal o cáncer. La fecha de publicación original no se confirmó."
+    "notas": "Texto actualizado al 17-12-2025. Ley 32322 (9-05-2025): permite retirar el 100% de la CTS depositada solo hasta el 31-12-2026. Al 22-12-2026 no se halló prórroga publicada; hay un proyecto para ampliarlo hasta 2028, sin aprobar (prensa). D.S. 007-2025-TR (17-12-2025) amplía el retiro total por enfermedad terminal o cáncer. La fecha de publicación original no se confirmó."
   },
   {
     "id": "ley-27735",
@@ -1180,7 +1180,7 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "Compilación al 27-05-2025. La Ley 32353 lo deja sin efecto solo cuando se publique su reglamento; al 21-12-2026 no se halló publicado, así que este TUO sigue aplicándose."
+    "notas": "Compilación al 27-05-2025. La Ley 32353 lo deja sin efecto solo cuando se publique su reglamento; al 22-12-2026 no se halló publicado, así que este TUO sigue aplicándose."
   },
   {
     "id": "ley-32353",
@@ -1243,7 +1243,7 @@
       }
     ],
     "verificado": "2026-12-21",
-    "notas": "Al 21-12-2026 no se halló publicado su reglamento (debía aprobarse en 70 días): según su disposición complementaria final novena, entra en vigencia al día siguiente de publicarse ese reglamento. Mientras tanto se aplica el TUO D.S. 013-2013-PRODUCE."
+    "notas": "Al 22-12-2026 no se halló publicado su reglamento (debía aprobarse en 70 días): según su disposición complementaria final novena, entra en vigencia al día siguiente de publicarse ese reglamento. Mientras tanto se aplica el TUO D.S. 013-2013-PRODUCE."
   },
   {
     "id": "ley-31047",
@@ -2140,5 +2140,51 @@
     ],
     "verificado": "2026-12-21",
     "notas": "Se abrió la guía oficial de SUNAFIL, no el texto del decreto. No entregar la boleta es infracción leve."
+  },
+  {
+    "id": "tuo-ley-27584",
+    "tipo": "decreto-supremo",
+    "numero": "Decreto Supremo N.° 011-2019-JUS",
+    "titulo": "TUO de la Ley N.° 27584, que regula el proceso contencioso administrativo",
+    "nombre_comun": "Ley del proceso contencioso administrativo",
+    "fecha": "2019-05-04",
+    "temas": [
+      "despido"
+    ],
+    "regimenes": [
+      "cas",
+      "publico"
+    ],
+    "resumen": "Regula cómo demandar ante un juez una decisión de una entidad del Estado, también las que afectan a su personal. En general hay tres meses para demandar y antes debes terminar el reclamo dentro del Estado.",
+    "articulos": [
+      {
+        "numero": "Art. 4",
+        "que_dice": "Se puede demandar, entre otras, las decisiones sobre el personal que trabaja para la administración pública."
+      },
+      {
+        "numero": "Art. 18",
+        "que_dice": "El plazo es de tres meses desde que conociste la decisión o te la notificaron, lo que ocurra primero."
+      },
+      {
+        "numero": "Art. 19",
+        "que_dice": "Antes de demandar debes agotar la vía administrativa. El art. 20 trae excepciones."
+      }
+    ],
+    "palabras_clave": [
+      "demandar al Estado",
+      "contencioso administrativo",
+      "demandar a la municipalidad",
+      "juicio contra una entidad pública"
+    ],
+    "estado": "vigente",
+    "enlaces": [
+      {
+        "titulo": "TUO de la Ley 27584 en El Peruano (D.S. 011-2019-JUS)",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/1766381-1",
+        "oficial": true
+      }
+    ],
+    "verificado": "2026-12-22",
+    "notas": "Se leyó el texto publicado en 2019; no se revisó si hubo cambios posteriores. Confirma con un abogado si tu caso va por esta vía o por la laboral."
   }
 ]

@@ -1,0 +1,877 @@
+{
+ "tipo_fijo": {
+  "estado-cas": "estado",
+  "trabajo-del-hogar": "hogar"
+ },
+ "emergencia": {
+  "canales": [
+   "linea-100",
+   "cud-1818-acoso-sexual",
+   "cud-1818-trata"
+  ],
+  "alerta_de_guia": "acoso-sexual"
+ },
+ "guia_estado": "estado-cas",
+ "estado_con_plazo_propio": [
+  "despido",
+  "contrato-temporal",
+  "hostilidad",
+  "estado-cas"
+ ],
+ "preguntas_si_sigue": [
+  "se-entera-mi-jefe",
+  "represalias"
+ ],
+ "preguntas_si_no": [
+  "ya-no-trabajo"
+ ],
+ "sustituir": {
+  "micro": {
+   "sunafil-denuncia-virtual": {
+    "id": "gobierno-regional-microempresa",
+    "por_que": "Porque si tu microempresa está en el listado regional, la inspecciona el gobierno regional"
+   }
+  }
+ },
+ "por_defecto": {
+  "privado": {
+   "borrador": "consulta",
+   "canales": [
+    {
+     "id": "consultas-laborales-0800",
+     "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+    },
+    {
+     "id": "sunafil-denuncia-virtual",
+     "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+    },
+    {
+     "id": "pj-demanda-laboral",
+     "por_que": "Porque un juez puede ordenar que te paguen"
+    }
+   ]
+  },
+  "estado": {
+   "borrador": "consulta",
+   "canales": [
+    {
+     "id": "servir-central-sector-publico",
+     "por_que": "Porque SERVIR atiende consultas y denuncias de quienes trabajan para el Estado"
+    },
+    {
+     "id": "servir-tribunal-apelacion",
+     "por_que": "Porque este tribunal revisa sanciones, ascensos y fin del trabajo en el Estado"
+    },
+    {
+     "id": "defensoria-del-pueblo-queja",
+     "por_que": "Porque recibe quejas cuando una entidad pública no respeta tus derechos"
+    }
+   ]
+  },
+  "hogar": {
+   "borrador": "consulta",
+   "canales": [
+    {
+     "id": "consultas-laborales-0800",
+     "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+    },
+    {
+     "id": "sunafil-denuncia-virtual",
+     "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+    },
+    {
+     "id": "pj-demanda-laboral",
+     "por_que": "Porque un juez puede ordenar que te paguen"
+    }
+   ]
+  }
+ },
+ "excepciones": {
+  "despido": {
+   "privado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "mtpe-patrocinio-judicial",
+      "por_que": "Porque un juez puede devolverte el puesto. Es abogado gratis, en Lima Metropolitana"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez es quien puede devolverte el puesto o ordenar que te indemnicen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez es quien puede devolverte el puesto o ordenar que te indemnicen"
+     }
+    ]
+   },
+   "estado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "servir-central-sector-publico",
+      "por_que": "Porque SERVIR atiende consultas y denuncias de quienes trabajan para el Estado"
+     },
+     {
+      "id": "servir-tribunal-apelacion",
+      "por_que": "Porque este tribunal revisa sanciones, ascensos y fin del trabajo en el Estado"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     }
+    ]
+   }
+  },
+  "sueldo-impago": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     }
+    ]
+   }
+  },
+  "liquidacion": {
+   "privado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "mtpe-asesorias-laborales",
+      "por_que": "Porque te ayudan gratis a calcular lo que te deben"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "mtpe-asesorias-laborales",
+      "por_que": "Porque te ayudan gratis a calcular lo que te deben"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "sin-planilla": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque mientras sigues ahí el inspector puede ir y ver cómo trabajas"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "mtpe-patrocinio-judicial",
+       "por_que": "Porque un juez puede reconocer que fuiste trabajador. Es abogado gratis, en Lima Metropolitana"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez puede ordenar que te paguen"
+      },
+      {
+       "id": "sunafil-denuncia-virtual",
+       "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+      }
+     ]
+    }
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "defensa-publica-alegra",
+       "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez puede ordenar que te paguen"
+      },
+      {
+       "id": "sunafil-denuncia-virtual",
+       "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+      }
+     ]
+    }
+   }
+  },
+  "horas-extras": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "hostilidad": {
+   "privado": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque antes de actuar conviene que te orienten: los plazos son cortos"
+     },
+     {
+      "id": "mtpe-patrocinio-judicial",
+      "por_que": "Porque un abogado del Ministerio puede llevar tu juicio gratis, en Lima Metropolitana"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     }
+    ]
+   }
+  },
+  "acoso-sexual": {
+   "privado": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "trabaja-sin-acoso",
+      "por_que": "Porque da orientación legal y psicológica gratis por acoso en el trabajo"
+     },
+     {
+      "id": "linea-100",
+      "por_que": "Porque atiende a toda hora si hay violencia o necesitas apoyo urgente"
+     },
+     {
+      "id": "cud-1818-acoso-sexual",
+      "por_que": "Porque si hay un delito, se denuncia aparte ante la Policía o la Fiscalía"
+     }
+    ]
+   },
+   "estado": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "servir-estado-sin-acoso",
+      "por_que": "Porque orienta ante acoso sexual en entidades del Estado"
+     },
+     {
+      "id": "linea-100",
+      "por_que": "Porque atiende a toda hora si hay violencia o necesitas apoyo urgente"
+     },
+     {
+      "id": "cud-1818-acoso-sexual",
+      "por_que": "Porque si hay un delito, se denuncia aparte ante la Policía o la Fiscalía"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "linea-1819",
+      "por_que": "Porque orienta ante hostigamiento sexual en el trabajo"
+     },
+     {
+      "id": "linea-100",
+      "por_que": "Porque atiende a toda hora si hay violencia o necesitas apoyo urgente"
+     },
+     {
+      "id": "cud-1818-acoso-sexual",
+      "por_que": "Porque si hay un delito, se denuncia aparte ante la Policía o la Fiscalía"
+     }
+    ]
+   }
+  },
+  "embarazo-y-licencias": {
+   "privado": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-patrocinio-judicial",
+      "por_que": "Porque un abogado del Ministerio puede llevar tu juicio gratis, en Lima Metropolitana"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "mtpe-patrocinio-judicial",
+       "por_que": "Porque un juez puede devolverte el puesto. Es abogado gratis, en Lima Metropolitana"
+      },
+      {
+       "id": "defensa-publica-alegra",
+       "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez es quien puede devolverte el puesto o ordenar que te indemnicen"
+      }
+     ]
+    }
+   },
+   "hogar": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "defensa-publica-alegra",
+       "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+      },
+      {
+       "id": "consultas-laborales-0800",
+       "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez es quien puede devolverte el puesto o ordenar que te indemnicen"
+      }
+     ]
+    }
+   },
+   "estado": {
+    "borrador": "carta",
+    "canales": [
+     {
+      "id": "servir-central-sector-publico",
+      "por_que": "Porque SERVIR atiende consultas y denuncias de quienes trabajan para el Estado"
+     },
+     {
+      "id": "servir-tribunal-apelacion",
+      "por_que": "Porque este tribunal revisa sanciones, ascensos y fin del trabajo en el Estado"
+     },
+     {
+      "id": "defensoria-del-pueblo-queja",
+      "por_que": "Porque recibe quejas cuando una entidad pública no respeta tus derechos"
+     }
+    ]
+   }
+  },
+  "accidente-y-seguridad": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     }
+    ]
+   },
+   "estado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "servir-central-sector-publico",
+      "por_que": "Porque SERVIR atiende consultas y denuncias de quienes trabajan para el Estado"
+     },
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "defensoria-del-pueblo-queja",
+      "por_que": "Porque recibe quejas cuando una entidad pública no respeta tus derechos"
+     }
+    ]
+   }
+  },
+  "contrato-temporal": {
+   "privado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque hay que ver si tu caso cuenta como despido: el plazo sería de 30 días"
+     },
+     {
+      "id": "mtpe-patrocinio-judicial",
+      "por_que": "Porque un abogado del Ministerio puede llevar tu juicio gratis, en Lima Metropolitana"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "mtpe-patrocinio-judicial",
+       "por_que": "Porque un juez puede devolverte el puesto. Es abogado gratis, en Lima Metropolitana"
+      },
+      {
+       "id": "defensa-publica-alegra",
+       "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez es quien puede devolverte el puesto o ordenar que te indemnicen"
+      }
+     ]
+    }
+   }
+  },
+  "gratificaciones-y-cts": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "vacaciones": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "afp-y-essalud": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "afp-aportes-reclamo",
+      "por_que": "Porque si estás en AFP, reclámale por los meses que faltan. Si estás en ONP, mira su ficha abajo"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     }
+    ]
+   },
+   "estado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "afp-aportes-reclamo",
+      "por_que": "Porque si estás en AFP, reclámale por los meses que faltan. Si estás en ONP, mira su ficha abajo"
+     },
+     {
+      "id": "onp-aportes",
+      "por_que": "Porque si estás en la ONP, aquí ves los meses que figuran a tu nombre"
+     }
+    ]
+   },
+   "hogar": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "essalud-acreditacion",
+      "por_que": "Porque primero conviene confirmar si tu seguro está activo"
+     },
+     {
+      "id": "onp-aportes",
+      "por_que": "Porque si estás en la ONP, aquí ves los meses que figuran a tu nombre"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     }
+    ]
+   }
+  },
+  "discriminacion": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "mtpe-patrocinio-judicial",
+      "por_que": "Porque un abogado del Ministerio puede llevar tu juicio gratis, en Lima Metropolitana"
+     }
+    ],
+    "si_ya_no": {
+     "borrador": "consulta",
+     "canales": [
+      {
+       "id": "mtpe-patrocinio-judicial",
+       "por_que": "Porque un abogado del Ministerio puede llevar tu juicio gratis, en Lima Metropolitana"
+      },
+      {
+       "id": "consultas-laborales-0800",
+       "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+      },
+      {
+       "id": "pj-demanda-laboral",
+       "por_que": "Porque un juez puede ordenar que te paguen"
+      }
+     ]
+    }
+   },
+   "hogar": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     }
+    ]
+   }
+  },
+  "trabajo-del-hogar": {
+   "hogar": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias de quienes trabajan en una casa"
+     },
+     {
+      "id": "defensa-publica-alegra",
+      "por_que": "Porque da abogado gratis si no tienes recursos para pagar uno"
+     }
+    ]
+   }
+  },
+  "tercerizacion": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "practicantes": {
+   "privado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "pj-demanda-laboral",
+      "por_que": "Porque un juez puede ordenar que te paguen"
+     }
+    ]
+   }
+  },
+  "sindicato": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL recibe denuncias por actos antisindicales"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     },
+     {
+      "id": "registro-sindical",
+      "por_que": "Porque registrar tu sindicato deja constancia de la organización"
+     }
+    ]
+   },
+   "estado": {
+    "borrador": "consulta",
+    "canales": [
+     {
+      "id": "servir-central-sector-publico",
+      "por_que": "Porque SERVIR atiende consultas y denuncias de quienes trabajan para el Estado"
+     },
+     {
+      "id": "defensoria-del-pueblo-queja",
+      "por_que": "Porque recibe quejas cuando una entidad pública no respeta tus derechos"
+     },
+     {
+      "id": "registro-sindical",
+      "por_que": "Porque registrar tu sindicato deja constancia de la organización"
+     }
+    ]
+   }
+  },
+  "construccion-civil": {
+   "privado": {
+    "borrador": "denuncia",
+    "canales": [
+     {
+      "id": "sunafil-denuncia-virtual",
+      "por_que": "Porque SUNAFIL puede revisar a la empresa, ordenarle que corrija y multarla"
+     },
+     {
+      "id": "mtpe-conciliacion",
+      "por_que": "Porque el Ministerio de Trabajo busca un acuerdo gratis, sin ir a juicio"
+     },
+     {
+      "id": "consultas-laborales-0800",
+      "por_que": "Porque te orientan gratis por teléfono antes de que decidas qué hacer"
+     }
+    ]
+   }
+  }
+ }
+}

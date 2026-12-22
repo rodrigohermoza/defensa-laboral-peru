@@ -2,7 +2,7 @@
   {
     "id": "se-entera-mi-jefe",
     "pregunta": "¿Mi jefe sabrá que lo denuncié?",
-    "respuesta": "La denuncia pide tus datos, pero la inspección debe mantener en reserva tu identidad y la existencia de la denuncia. Pide la reserva al presentarla. En un juicio, en cambio, tu nombre sí aparece.",
+    "respuesta": "La denuncia ante SUNAFIL es confidencial. Pero si es por hostilidad, accidente o discriminación, o si ya no trabajas ahí, te piden permiso para revelar tu nombre y poder investigar. En un juicio tu nombre sí aparece.",
     "fuentes": [
       {
         "id": "ds-019-2006-tr",
@@ -13,7 +13,7 @@
         "articulo": null
       }
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-22"
   },
   {
     "id": "denunciar-o-demandar",

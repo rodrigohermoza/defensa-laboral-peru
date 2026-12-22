@@ -152,8 +152,15 @@ def titulo_de(r):
     return r["titulo"]
 
 
+def claves_de(r):
+    """palabras_clave y frases: las dos son "como lo diría una persona"."""
+    return [*(r.get("palabras_clave") or []), *(r.get("frases") or [])]
+
+
 def _texto_campo(r, campo, cfg):
-    v = r.get(campo)
+    if campo == "resumen" and r.get("para_que"):
+        return ""  # el resumen de un canal repite su para_que
+    v = claves_de(r) if campo == "palabras_clave" else r.get(campo)
     if v is None:
         return ""
     if campo == "temas":
@@ -182,7 +189,7 @@ def preparar_docs(registros, cfg):
             t = tokens(texto, cfg)
             if t:
                 tok[campo] = set(t)
-        frases = [tokens(k, cfg) for k in (r.get("palabras_clave") or [])]
+        frases = [tokens(k, cfg) for k in claves_de(r)]
         todos = set().union(*tok.values()) if tok else set()
         docs.append({"reg": r, "tok": tok, "todos": todos, "frases": [f for f in frases if f]})
     for clave in cfg["claves"]:
@@ -245,6 +252,24 @@ def _puntuar(d, term, propios, rareza, cfg):
     return total
 
 
+# Campos que dicen de qué trata una ficha
+CAMPOS_FUERTES = ("palabras_clave", "etiqueta", "titulo", "nombre", "nombre_comun", "pregunta", "temas", "asunto")
+
+
+def dudosa(docs, consulta, cfg):
+    """True si la consulta parece no ser de trabajo: no activa sinónimos, nada puntúa alto y la mitad o más de sus
+    palabras no nombran nada de lo que tratan las fichas. No cambia los resultados: solo avisa."""
+    term, propios = terminos(consulta, cfg)
+    if not propios or any(p < 100 for p in term.values()):
+        return False
+    # Si algo coincidió con fuerza, se le cree
+    if any(p >= cfg["pesos"]["dudosa_tope"] for p, _ in buscar(docs, consulta, cfg)):
+        return False
+    hallados = sum(1 for t in propios
+                   if any(c in d["tok"] and _esta(t, d["tok"][c]) for d in docs for c in CAMPOS_FUERTES))
+    return 2 * hallados <= len(propios)
+
+
 def buscar(docs, consulta, cfg, tema=None, regimen=None, clase=None):
     """Devuelve [(puntaje, registro)] ordenado por puntaje, clase e id."""
     term, propios = terminos(consulta, cfg)
@@ -276,6 +301,99 @@ def buscar(docs, consulta, cfg, tema=None, regimen=None, clase=None):
         salida = [(p, r) for p, r in salida
                   if p * 100 >= mejor[r["clase"]] * pct and p * 100 >= tope * pct_total]
     salida.sort(key=lambda x: (-x[0], CLASES.index(x[1]["clase"]), x[1]["id"]))
+    return salida
+
+
+# ---------- relaciones (se calculan al construir) ----------
+
+# Tema de procedimiento: casi todo lo toca, así que no sirve para decir que dos cosas se parecen
+TEMAS_GENERICOS = frozenset({"inspeccion-y-denuncia"})
+MAX_CASOS = 6
+# Los que entran solo por compartir tema rellenan hasta aquí, no más
+MAX_CASOS_POR_TEMA = 3
+MAX_PARECIDAS = 3
+
+
+def _unicos(lista):
+    return list(dict.fromkeys(lista))
+
+
+def _mismo_regimen(r, g):
+    a, b = set(r.get("regimenes") or []), set(g.get("regimenes") or [])
+    return not a or not b or "todos" in a or "todos" in b or bool(a & b)
+
+
+def relacionar(datos):
+    """Une guías, decisiones y normas. Devuelve {id: {campo: [ids]}}; siempre da lo mismo con los mismos datos.
+
+    guía: `casos`. decisión: `relacionadas`, `guias`, `normas`. norma: `casos`, `guias`.
+    """
+    guias = sorted(datos.get("guias") or [], key=lambda g: (g["orden"], g["id"]))
+    resos = sorted(datos.get("resoluciones") or [], key=lambda r: r["id"])
+    normas = sorted(datos.get("normas") or [], key=lambda n: n["id"])
+    ids_guia = {g["id"] for g in guias}
+    ids_norma = {n["id"] for n in normas}
+
+    df = {}
+    for r in resos:
+        for t in set(r.get("temas") or []):
+            df[t] = df.get(t, 0) + 1
+    rareza = {t: (len(resos) // n).bit_length() or 1 for t, n in df.items()}
+
+    def temas(x):
+        return set(x.get("temas") or []) - TEMAS_GENERICOS
+
+    def valor(r, comunes):
+        return (10 * sum(rareza.get(t, 1) for t in comunes) + (5 if r.get("precedente") else 0)
+                + (3 if r.get("a_favor_de") == "trabajador" else 0))
+
+    vivas = [r for r in resos if r.get("estado") != "derogada"]
+    salida = {}
+    for r in resos:
+        de_guias = [i for i in r.get("guias") or [] if i in ids_guia]
+        de_guias += [g["id"] for g in guias if r["id"] in (g.get("resoluciones") or [])]
+        salida[r["id"]] = {"guias": _unicos(de_guias),
+                           "normas": _unicos(i for i in r.get("normas") or [] if i in ids_norma)}
+
+    for g in guias:
+        candidatas = []
+        for r in vivas:
+            comunes = temas(r) & temas(g)
+            if r["id"] in (g.get("resoluciones") or []):
+                nivel = 3
+            elif g["id"] in (r.get("guias") or []):
+                nivel = 2
+            elif (r.get("temas") or [None])[0] in comunes and _mismo_regimen(r, g):
+                # Solo por tema: tiene que ser el tema principal de la decisión
+                nivel = 1
+            else:
+                continue
+            candidatas.append((-nivel, -valor(r, comunes), r["id"]))
+        casos = []
+        for nivel, _, rid in sorted(candidatas):
+            if len(casos) >= (MAX_CASOS_POR_TEMA if nivel == -1 else MAX_CASOS):
+                break
+            casos.append(rid)
+        salida[g["id"]] = {"casos": casos}
+
+    for r in resos:
+        parecidas = []
+        for o in vivas:
+            if o["id"] == r["id"]:
+                continue
+            comunes = temas(r) & temas(o)
+            g_comunes = set(salida[r["id"]]["guias"]) & set(salida[o["id"]]["guias"])
+            if not comunes and not g_comunes:
+                continue
+            n_comunes = set(salida[r["id"]]["normas"]) & set(salida[o["id"]]["normas"])
+            parecidas.append((-(valor(o, comunes) + 8 * len(g_comunes) + 4 * len(n_comunes)), o["id"]))
+        salida[r["id"]]["relacionadas"] = [i for _, i in sorted(parecidas)[:MAX_PARECIDAS]]
+
+    for n in normas:
+        casos = [r["id"] for r in vivas if n["id"] in (r.get("normas") or [])]
+        citan = [g["id"] for g in guias if n["id"] in (g.get("normas") or [])
+                 or any(f.get("id") == n["id"] for d in g.get("derechos") or [] for f in d.get("fuentes") or [])]
+        salida[n["id"]] = {"casos": casos, "guias": citan}
     return salida
 
 
@@ -346,6 +464,12 @@ def ficha_md(r, et, nivel=3, fichas=None):
         for a in r.get("articulos") or []:
             L.append(f"- {a['numero']}: {a['que_dice']}")
     elif c == "resolucion":
+        if r.get("pregunta"):
+            L.append(f"- Pregunta: {r['pregunta']}")
+        if r.get("respuesta"):
+            L.append(f"- Respuesta corta: {r['respuesta']}")
+        if r.get("te_sirve"):
+            L.append(f"- Para qué sirve: {r['te_sirve']}")
         L.append(f"- Asunto: {r['asunto']}")
         L.append(f"- Qué decidió: {r['criterio']}")
         if r.get("a_favor_de"):
@@ -369,7 +493,9 @@ def ficha_md(r, et, nivel=3, fichas=None):
         if r.get("requisitos"):
             L.append(f"- Requisitos: {'; '.join(r['requisitos'])}")
         for i, p in enumerate(r.get("pasos") or [], 1):
-            L.append(f"- Paso {i}: {p}")
+            L.append(f"- Paso {i}: " + (f"{p['titulo']}. {p['detalle']}" if isinstance(p, dict) else p))
+        if r.get("no_sirve_para"):
+            L.append(f"- No sirve para: {r['no_sirve_para']}")
         if r.get("horario"):
             L.append(f"- Horario: {r['horario']}")
         if r.get("que_pasa_despues"):
